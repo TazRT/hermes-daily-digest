@@ -85,4 +85,37 @@ footer{color:var(--mut);font-size:10.5px;margin-top:26px;line-height:1.7;border-
 <footer>
 出典: 指数・VIX・金利・金・BTC は Yahoo Finance スナップショット（2026-12-02 米国終値、日本株・為替・商品は2026-12-03 11:26-11:31 JST）。セクターはセクターETFの12/2終値、Finviz スクリーナーは2026-12-02 米国終値。ウォッチリストは TradingView MCP 停止のため Yahoo Finance 直近気配の代替値。
 </footer>
-</div></body></html>
+</div>
+
+
+<style id="hermes-bars-css">
+.num{font-variant-numeric:tabular-nums;font-weight:700}
+.num.up{color:#16a34a}.num.down{color:#e5484d}
+.hbar{height:6px;border-radius:999px;background:#e5e7eb;overflow:hidden;margin:4px 0 10px;max-width:220px}
+.hbar>i{display:block;height:100%;border-radius:999px}
+.hbar.up>i{background:linear-gradient(90deg,#16a34a,#4ade80)}
+.hbar.down>i{background:linear-gradient(90deg,#e5484d,#f87171)}
+td .hbar,th .hbar{height:3px;width:56px;max-width:56px;margin:3px 0 0}
+@media (prefers-color-scheme:dark){.hbar{background:#2a3444}}
+</style>
+<script id="hermes-bars-js">
+(function(){
+  if (document.querySelector('.hbar')) return;
+  var RE = /^\s*([+-]?\d{1,3}(?:,\d{3})*(?:\.\d+)?|[+-]?\d+(?:\.\d+)?)\s*%\s*$/;
+  document.querySelectorAll('td,th,span').forEach(function(el){
+    if (el.children.length) return;
+    var t = (el.textContent||'').trim();
+    if (t.length > 12) return;
+    var m = RE.exec(t);
+    if (!m) return;
+    var v = parseFloat(m[1].replace(/,/g,''));
+    if (isNaN(v)) return;
+    var pct = Math.min(100, Math.max(3, Math.abs(v) / 5 * 100));
+    var cls = v >= 0 ? 'up' : 'down';
+    el.classList.add('num', cls);
+    el.insertAdjacentHTML('afterend',
+      '<div class="hbar '+cls+'"><i style="width:'+pct.toFixed(0)+'%"></i></div>');
+  });
+})();
+</script>
+</body></html>
