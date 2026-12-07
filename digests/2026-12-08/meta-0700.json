@@ -1,0 +1,412 @@
+{
+ "title": "世界の経済・マーケット・ニュース ダイジェスト",
+ "stamp": "2026-12-08 07:00",
+ "html_url": "https://hermes-daily-digest.ryosuke-tanimoto.workers.dev/2026-12-08/digest-20261208-0700",
+ "og_description": "S&P500 -1.02%、NASDAQ -1.49%、VIX 23.26 (+7.3%)。AI・ソフトウェア主導の売りとテスラ急落。日経は -0.54% で底堅い。",
+ "sections": [
+  {
+   "heading": "経済・市場",
+   "bullets": [
+    "S&P500 7,222.54（-1.02%）、NASDAQ 23,826.04（-1.49%）、ダウ 50,420.61（-0.67%）、ラッセル2000 -1.72%。",
+    "VIX 23.26（+7.34%）。米10年債 5.004%、金 3,803.3 ドル（+0.53%）、BTC 47,614.77（+2.41%）。"
+   ]
+  },
+  {
+   "heading": "マーケット・株価（TradingView）",
+   "bullets": [
+    "赤タグ83銘柄中80銘柄を取得。上昇 30／下落 45。",
+    "ANT -8.19%、CRWD -8.17%、ZS -7.78%、ALAB -7.36%、NVDA -5.72%。逆行高は 1540 +3.49%、1326 +3.41%。"
+   ]
+  },
+  {
+   "heading": "今週の決算・注目イベント",
+   "bullets": [
+    "12/9 FOMC（JST 12/10 04:00、予想 4.25%）と 12/10 米CPI（コア 2.6%→2.9% 予想）が主役。",
+    "決算カレンダーは MCP ツール不調（Tool not found）でデータなし。"
+   ]
+  },
+  {
+   "heading": "マーケット・ニュース（出典別）",
+   "bullets": [
+    "AI 成長懸念でウォール街下落、Nvidia 議会証言と 10-Q 遅延、Tesla は SpaceX 合併打ち切りで急落。"
+   ]
+  },
+  {
+   "heading": "スクリーニング（Finviz）",
+   "bullets": [
+    "finviz 取得失敗（JSON パースエラー）のためデータなし。"
+   ]
+  },
+  {
+   "heading": "アナリスト動向（Yahoo Finance）",
+   "bullets": [
+    "NVDA +82.0%、MSFT +38.7%、GOOGL +37.1%、META +29.8%。AAPL は -0.6% とほぼ目標到達。"
+   ]
+  },
+  {
+   "heading": "日本株・アジア市場",
+   "bullets": [
+    "日経平均 59,623.36（-0.54%）。4063 -4.55%、2802 -1.77%、7974 -1.76%。金ETFと内需は逆行高。"
+   ]
+  },
+  {
+   "heading": "コモディティ・為替",
+   "bullets": [
+    "金 3,803.3（+0.53%）、BTC 47,614.77（+2.41%）、USD/JPY 160.35（-0.36%）、WTI 81.23（-2.31%）。"
+   ]
+  },
+  {
+   "heading": "セクター動向",
+   "bullets": [
+    "コミュニケーション +1.74% のみ明確高。テクノロジー -2.23%、工業 -2.19%、一般消費財 -2.18%。"
+   ]
+  },
+  {
+   "heading": "世界のニュース",
+   "bullets": [
+    "Gold Fields の 259 億ドル買収案を Northern Star が拒否、ドルは 21 ヶ月ぶり高値圏で休止。"
+   ]
+  },
+  {
+   "heading": "見通し・留意点",
+   "bullets": [
+    "FOMC と CPI が分岐。利上げ織り込みが強く、AI の会計・規制ヘッドライン次第で半導体は下値余地も。"
+   ]
+  },
+  {
+   "heading": "総括",
+   "bullets": [
+    "下げはセクターではなくテーマ（AI）に集中。日本株は底堅く、金・BTC に逃避資金。"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "source": "Bloomberg",
+   "items": [
+    {
+     "title": "Test Your ETF Knowledge In Our IQ Test",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-07/test-your-etf-knowledge-in-our-iq-test-video",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 21:36:59 GMT",
+     "published": "2026-12-07T21:36:59+00:00",
+     "epoch": 1796679419
+    },
+    {
+     "title": "Northern Star Rejects Latest Takeover Offer From Gold Fields",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 21:30:32 GMT",
+     "published": "2026-12-07T21:30:32+00:00",
+     "epoch": 1796679032
+    },
+    {
+     "title": "Chase Auto CEO on Rates and the 2027 Car Market Outlook",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-07/chase-auto-ceo-on-rates-and-the-2027-car-market-outlook-video",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 21:27:22 GMT",
+     "published": "2026-12-07T21:27:22+00:00",
+     "epoch": 1796678842
+    },
+    {
+     "title": "Nvidia Slides 5.7% as Congressional Testimony Raises New Questions About China Ties | Closing Bell",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-slides-on-china-scrutiny-closing-bell-video",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 21:23:12 GMT",
+     "published": "2026-12-07T21:23:12+00:00",
+     "epoch": 1796678592
+    },
+    {
+     "title": "MAIA: Mo Sparks Explains Direxion’s Trillion-Dollar Companies ETF, ft. Mo Sparks | ETF IQ",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-07/trll-etf-tracks-four-comma-club-sparks-video",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 21:14:18 GMT",
+     "published": "2026-12-07T21:14:18+00:00",
+     "epoch": 1796678058
+    },
+    {
+     "title": "Credit Spreads 'Not Blowing Out': Newton",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-07/credit-spreads-not-blowing-out-newton-video",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 21:11:12 GMT",
+     "published": "2026-12-07T21:11:12+00:00",
+     "epoch": 1796677872
+    },
+    {
+     "title": "China’s Cheap Money Prompts Mining Giant Fortescue to Sell Bond",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-cheap-money-prompts-mining-giant-fortescue-to-sell-bond",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 21:00:00 GMT",
+     "published": "2026-12-07T21:00:00+00:00",
+     "epoch": 1796677200
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "items": [
+    {
+     "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+     "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 21:51:00 GMT",
+     "published": "2026-12-07T21:51:00+00:00",
+     "epoch": 1796680260
+    },
+    {
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 21:45:00 GMT",
+     "published": "2026-12-07T21:45:00+00:00",
+     "epoch": 1796679900
+    },
+    {
+     "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+     "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 21:30:00 GMT",
+     "published": "2026-12-07T21:30:00+00:00",
+     "epoch": 1796679000
+    },
+    {
+     "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+     "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 21:27:00 GMT",
+     "published": "2026-12-07T21:27:00+00:00",
+     "epoch": 1796678820
+    },
+    {
+     "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+     "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 21:24:00 GMT",
+     "published": "2026-12-07T21:24:00+00:00",
+     "epoch": 1796678640
+    },
+    {
+     "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+     "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 21:20:00 GMT",
+     "published": "2026-12-07T21:20:00+00:00",
+     "epoch": 1796678400
+    },
+    {
+     "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+     "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 21:18:00 GMT",
+     "published": "2026-12-07T21:18:00+00:00",
+     "epoch": 1796678280
+    }
+   ]
+  },
+  {
+   "source": "Investing.com",
+   "items": [
+    {
+     "title": "Devon Energy at Mizuho conference: growth, buybacks and valuation gap",
+     "link": "https://www.investing.com/news/transcripts/devon-energy-at-mizuho-conference-growth-buybacks-and-valuation-gap-93CH-5071966",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 21:54:53",
+     "published": "2026-12-07T21:54:53",
+     "epoch": 1796648093
+    },
+    {
+     "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+     "link": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 21:54:25",
+     "published": "2026-12-07T21:54:25",
+     "epoch": 1796648065
+    },
+    {
+     "title": "Dollar pauses off 21-Month peak ahead of central bank gauntlet",
+     "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 21:53:54",
+     "published": "2026-12-07T21:53:54",
+     "epoch": 1796648034
+    },
+    {
+     "title": "ProPetro names Olesya Chernega as chief accounting officer",
+     "link": "https://www.investing.com/news/sec-filings/propetro-names-olesya-chernega-as-chief-accounting-officer-93CH-5071961",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 21:53:01",
+     "published": "2026-12-07T21:53:01",
+     "epoch": 1796647981
+    },
+    {
+     "title": "Alliance Laundry stock falls after major shareholder announces share sale",
+     "link": "https://www.investing.com/news/stock-market-news/alliance-laundry-stock-falls-after-major-shareholder-announces-share-sale-5071960",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 21:52:33",
+     "published": "2026-12-07T21:52:33",
+     "epoch": 1796647953
+    },
+    {
+     "title": "CDT Equity amends note agreement and issues new warrants to J.J. Astor & Co.",
+     "link": "https://www.investing.com/news/sec-filings/cdt-equity-amends-note-agreement-and-issues-new-warrants-to-jj-astor--co-93CH-5071947",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 21:48:50",
+     "published": "2026-12-07T21:48:50",
+     "epoch": 1796647730
+    },
+    {
+     "title": "CPKC reaches 25 tentative labor deals covering 1,500 US workers",
+     "link": "https://www.investing.com/news/company-news/cpkc-reaches-25-tentative-labor-deals-covering-1500-us-workers-93CH-5071946",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 21:48:27",
+     "published": "2026-12-07T21:48:27",
+     "epoch": 1796647707
+    }
+   ]
+  },
+  {
+   "source": "Motley Fool",
+   "items": [
+    {
+     "title": "3 Things Serious Investors Should Focus on as SpaceX Heads Into 2027",
+     "link": "https://www.fool.com/investing/2026/12/07/3-things-serious-investors-should-focus-on-as-spacex-heads-into-2027/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Mon, 07 Dec 2026 16:55:02 -0500",
+     "published": "2026-12-07T16:55:02-05:00",
+     "epoch": 1796680502
+    },
+    {
+     "title": "Stock Market Today, Dec. 7: Tesla and SpaceX Call Off Historic Merger, Sending Tesla Stock Tumbling 10%",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Mon, 07 Dec 2026 16:53:00 -0500",
+     "published": "2026-12-07T16:53:00-05:00",
+     "epoch": 1796680380
+    },
+    {
+     "title": "Here's the Milestone That Would Change My Mind About Bloom Energy Stock",
+     "link": "https://www.fool.com/investing/2026/12/07/here-s-the-milestone-that-would-change-my-mind-about-bloom-energy-stock/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Mon, 07 Dec 2026 16:51:01 -0500",
+     "published": "2026-12-07T16:51:01-05:00",
+     "epoch": 1796680261
+    },
+    {
+     "title": "Zumiez (ZUMZ) Q3 2026 Earnings Call Transcript",
+     "link": "https://www.fool.com/earnings/call-transcripts/2026/12/07/zumiez-zumz-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Mon, 07 Dec 2026 16:38:49 -0500",
+     "published": "2026-12-07T16:38:49-05:00",
+     "epoch": 1796679529
+    },
+    {
+     "title": "My Top 3 Stocks to Buy Before 2026 Ends",
+     "link": "https://www.fool.com/investing/2026/12/07/my-top-3-stocks-to-buy-before-2026-ends/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Mon, 07 Dec 2026 16:37:02 -0500",
+     "published": "2026-12-07T16:37:02-05:00",
+     "epoch": 1796679422
+    },
+    {
+     "title": "Eli Lilly Just Beat Its Own Blockbuster Drug, Raised Its Dividend 15%, and Announced a $30 Billion Buyback. Is the Stock a Buy?",
+     "link": "https://www.fool.com/investing/2026/12/07/eli-lilly-just-beat-its-own-blockbuster-drug-raised-its-dividend-15-and-announced-a-usd30-billion-buyback-is-the-stock-a-buy/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Mon, 07 Dec 2026 16:29:16 -0500",
+     "published": "2026-12-07T16:29:16-05:00",
+     "epoch": 1796678956
+    },
+    {
+     "title": "International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/07/international-business-machines-vs-servicenow-which-tech-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Mon, 07 Dec 2026 16:15:25 -0500",
+     "published": "2026-12-07T16:15:25-05:00",
+     "epoch": 1796678125
+    }
+   ]
+  }
+ ],
+ "analyst": [
+  {
+   "ticker": "NVDA",
+   "current": 130.87,
+   "mean": 238.24551,
+   "high": 369.0,
+   "low": 130.0,
+   "upside": 82.0474593107664
+  },
+  {
+   "ticker": "MSFT",
+   "current": 458.57,
+   "mean": 636.17645,
+   "high": 870.0,
+   "low": 440.0,
+   "upside": 38.73049916043353
+  },
+  {
+   "ticker": "GOOGL",
+   "current": 287.75,
+   "mean": 394.38742,
+   "high": 500.0,
+   "low": 300.0,
+   "upside": 37.059051259774115
+  },
+  {
+   "ticker": "META",
+   "current": 650.6,
+   "mean": 844.2607,
+   "high": 1050.0,
+   "low": 685.0,
+   "upside": 29.766477098063326
+  },
+  {
+   "ticker": "AMZN",
+   "current": 255.26,
+   "mean": 326.67368,
+   "high": 405.0,
+   "low": 230.0,
+   "upside": 27.976839301104757
+  },
+  {
+   "ticker": "JPM",
+   "current": 314.78,
+   "mean": 373.125,
+   "high": 425.0,
+   "low": 312.0,
+   "upside": 18.53516741851453
+  },
+  {
+   "ticker": "TSLA",
+   "current": 368.12,
+   "mean": 422.70853,
+   "high": 600.0,
+   "low": 128.11,
+   "upside": 14.829004129088338
+  },
+  {
+   "ticker": "WMT",
+   "current": 125.72,
+   "mean": 136.80489,
+   "high": 155.0,
+   "low": 81.0,
+   "upside": 8.817125357938277
+  },
+  {
+   "ticker": "KO",
+   "current": 96.34,
+   "mean": 99.96,
+   "high": 112.0,
+   "low": 88.0,
+   "upside": 3.7575254307660266
+  },
+  {
+   "ticker": "AAPL",
+   "current": 349.46,
+   "mean": 347.35843,
+   "high": 425.0,
+   "low": 250.0,
+   "upside": -0.6013764093172269
+  }
+ ],
+ "kpi": []
+}
