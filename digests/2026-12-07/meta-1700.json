@@ -1,0 +1,412 @@
+{
+ "title": "世界の経済・マーケット・ニュース ダイジェスト",
+ "stamp": "2026-12-07 17:00",
+ "html_url": "https://hermes-daily-digest.ryosuke-tanimoto.workers.dev/2026-12-07/digest-20261207-1700",
+ "og_description": "S&P500 -1.47%、NASDAQ -2.37%、VIX 21.67 (+17.4%)。AI・半導体の利益確定とディフェンシブへのローテーション。日経は -0.54% で落ち着き。",
+ "sections": [
+  {
+   "heading": "経済・市場",
+   "bullets": [
+    "S&P500 7,297.07（-1.47%）、NASDAQ 24,186.78（-2.37%）、ダウ 50,760.79（-0.77%）。",
+    "VIX 21.67（+17.4%）。米10年債 5.022% へ低下、金 3,794.70 ドル（+0.30%）。"
+   ]
+  },
+  {
+   "heading": "マーケット・株価（TradingView）",
+   "bullets": [
+    "赤タグ83銘柄中80銘柄を取得。上昇 35／下落 41。",
+    "AVGO -7.82%、NVDA -7.81%、ALAB -7.39%。逆行高は S +19.98%、LLY +2.38%。"
+   ]
+  },
+  {
+   "heading": "今週の決算・注目イベント",
+   "bullets": [
+    "12/9 FOMC（JST 12/10 04:00、予想 4.25%）と 12/10 米CPI（コア 2.6%→2.9% 予想）が主役。",
+    "決算カレンダーは MCP ツール不調でデータなし。Broadcom 12/9 は RSS 情報。"
+   ]
+  },
+  {
+   "heading": "マーケット・ニュース（出典別）",
+   "bullets": [
+    "23時間取引、日銀の12月利上げ観測、英FTSE100の11,000突破、独製造業受注 -3.1%。"
+   ]
+  },
+  {
+   "heading": "スクリーニング（Finviz）",
+   "bullets": [
+    "finviz 取得失敗のためデータなし。"
+   ]
+  },
+  {
+   "heading": "アナリスト動向（Yahoo Finance）",
+   "bullets": [
+    "NVDA +71.6%、MSFT +41.4%、GOOGL +38.2%、META +34.9% と目標株価との乖離が大きい。"
+   ]
+  },
+  {
+   "heading": "日本株・アジア市場",
+   "bullets": [
+    "日経平均 59,623.36（-0.54%）。4063 -4.55%、2802 -1.77% が重し、金ETFと内需は高い。"
+   ]
+  },
+  {
+   "heading": "コモディティ・為替",
+   "bullets": [
+    "金 3,794.70（+0.30%）、BTC 47,887（+8.93%）、USD/JPY 160.66（-0.17%）、WTI 83.15（-1.43%）。"
+   ]
+  },
+  {
+   "heading": "セクター動向",
+   "bullets": [
+    "ヘルスケア +1.57%、不動産 +1.07% に対しテクノロジー -3.76%。"
+   ]
+  },
+  {
+   "heading": "世界のニュース",
+   "bullets": [
+    "英FTSE100が11,000突破、日銀の12月利上げ観測、SmartNews IPOは評価額8割減。"
+   ]
+  },
+  {
+   "heading": "見通し・留意点",
+   "bullets": [
+    "FOMC と CPI までは調整継続。金利反転なら株安第二波、金・BTC 高は資金流出なしの証拠。"
+   ]
+  },
+  {
+   "heading": "総括",
+   "bullets": [
+    "全面安ではなくローテーション。半導体を避け内需・ディフェンシブ優位。"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "source": "Bloomberg",
+   "items": [
+    {
+     "title": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
+     "link": "https://www.bloomberg.com/news/newsletters/2026-12-07/uk-stock-market-rally-lifts-ftse-100-above-11-000",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 07:33:43 GMT",
+     "published": "2026-12-07T07:33:43+00:00",
+     "epoch": 1796628823
+    },
+    {
+     "title": "AI Threats to Markets Are Becoming Real, Indian Regulator Says",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 07:30:28 GMT",
+     "published": "2026-12-07T07:30:28+00:00",
+     "epoch": 1796628628
+    },
+    {
+     "title": "Freedom Holding CEO Sees ‘Good Chance’ of Settling With SEC",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-07/freedom-holding-ceo-sees-good-chance-of-settling-with-sec",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 07:24:13 GMT",
+     "published": "2026-12-07T07:24:13+00:00",
+     "epoch": 1796628253
+    },
+    {
+     "title": "BofA India Trading Head Urges RBI to Ease Banks’ Dollar Strain",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-07/bofa-india-trading-head-urges-rbi-to-ease-banks-dollar-strain",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 07:20:55 GMT",
+     "published": "2026-12-07T07:20:55+00:00",
+     "epoch": 1796628055
+    },
+    {
+     "title": "UK Grid Issues Another Warning of Tight Power Supplies",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-07/uk-grid-issues-another-warning-of-tight-power-supplies",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 07:05:29 GMT",
+     "published": "2026-12-07T07:05:29+00:00",
+     "epoch": 1796627129
+    },
+    {
+     "title": "SmartNews IPO Raises $70 Million in Tokyo With 80% Valuation Cut",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-07/smartnews-ipo-raises-70-million-in-tokyo-with-80-valuation-cut",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 06:56:24 GMT",
+     "published": "2026-12-07T06:56:24+00:00",
+     "epoch": 1796626584
+    },
+    {
+     "title": "FTSE 100 Live: UK Stocks Poised to Join Equity Drop on AI Worries",
+     "link": "https://www.bloomberg.com/news/live-blog/2026-12-07/ftse-100-live-updates-us-trading-hours-ai-stocks-standard-chart-what-s-moving-uk-markets-right-now-markets-today-mxcx01ns",
+     "source": "Bloomberg",
+     "published_raw": "Mon, 07 Dec 2026 06:54:10 GMT",
+     "published": "2026-12-07T06:54:10+00:00",
+     "epoch": 1796626450
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "items": [
+    {
+     "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+     "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 02:37:00 GMT",
+     "published": "2026-12-07T02:37:00+00:00",
+     "epoch": 1796611020
+    },
+    {
+     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Sun, 06 Dec 2026 23:30:00 GMT",
+     "published": "2026-12-06T23:30:00+00:00",
+     "epoch": 1796599800
+    },
+    {
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Sun, 06 Dec 2026 23:15:00 GMT",
+     "published": "2026-12-06T23:15:00+00:00",
+     "epoch": 1796598900
+    },
+    {
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Sun, 06 Dec 2026 23:00:00 GMT",
+     "published": "2026-12-06T23:00:00+00:00",
+     "epoch": 1796598000
+    },
+    {
+     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Sun, 06 Dec 2026 22:46:00 GMT",
+     "published": "2026-12-06T22:46:00+00:00",
+     "epoch": 1796597160
+    },
+    {
+     "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+     "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Sun, 06 Dec 2026 18:41:00 GMT",
+     "published": "2026-12-06T18:41:00+00:00",
+     "epoch": 1796582460
+    },
+    {
+     "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+     "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Sun, 06 Dec 2026 18:39:00 GMT",
+     "published": "2026-12-06T18:39:00+00:00",
+     "epoch": 1796582340
+    }
+   ]
+  },
+  {
+   "source": "Investing.com",
+   "items": [
+    {
+     "title": "Truist Securities downgrades Motorola Solutions stock rating on valuation",
+     "link": "https://www.investing.com/news/analyst-ratings/truist-securities-downgrades-motorola-solutions-stock-rating-on-valuation-93CH-5070072",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 07:54:55",
+     "published": "2026-12-07T07:54:55",
+     "epoch": 1796597695
+    },
+    {
+     "title": "HEICO stock initiated at Outperform by BMO Capital with $420 price target",
+     "link": "https://www.investing.com/news/analyst-ratings/heico-stock-initiated-at-outperform-by-bmo-capital-with-420-price-target-93CH-5070071",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 07:54:52",
+     "published": "2026-12-07T07:54:52",
+     "epoch": 1796597692
+    },
+    {
+     "title": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
+     "link": "https://www.investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 07:54:23",
+     "published": "2026-12-07T07:54:23",
+     "epoch": 1796597663
+    },
+    {
+     "title": "Novo Nordisk to launch Wegovy pill in Denmark on Dec. 21",
+     "link": "https://www.investing.com/news/stock-market-news/novo-nordisk-to-launch-wegovy-pill-in-denmark-on-dec-21-93CH-5070067",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 07:52:49",
+     "published": "2026-12-07T07:52:49",
+     "epoch": 1796597569
+    },
+    {
+     "title": "German factory orders fall 3.1% in October, dragged by autos",
+     "link": "https://www.investing.com/news/economic-indicators/german-factory-orders-fall-31-in-october-dragged-by-autos-93CH-5070064",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 07:50:24",
+     "published": "2026-12-07T07:50:24",
+     "epoch": 1796597424
+    },
+    {
+     "title": "TKMS sees profit margin topping 7% a year early after record orders",
+     "link": "https://www.investing.com/news/stock-market-news/tkms-sees-profit-margin-topping-7-a-year-early-after-record-orders-5070063",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 07:49:24",
+     "published": "2026-12-07T07:49:24",
+     "epoch": 1796597364
+    },
+    {
+     "title": "Shell sets Q3 dividend at $0.3906 per share",
+     "link": "https://www.investing.com/news/stock-market-news/shell-sets-q3-dividend-at-03906-per-share-93CH-5070061",
+     "source": "Investing.com",
+     "published_raw": "2026-12-07 07:46:21",
+     "published": "2026-12-07T07:46:21",
+     "epoch": 1796597181
+    }
+   ]
+  },
+  {
+   "source": "Motley Fool",
+   "items": [
+    {
+     "title": "Here Are the 5 Most Popular Stocks on Robinhood. This Is the Best of the Bunch.",
+     "link": "https://www.fool.com/investing/2026/12/07/here-are-the-5-most-popular-stocks-on-robinhood-this-is-the-best-of-the-bunch/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Mon, 07 Dec 2026 03:00:02 -0500",
+     "published": "2026-12-07T03:00:02-05:00",
+     "epoch": 1796630402
+    },
+    {
+     "title": "Can Anthropic Reach a $2 Trillion Market Cap?",
+     "link": "https://www.fool.com/investing/2026/12/07/can-anthropic-reach-a-usd2-trillion-market-cap/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Mon, 07 Dec 2026 02:41:02 -0500",
+     "published": "2026-12-07T02:41:02-05:00",
+     "epoch": 1796629262
+    },
+    {
+     "title": "Alarm.com: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://www.fool.com/earnings/takeaways/2026/12/07/alarm-com-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Mon, 07 Dec 2026 01:02:17 -0500",
+     "published": "2026-12-07T01:02:17-05:00",
+     "epoch": 1796623337
+    },
+    {
+     "title": "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report.",
+     "link": "https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Sun, 06 Dec 2026 23:36:02 -0500",
+     "published": "2026-12-06T23:36:02-05:00",
+     "epoch": 1796618162
+    },
+    {
+     "title": "Cirrus Logic's 2027 Outlook: Diversification Into High-Performance Mixed-Signal Applications",
+     "link": "https://www.fool.com/coverage/moneyball/2026/12/06/cirrus-logic-s-2027-outlook-diversification-into-high-performance-mixed-signal-applications/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Sun, 06 Dec 2026 23:20:55 -0500",
+     "published": "2026-12-06T23:20:55-05:00",
+     "epoch": 1796617255
+    },
+    {
+     "title": "Trump Signs the Bipartisan American Affordability and Jobs Act (BAAJA) Into Law. 2 Top Stocks to Buy Now",
+     "link": "https://www.fool.com/investing/2026/12/06/trump-signs-baaja-into-law-2-top-stocks-to-buy-now/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Sun, 06 Dec 2026 22:21:48 -0500",
+     "published": "2026-12-06T22:21:48-05:00",
+     "epoch": 1796613708
+    },
+    {
+     "title": "Is Invesco QQQ a Buy After the Tech Sell-Off?",
+     "link": "https://www.fool.com/investing/2026/12/06/is-invesco-qqq-a-buy-after-the-tech-sell-off/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Sun, 06 Dec 2026 21:54:02 -0500",
+     "published": "2026-12-06T21:54:02-05:00",
+     "epoch": 1796612042
+    }
+   ]
+  }
+ ],
+ "analyst": [
+  {
+   "ticker": "AAPL",
+   "current": 345.87,
+   "mean": 347.35843,
+   "high": 425.0,
+   "low": 250.0,
+   "upside": 0.4303437707809275
+  },
+  {
+   "ticker": "MSFT",
+   "current": 450.0,
+   "mean": 636.17645,
+   "high": 870.0,
+   "low": 440.0,
+   "upside": 41.37254444444445
+  },
+  {
+   "ticker": "NVDA",
+   "current": 138.81,
+   "mean": 238.24551,
+   "high": 369.0,
+   "low": 130.0,
+   "upside": 71.63425545709963
+  },
+  {
+   "ticker": "AMZN",
+   "current": 254.52,
+   "mean": 326.34033,
+   "high": 405.0,
+   "low": 230.0,
+   "upside": 28.217951438000938
+  },
+  {
+   "ticker": "GOOGL",
+   "current": 285.39,
+   "mean": 394.38742,
+   "high": 500.0,
+   "low": 300.0,
+   "upside": 38.19244542555802
+  },
+  {
+   "ticker": "META",
+   "current": 625.7,
+   "mean": 844.2607,
+   "high": 1050.0,
+   "low": 685.0,
+   "upside": 34.930589739491765
+  },
+  {
+   "ticker": "TSLA",
+   "current": 410.65,
+   "mean": 422.70853,
+   "high": 600.0,
+   "low": 128.11,
+   "upside": 2.93644953123098
+  },
+  {
+   "ticker": "WMT",
+   "current": 126.76,
+   "mean": 136.80489,
+   "high": 155.0,
+   "low": 81.0,
+   "upside": 7.9243373303881315
+  },
+  {
+   "ticker": "KO",
+   "current": 95.72,
+   "mean": 99.76,
+   "high": 112.0,
+   "low": 88.0,
+   "upside": 4.220643543669041
+  },
+  {
+   "ticker": "JPM",
+   "current": 317.85,
+   "mean": 373.125,
+   "high": 425.0,
+   "low": 312.0,
+   "upside": 17.390278433223212
+  }
+ ],
+ "kpi": []
+}
