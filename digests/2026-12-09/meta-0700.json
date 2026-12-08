@@ -1,0 +1,412 @@
+{
+ "title": "世界の経済・マーケット・ニュース ダイジェスト",
+ "stamp": "2026-12-09 07:00",
+ "html_url": "https://hermes-daily-digest.ryosuke-tanimoto.workers.dev/2026-12-09/digest-20261209-0700",
+ "og_description": "S&P500 +0.48%、NASDAQ +0.84%、VIX 21.83へ低下（12/8終値）。ソフトウェア・サイバーが急反発。",
+ "sections": [
+  {
+   "heading": "経済・市場",
+   "bullets": [
+    "S&P500 7,257.08（+0.48%）、NASDAQ 24,026.10（+0.84%）、ダウ 50,738.80（+0.63%）、ラッセル2000 -0.32%。",
+    "VIX 21.83（-6.15%）。日経 60,012.33（+0.65%）、ハンセン 22,552.78（+0.90%）。"
+   ]
+  },
+  {
+   "heading": "マーケット・株価（TradingView）",
+   "bullets": [
+    "赤タグ83銘柄中80銘柄を取得。上昇 44／下落 30／変わらず 2。",
+    "DDOG +8.15%、ZS +4.93%、CRWD +4.79%、PANW +3.51%。2801 -3.55%、4432 -2.40%。"
+   ]
+  },
+  {
+   "heading": "今週の決算・注目イベント",
+   "bullets": [
+    "決算・経済カレンダーはデータなし（MCP Tool not found／日次クォータ超過）。",
+    "FOMC は利上げ織り込み（結果は日本時間 12/10 未明）。Lululemon 下方修正、VW 38億ドル削減費用。"
+   ]
+  },
+  {
+   "heading": "マーケット・ニュース（出典別）",
+   "bullets": [
+    "ブルームバーグ・MarketWatch・Investing.com・Motley Fool の 61 本を掲載。"
+   ]
+  },
+  {
+   "heading": "スクリーニング（Finviz）",
+   "bullets": [
+    "finviz 取得失敗（JSON パースエラー）のためデータなし。"
+   ]
+  },
+  {
+   "heading": "アナリスト動向（Yahoo Finance）",
+   "bullets": [
+    "NVDA 現在 129.86 → 平均目標 236.59（+82%）。AAPL は目標 348.62 に対し 354.05。"
+   ]
+  },
+  {
+   "heading": "日本株・アジア市場",
+   "bullets": [
+    "日経 60,012.33（+0.65%）。4240 +3.39%、2802 +1.64%、2801 -3.55%、4432 -2.40%。"
+   ]
+  },
+  {
+   "heading": "コモディティ・為替",
+   "bullets": [
+    "金 3,781.9（-0.08%）、WTI 82.26（+0.82%）、USD/JPY 160.716（-0.01%）、BTC 47,387.62（-0.59%）。"
+   ]
+  },
+  {
+   "heading": "セクター動向",
+   "bullets": [
+    "コミュニケーション +1.69%、テクノロジー +1.48%。公益 -1.00%、素材 -1.14%。"
+   ]
+  },
+  {
+   "heading": "世界のニュース",
+   "bullets": [
+    "FRB 利上げ継続へ、Lululemon 下方修正、VW 38億ドル、Nvidia チップ密輸で3人起訴。"
+   ]
+  },
+  {
+   "heading": "見通し・留意点",
+   "bullets": [
+    "FOMC 通過まで方向感は出にくい。反発は買い戻しの域を出ない。"
+   ]
+  },
+  {
+   "heading": "総括",
+   "bullets": [
+    "大型テック主導のリバウンド。ラッセル2000 とディフェンシブの逆行安が、上昇の偏りを示す。"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "source": "Bloomberg",
+   "items": [
+    {
+     "title": "Democratic Senators Back AOC's Run for Schumer’s Seat",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-08/democratic-senators-back-aoc-s-run-for-schumer-s-seat-video",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 21:56:58 GMT",
+     "published": "2026-12-08T21:56:58+00:00",
+     "epoch": 1796767018
+    },
+    {
+     "title": "Lululemon Trims Outlook, Turnaround May Take More Time",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-08/lululemon-trims-outlook-turnaround-may-take-more-time-video",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 21:33:44 GMT",
+     "published": "2026-12-08T21:33:44+00:00",
+     "epoch": 1796765624
+    },
+    {
+     "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 21:26:06 GMT",
+     "published": "2026-12-08T21:26:06+00:00",
+     "epoch": 1796765166
+    },
+    {
+     "title": "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 21:23:34 GMT",
+     "published": "2026-12-08T21:23:34+00:00",
+     "epoch": 1796765014
+    },
+    {
+     "title": "Figure to Sell First Ever Bond Backed by Tokenized Auto Loans",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-08/figure-to-sell-first-ever-bond-backed-by-tokenized-auto-loans",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 21:04:25 GMT",
+     "published": "2026-12-08T21:04:25+00:00",
+     "epoch": 1796763865
+    },
+    {
+     "title": "IRS Pays Record Award to Whistleblowers in $1 Billion Tax Scam",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-08/irs-pays-record-award-to-whistleblowers-in-1-billion-tax-scam",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 21:00:09 GMT",
+     "published": "2026-12-08T21:00:09+00:00",
+     "epoch": 1796763609
+    },
+    {
+     "title": "Russell Wins Alternatives Mandate From Japan’s Tohoku University",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-08/russell-wins-alternatives-mandate-from-japan-s-tohoku-university",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 21:00:00 GMT",
+     "published": "2026-12-08T21:00:00+00:00",
+     "epoch": 1796763600
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "items": [
+    {
+     "title": "Lululemon has gotten off to a tough start this holiday season",
+     "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Tue, 08 Dec 2026 22:00:00 GMT",
+     "published": "2026-12-08T22:00:00+00:00",
+     "epoch": 1796767200
+    },
+    {
+     "title": "Has inflation peaked? This bond giant says yes.",
+     "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Tue, 08 Dec 2026 21:56:00 GMT",
+     "published": "2026-12-08T21:56:00+00:00",
+     "epoch": 1796766960
+    },
+    {
+     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Tue, 08 Dec 2026 21:30:00 GMT",
+     "published": "2026-12-08T21:30:00+00:00",
+     "epoch": 1796765400
+    },
+    {
+     "title": "Aside from tech, U.S. stocks are actually holding up this quarter",
+     "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Tue, 08 Dec 2026 21:26:00 GMT",
+     "published": "2026-12-08T21:26:00+00:00",
+     "epoch": 1796765160
+    },
+    {
+     "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+     "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Tue, 08 Dec 2026 21:15:00 GMT",
+     "published": "2026-12-08T21:15:00+00:00",
+     "epoch": 1796764500
+    },
+    {
+     "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
+     "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Tue, 08 Dec 2026 20:40:00 GMT",
+     "published": "2026-12-08T20:40:00+00:00",
+     "epoch": 1796762400
+    },
+    {
+     "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+     "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Tue, 08 Dec 2026 19:56:00 GMT",
+     "published": "2026-12-08T19:56:00+00:00",
+     "epoch": 1796759760
+    }
+   ]
+  },
+  {
+   "source": "Investing.com",
+   "items": [
+    {
+     "title": "International Bancshares reports cybersecurity incident affecting customer data",
+     "link": "https://www.investing.com/news/sec-filings/international-bancshares-reports-cybersecurity-incident-affecting-customer-data-93CH-5074838",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 21:54:38",
+     "published": "2026-12-08T21:54:38",
+     "epoch": 1796734478
+    },
+    {
+     "title": "Meta board changes officer designation for CTO Andrew Bosworth",
+     "link": "https://www.investing.com/news/sec-filings/meta-board-changes-officer-designation-for-cto-andrew-bosworth-93CH-5074821",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 21:50:56",
+     "published": "2026-12-08T21:50:56",
+     "epoch": 1796734256
+    },
+    {
+     "title": "Jana builds stake in Regal Rexnord, sees room for shares to rise",
+     "link": "https://www.investing.com/news/stock-market-news/jana-builds-stake-in-regal-rexnord-sees-room-for-shares-to-rise-5074811",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 21:48:34",
+     "published": "2026-12-08T21:48:34",
+     "epoch": 1796734114
+    },
+    {
+     "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+     "link": "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 21:48:21",
+     "published": "2026-12-08T21:48:21",
+     "epoch": 1796734101
+    },
+    {
+     "title": "Nth Cycle Holdings completes domestication and amends charter documents",
+     "link": "https://www.investing.com/news/sec-filings/nth-cycle-holdings-completes-domestication-and-amends-charter-documents-93CH-5074810",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 21:47:37",
+     "published": "2026-12-08T21:47:37",
+     "epoch": 1796734057
+    },
+    {
+     "title": "GameStop stock slips on revenue miss despite record Q3 operating income",
+     "link": "https://www.investing.com/news/earnings/gamestop-stock-slips-on-revenue-miss-despite-record-q3-operating-income-5074809",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 21:46:53",
+     "published": "2026-12-08T21:46:53",
+     "epoch": 1796734013
+    },
+    {
+     "title": "Applied Digital prices $1.49B senior secured notes to fund Louisiana data center",
+     "link": "https://www.investing.com/news/company-news/applied-digital-prices-149b-senior-secured-notes-to-fund-louisiana-data-center-93CH-5074796",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 21:44:34",
+     "published": "2026-12-08T21:44:34",
+     "epoch": 1796733874
+    }
+   ]
+  },
+  {
+   "source": "Motley Fool",
+   "items": [
+    {
+     "title": "Home Depot vs. Walmart: Which Stock Is a Better Buy for 2027?",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/08/home-depot-vs-walmart-which-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 16:59:44 -0500",
+     "published": "2026-12-08T16:59:44-05:00",
+     "epoch": 1796767184
+    },
+    {
+     "title": "Lululemon Is Hurting in the U.S., and Management Says the Holidays Look Even Worse",
+     "link": "https://www.fool.com/investing/2026/12/08/lululemon-is-hurting-in-the-u-s-and-management-says-the-holidays-look-even-worse/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 16:56:41 -0500",
+     "published": "2026-12-08T16:56:41-05:00",
+     "epoch": 1796767001
+    },
+    {
+     "title": "Oil-Dri (ODC) Q1 2027 Earnings Call Transcript",
+     "link": "https://www.fool.com/earnings/call-transcripts/2026/12/08/oil-dri-odc-q1-2027-earnings-call-transcript/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 16:54:37 -0500",
+     "published": "2026-12-08T16:54:37-05:00",
+     "epoch": 1796766877
+    },
+    {
+     "title": "Stock Market Today, Dec. 8: AT&T Holds Steady After Raising 2026 Adjusted EBITDA Growth Outlook",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-att-holds-steady-after-raising-2026-adjusted-ebitda-growth-outlook/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 16:54:23 -0500",
+     "published": "2026-12-08T16:54:23-05:00",
+     "epoch": 1796766863
+    },
+    {
+     "title": "Warren Buffett's Legacy Lives On, and His Uplifting Message to Investors Is Timeless",
+     "link": "https://www.fool.com/investing/2026/12/08/warren-buffett-legacy-lives-on-his-uplifting-message-to-investors-timeless/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 16:54:18 -0500",
+     "published": "2026-12-08T16:54:18-05:00",
+     "epoch": 1796766858
+    },
+    {
+     "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 16:51:03 -0500",
+     "published": "2026-12-08T16:51:03-05:00",
+     "epoch": 1796766663
+    },
+    {
+     "title": "John Wiley (WLY) Q2 2027 Earnings Call Transcript",
+     "link": "https://www.fool.com/earnings/call-transcripts/2026/12/08/john-wiley-wly-q2-2027-earnings-call-transcript/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 16:38:20 -0500",
+     "published": "2026-12-08T16:38:20-05:00",
+     "epoch": 1796765900
+    }
+   ]
+  }
+ ],
+ "analyst": [
+  {
+   "ticker": "NVDA",
+   "current": 129.86,
+   "mean": 236.59035,
+   "high": 369.0,
+   "low": 130.0,
+   "upside": 82.18878022485751
+  },
+  {
+   "ticker": "GOOGL",
+   "current": 284.55,
+   "mean": 392.67126,
+   "high": 500.0,
+   "low": 300.0,
+   "upside": 37.9972799156563
+  },
+  {
+   "ticker": "MSFT",
+   "current": 476.88,
+   "mean": 636.5469,
+   "high": 870.0,
+   "low": 440.0,
+   "upside": 33.481567689984914
+  },
+  {
+   "ticker": "META",
+   "current": 660.62,
+   "mean": 842.9173,
+   "high": 1050.0,
+   "low": 685.0,
+   "upside": 27.594880566740326
+  },
+  {
+   "ticker": "AMZN",
+   "current": 259.43,
+   "mean": 326.64624,
+   "high": 405.0,
+   "low": 230.0,
+   "upside": 25.90920094052344
+  },
+  {
+   "ticker": "JPM",
+   "current": 311.53,
+   "mean": 372.91666,
+   "high": 425.0,
+   "low": 312.0,
+   "upside": 19.704895194684305
+  },
+  {
+   "ticker": "TSLA",
+   "current": 364.7,
+   "mean": 411.44025,
+   "high": 600.0,
+   "low": 128.11,
+   "upside": 12.81608171099534
+  },
+  {
+   "ticker": "WMT",
+   "current": 126.31,
+   "mean": 136.80489,
+   "high": 155.0,
+   "low": 81.0,
+   "upside": 8.30883540495606
+  },
+  {
+   "ticker": "KO",
+   "current": 97.05,
+   "mean": 100.32,
+   "high": 112.0,
+   "low": 88.0,
+   "upside": 3.369397217928899
+  },
+  {
+   "ticker": "AAPL",
+   "current": 354.05,
+   "mean": 348.62158,
+   "high": 425.0,
+   "low": 250.0,
+   "upside": -1.5332354187261734
+  }
+ ],
+ "kpi": []
+}
