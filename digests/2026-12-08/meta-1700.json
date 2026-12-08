@@ -1,0 +1,412 @@
+{
+ "title": "世界の経済・マーケット・ニュース ダイジェスト",
+ "stamp": "2026-12-08 17:00",
+ "html_url": "https://hermes-daily-digest.ryosuke-tanimoto.workers.dev/2026-12-08/digest-20261208-1700",
+ "og_description": "S&P500 -1.02%（12/7終値）、VIX 23.26。東京は日経 +0.65% で6万台回復、ハンセン +0.98%。",
+ "sections": [
+  {
+   "heading": "経済・市場",
+   "bullets": [
+    "S&P500 7,222.54（-1.02%）、NASDAQ 23,826.04（-1.49%）、ダウ 50,420.61（-0.67%）、ラッセル2000 -1.72%。",
+    "VIX 23.26（+7.34%）。日経 60,012.33（+0.65%）、ハンセン 22,571.77（+0.98%）。"
+   ]
+  },
+  {
+   "heading": "マーケット・株価（TradingView）",
+   "bullets": [
+    "赤タグ83銘柄中80銘柄を取得。上昇 32／下落 42。",
+    "4240 +3.39%、2802 +1.64%、EPOL +1.59%。CRWD -8.17%、ZS -7.78%、ALAB -7.36%、NVDA -5.72%。"
+   ]
+  },
+  {
+   "heading": "今週の決算・注目イベント",
+   "bullets": [
+    "12/9 FOMC（JST 12/10 04:00、予想 4.25%）と 12/10 米CPI（コア 2.9% へ加速予想）が主役。",
+    "中国 11 月貿易黒字 117.54B ドル（予想 122B）。決算カレンダーはデータなし。"
+   ]
+  },
+  {
+   "heading": "マーケット・ニュース（出典別）",
+   "bullets": [
+    "原油は供給過剰懸念で下落基調、独鉱工業生産 -2.8%、中国自動車販売 -10.7%。"
+   ]
+  },
+  {
+   "heading": "スクリーニング（Finviz）",
+   "bullets": [
+    "finviz 取得失敗（JSON パースエラー）のためデータなし。"
+   ]
+  },
+  {
+   "heading": "アナリスト動向（Yahoo Finance）",
+   "bullets": [
+    "NVDA 現在 130.87 → 平均目標 236.59（+80.8%）、MSFT +38.7%、GOOGL +37.1%。"
+   ]
+  },
+  {
+   "heading": "日本株・アジア市場",
+   "bullets": [
+    "日経平均 60,012.33（+0.65%）で 6 万台回復。4240 +3.39%、2801 -3.55%、4432 -2.40%。"
+   ]
+  },
+  {
+   "heading": "コモディティ・為替",
+   "bullets": [
+    "金 3,801.1（+0.43%）、WTI 82.06（+0.58%）、USD/JPY 160.517（-0.14%）、BTC 47,545.74（-0.63%）。"
+   ]
+  },
+  {
+   "heading": "セクター動向",
+   "bullets": [
+    "コミュニケーション +1.74% のみ明確高。テクノロジー -2.23%、工業 -2.19%、一般消費財 -2.18%。"
+   ]
+  },
+  {
+   "heading": "世界のニュース",
+   "bullets": [
+    "中国の貿易黒字累計 1.16 兆ドル、独鉱工業生産 -2.8%、Northern Star が Gold Fields 案を拒否。"
+   ]
+  },
+  {
+   "heading": "見通し・留意点",
+   "bullets": [
+    "FOMC と CPI まで方向感は出にくい。アジアの反発をトレンド転換と読まない。"
+   ]
+  },
+  {
+   "heading": "総括",
+   "bullets": [
+    "米 AI 株安とアジア自律反発が同居。金は高値圏、BTC は大幅安の水準。"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "source": "Bloomberg",
+   "items": [
+    {
+     "title": "HSBC's Kervanci On Middle East's Investment Potential",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-08/hsbc-s-kervanci-on-middle-east-s-investment-potential-video",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 07:52:38 GMT",
+     "published": "2026-12-08T07:52:38+00:00",
+     "epoch": 1796716358
+    },
+    {
+     "title": "Horizons Middle East & Africa 12/8/2026 (Video)",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-08/horizons-middle-east-africa-12-8-2026-video",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 07:42:15 GMT",
+     "published": "2026-12-08T07:42:15+00:00",
+     "epoch": 1796715735
+    },
+    {
+     "title": "Asia Alts: GCC Investment in China Private Equity Rises",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-08/asia-alts-gcc-investment-in-china-private-equity-rises-video",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 07:39:15 GMT",
+     "published": "2026-12-08T07:39:15+00:00",
+     "epoch": 1796715555
+    },
+    {
+     "title": "AFC Invests $306 Million in African Power Developer Gridworks",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-08/afc-invests-306-million-in-african-power-developer-gridworks",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 07:38:39 GMT",
+     "published": "2026-12-08T07:38:39+00:00",
+     "epoch": 1796715519
+    },
+    {
+     "title": "British American Tobacco Announces £1.5 Billion Share Buyback",
+     "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/british-american-tobacco-announces-1-5-billion-share-buyback",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 07:38:00 GMT",
+     "published": "2026-12-08T07:38:00+00:00",
+     "epoch": 1796715480
+    },
+    {
+     "title": "Al Suwaidi: Need More Diversification in Energy Markets",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-08/al-suwaidi-need-more-diversification-in-energy-markets-video",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 07:29:03 GMT",
+     "published": "2026-12-08T07:29:03+00:00",
+     "epoch": 1796714943
+    },
+    {
+     "title": "Small Caps Set to End Years of Underperformance: Taking Stock",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-08/small-caps-set-to-end-years-of-underperformance-taking-stock",
+     "source": "Bloomberg",
+     "published_raw": "Tue, 08 Dec 2026 07:19:46 GMT",
+     "published": "2026-12-08T07:19:46+00:00",
+     "epoch": 1796714386
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "items": [
+    {
+     "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+     "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Tue, 08 Dec 2026 00:38:00 GMT",
+     "published": "2026-12-08T00:38:00+00:00",
+     "epoch": 1796690280
+    },
+    {
+     "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+     "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Tue, 08 Dec 2026 00:27:00 GMT",
+     "published": "2026-12-08T00:27:00+00:00",
+     "epoch": 1796689620
+    },
+    {
+     "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+     "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 23:15:00 GMT",
+     "published": "2026-12-07T23:15:00+00:00",
+     "epoch": 1796685300
+    },
+    {
+     "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+     "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 21:51:00 GMT",
+     "published": "2026-12-07T21:51:00+00:00",
+     "epoch": 1796680260
+    },
+    {
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 21:45:00 GMT",
+     "published": "2026-12-07T21:45:00+00:00",
+     "epoch": 1796679900
+    },
+    {
+     "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+     "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 21:30:00 GMT",
+     "published": "2026-12-07T21:30:00+00:00",
+     "epoch": 1796679000
+    },
+    {
+     "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+     "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Mon, 07 Dec 2026 21:27:00 GMT",
+     "published": "2026-12-07T21:27:00+00:00",
+     "epoch": 1796678820
+    }
+   ]
+  },
+  {
+   "source": "Investing.com",
+   "items": [
+    {
+     "title": "Thyssenkrupp shares slump premarket on earnings, cash flow outlook",
+     "link": "https://www.investing.com/news/earnings/thyssenkrupp-shares-slump-premarket-on-earnings-cash-flow-outlook-5072722",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 07:48:17",
+     "published": "2026-12-08T07:48:17",
+     "epoch": 1796683697
+    },
+    {
+     "title": "BAT sees 2027 growth in line with 2026, raises buyback to £1.5 bln",
+     "link": "https://www.investing.com/news/stock-market-news/bat-sees-2027-growth-in-line-with-2026-raises-buyback-to-15-bln-5072714",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 07:42:25",
+     "published": "2026-12-08T07:42:25",
+     "epoch": 1796683345
+    },
+    {
+     "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+     "link": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 07:36:42",
+     "published": "2026-12-08T07:36:42",
+     "epoch": 1796683002
+    },
+    {
+     "title": "Barclays cuts ADM stock price target to $80 on flat 2027 outlook",
+     "link": "https://www.investing.com/news/analyst-ratings/barclays-cuts-adm-stock-price-target-to-80-on-flat-2027-outlook-93CH-5072708",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 07:33:15",
+     "published": "2026-12-08T07:33:15",
+     "epoch": 1796682795
+    },
+    {
+     "title": "China’s $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+     "link": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 07:30:21",
+     "published": "2026-12-08T07:30:21",
+     "epoch": 1796682621
+    },
+    {
+     "title": "Barclays cuts Smithfield Foods stock rating on pork market weakness",
+     "link": "https://www.investing.com/news/analyst-ratings/barclays-cuts-smithfield-foods-stock-rating-on-pork-market-weakness-93CH-5072689",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 07:27:02",
+     "published": "2026-12-08T07:27:02",
+     "epoch": 1796682422
+    },
+    {
+     "title": "Barclays cuts Hormel Foods stock rating on weak FY27 outlook",
+     "link": "https://www.investing.com/news/analyst-ratings/barclays-cuts-hormel-foods-stock-rating-on-weak-fy27-outlook-93CH-5072686",
+     "source": "Investing.com",
+     "published_raw": "2026-12-08 07:26:51",
+     "published": "2026-12-08T07:26:51",
+     "epoch": 1796682411
+    }
+   ]
+  },
+  {
+   "source": "Motley Fool",
+   "items": [
+    {
+     "title": "Leopold Aschenbrenner's AI Hedge Fund Lost 65% in a Quarter. Half Its Money Is Now in Anthropic.",
+     "link": "https://www.fool.com/investing/2026/12/08/leopold-aschenbrenner-ai-hedge-fund-lost-65-in-a-quarter-half-its-money-is-now-in-anthropic/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 03:00:02 -0500",
+     "published": "2026-12-08T03:00:02-05:00",
+     "epoch": 1796716802
+    },
+    {
+     "title": "After the November AI Sell-Off, Here's What History Says the Nasdaq Will Do in 2027",
+     "link": "https://www.fool.com/investing/2026/12/08/after-the-november-ai-sell-off-here-s-what-history-says-the-nasdaq-will-do-in-2027/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 02:45:02 -0500",
+     "published": "2026-12-08T02:45:02-05:00",
+     "epoch": 1796715902
+    },
+    {
+     "title": "China Controls About 90% of Rare-Earth Magnets. 2 American Stocks Trying to Break That Grip Have Been Cut in Half or Worse.",
+     "link": "https://www.fool.com/investing/2026/12/08/china-controls-about-90-of-rare-earth-magnets-2-american-stocks-trying-to-break-that-grip-have-been-cut-in-half-or-worse/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 02:16:04 -0500",
+     "published": "2026-12-08T02:16:04-05:00",
+     "epoch": 1796714164
+    },
+    {
+     "title": "Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter",
+     "link": "https://www.fool.com/investing/2026/12/08/cathie-wood-goes-bargain-hunting-2-growth-stocks-ark-bought-last-quarter/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 01:35:02 -0500",
+     "published": "2026-12-08T01:35:02-05:00",
+     "epoch": 1796711702
+    },
+    {
+     "title": "Where Will Nvidia Stock Be in 5 Years?",
+     "link": "https://www.fool.com/investing/2026/12/08/where-will-nvidia-stock-be-in-5-years/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 01:00:02 -0500",
+     "published": "2026-12-08T01:00:02-05:00",
+     "epoch": 1796709602
+    },
+    {
+     "title": "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
+     "link": "https://www.fool.com/investing/2026/12/08/is-sandisk-stock-a-buy-after-its-dec-7-plunge/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Tue, 08 Dec 2026 00:23:02 -0500",
+     "published": "2026-12-08T00:23:02-05:00",
+     "epoch": 1796707382
+    },
+    {
+     "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors",
+     "link": "https://www.fool.com/investing/2026/12/07/prediction-dec-9-could-be-a-huge-day-for-nvidia-investors/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Mon, 07 Dec 2026 23:15:02 -0500",
+     "published": "2026-12-07T23:15:02-05:00",
+     "epoch": 1796703302
+    }
+   ]
+  }
+ ],
+ "analyst": [
+  {
+   "ticker": "NVDA",
+   "current": 130.87,
+   "mean": 236.59035,
+   "high": 369.0,
+   "low": 130.0,
+   "upside": 80.78272331321158
+  },
+  {
+   "ticker": "MSFT",
+   "current": 458.57,
+   "mean": 636.17645,
+   "high": 870.0,
+   "low": 440.0,
+   "upside": 38.73049916043353
+  },
+  {
+   "ticker": "GOOGL",
+   "current": 287.75,
+   "mean": 394.38742,
+   "high": 500.0,
+   "low": 300.0,
+   "upside": 37.059051259774115
+  },
+  {
+   "ticker": "META",
+   "current": 650.6,
+   "mean": 844.2607,
+   "high": 1050.0,
+   "low": 685.0,
+   "upside": 29.766477098063326
+  },
+  {
+   "ticker": "AMZN",
+   "current": 255.26,
+   "mean": 326.67368,
+   "high": 405.0,
+   "low": 230.0,
+   "upside": 27.976839301104757
+  },
+  {
+   "ticker": "JPM",
+   "current": 314.78,
+   "mean": 373.125,
+   "high": 425.0,
+   "low": 312.0,
+   "upside": 18.53516741851453
+  },
+  {
+   "ticker": "TSLA",
+   "current": 368.12,
+   "mean": 420.5134,
+   "high": 600.0,
+   "low": 128.11,
+   "upside": 14.232695860045633
+  },
+  {
+   "ticker": "WMT",
+   "current": 125.72,
+   "mean": 136.80489,
+   "high": 155.0,
+   "low": 81.0,
+   "upside": 8.817125357938277
+  },
+  {
+   "ticker": "KO",
+   "current": 96.34,
+   "mean": 99.96,
+   "high": 112.0,
+   "low": 88.0,
+   "upside": 3.7575254307660266
+  },
+  {
+   "ticker": "AAPL",
+   "current": 349.46,
+   "mean": 348.62158,
+   "high": 425.0,
+   "low": 250.0,
+   "upside": -0.23991873175756456
+  }
+ ],
+ "kpi": []
+}
