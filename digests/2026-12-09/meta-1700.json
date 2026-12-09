@@ -1,0 +1,412 @@
+{
+ "title": "世界の経済・マーケット・ニュース ダイジェスト",
+ "stamp": "2026-12-09 17:00",
+ "html_url": "https://hermes-daily-digest.ryosuke-tanimoto.workers.dev/2026-12-09/digest-20261209-1700",
+ "og_description": "S&P500 +0.48%、NASDAQ +0.84%（12/8）。日経は12/9に-1.10%で6万円割れ。FOMCは4.25%利上げを織り込み。",
+ "sections": [
+  {
+   "heading": "経済・市場",
+   "bullets": [
+    "S&P500 7,257.08（+0.48%）、NASDAQ 24,026.10（+0.84%）、ダウ 50,738.80（+0.63%）、ラッセル2000 -0.32%。",
+    "VIX 21.83（-6.15%）。日経 59,354.99（-1.10%）、ハンセン 22,413.32（-0.62%）。"
+   ]
+  },
+  {
+   "heading": "マーケット・株価（TradingView）",
+   "bullets": [
+    "赤タグ83銘柄中80銘柄を取得。上昇 48／下落 27／変わらず 1。",
+    "7974 +6.01%、2801 +4.27%。DDOG +8.15%、ZS +4.93%、ALAB -2.90%、NVDA -0.77%。"
+   ]
+  },
+  {
+   "heading": "今週の決算・注目イベント",
+   "bullets": [
+    "決算カレンダーはデータなし（MCP ツール未提供）。",
+    "FOMC 12/10 04:00 JST・予想 4.25%（利上げ）。米CPI 12/10 22:30、日銀短観 12/14。"
+   ]
+  },
+  {
+   "heading": "マーケット・ニュース（出典別）",
+   "bullets": [
+    "Bloomberg・MarketWatch・Investing.com・Motley Fool の 60 本を掲載。"
+   ]
+  },
+  {
+   "heading": "スクリーニング（Finviz）",
+   "bullets": [
+    "finviz がタイムアウトしたためデータなし。"
+   ]
+  },
+  {
+   "heading": "アナリスト動向（Yahoo Finance）",
+   "bullets": [
+    "NVDA 現在 129.86 → 平均目標 236.59（+82.2%）。GOOGL +38.0%、MSFT +33.5%。AAPL は -1.5%。"
+   ]
+  },
+  {
+   "heading": "日本株・アジア市場",
+   "bullets": [
+    "日経 59,354.99（-1.10%）で6万円割れ。7974 +6.01%、2801 +4.27%、2485 -1.02%。"
+   ]
+  },
+  {
+   "heading": "コモディティ・為替",
+   "bullets": [
+    "ドル円 161.226（+0.56%）、WTI 82.65（+0.44%）、金 3,769.32（+0.27%）、BTC 48,189.65（+0.86%）。"
+   ]
+  },
+  {
+   "heading": "セクター動向",
+   "bullets": [
+    "コミュニケーション +1.69%、テクノロジー +1.48%。素材 -1.14%、公益 -1.00%。"
+   ]
+  },
+  {
+   "heading": "世界のニュース",
+   "bullets": [
+    "Samsung が Modexus を145億ドルで買収、ホルムズのエネルギーショックがEU雇用に打撃、Spotify が人員5%削減。"
+   ]
+  },
+  {
+   "heading": "見通し・留意点",
+   "bullets": [
+    "FOMC の利上げは織り込み済み。ドットプロットと12/10のCPI次第で、10年債5%突破ならテック反発は続かない。"
+   ]
+  },
+  {
+   "heading": "総括",
+   "bullets": [
+    "大型テック主導のリバウンドと、東京の6万円割れ。上昇の裾野は狭い。"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "source": "Bloomberg",
+   "items": [
+    {
+     "title": "HSBC's Liu Says Diversification, Broad AI Exposure Key",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-09/hsbc-s-liu-says-diversification-broad-ai-exposure-key-video",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 07:56:22 GMT",
+     "published": "2026-12-09T07:56:22+00:00",
+     "epoch": 1796802982
+    },
+    {
+     "title": "Apollo Says Power a Bottleneck for Data Center Projects",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-09/apollo-says-power-a-bottleneck-for-data-center-projects-video",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 07:55:57 GMT",
+     "published": "2026-12-09T07:55:57+00:00",
+     "epoch": 1796802957
+    },
+    {
+     "title": "Volatility Is The New Normal, HSBC's Ida Liu Says",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-09/volatility-is-the-new-normal-hsbc-s-ida-liu-says-video",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 07:38:37 GMT",
+     "published": "2026-12-09T07:38:37+00:00",
+     "epoch": 1796801917
+    },
+    {
+     "title": "Hormuz Energy Shock Hit EU Jobs, says EU Commissioner",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-09/hormuz-energy-shock-hit-eu-jobs-says-eu-commissioner-video",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 07:35:32 GMT",
+     "published": "2026-12-09T07:35:32+00:00",
+     "epoch": 1796801732
+    },
+    {
+     "title": "UK’s Consumer Stocks Lose Their Defensive Appeal",
+     "link": "https://www.bloomberg.com/news/newsletters/2026-12-09/uk-s-consumer-stocks-lose-their-defensive-appeal",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 07:35:01 GMT",
+     "published": "2026-12-09T07:35:01+00:00",
+     "epoch": 1796801701
+    },
+    {
+     "title": "Dangote Eyes Supplying Half of Africa’s Fuel With Egypt Refinery",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-09/dangote-eyes-supplying-half-of-africa-s-fuel-with-egypt-refinery",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 07:34:15 GMT",
+     "published": "2026-12-09T07:34:15+00:00",
+     "epoch": 1796801655
+    },
+    {
+     "title": "Carlsberg Is Said to Value India Unit at $2.7 Billion for IPO",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-09/carlsberg-is-said-to-value-india-unit-at-2-7-billion-for-ipo",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 07:33:39 GMT",
+     "published": "2026-12-09T07:33:39+00:00",
+     "epoch": 1796801619
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "items": [
+    {
+     "title": "How to stop money anxiety from ruining your holidays",
+     "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 04:08:00 GMT",
+     "published": "2026-12-09T04:08:00+00:00",
+     "epoch": 1796789280
+    },
+    {
+     "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+     "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 02:30:00 GMT",
+     "published": "2026-12-09T02:30:00+00:00",
+     "epoch": 1796783400
+    },
+    {
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 02:15:00 GMT",
+     "published": "2026-12-09T02:15:00+00:00",
+     "epoch": 1796782500
+    },
+    {
+     "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+     "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 01:03:00 GMT",
+     "published": "2026-12-09T01:03:00+00:00",
+     "epoch": 1796778180
+    },
+    {
+     "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+     "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 00:31:00 GMT",
+     "published": "2026-12-09T00:31:00+00:00",
+     "epoch": 1796776260
+    },
+    {
+     "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+     "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Tue, 08 Dec 2026 23:15:00 GMT",
+     "published": "2026-12-08T23:15:00+00:00",
+     "epoch": 1796771700
+    },
+    {
+     "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+     "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Tue, 08 Dec 2026 22:26:00 GMT",
+     "published": "2026-12-08T22:26:00+00:00",
+     "epoch": 1796768760
+    }
+   ]
+  },
+  {
+   "source": "Investing.com",
+   "items": [
+    {
+     "title": "Cohort H1 2027 slides: record revenue, SEA charge clouds profit",
+     "link": "https://www.investing.com/news/company-news/cohort-h1-2027-slides-record-revenue-sea-charge-clouds-profit-93CH-5075545",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 07:50:30",
+     "published": "2026-12-09T07:50:30",
+     "epoch": 1796770230
+    },
+    {
+     "title": "KKR, Blackstone lead race to become Tepco’s strategic partner - Reuters",
+     "link": "https://www.investing.com/news/stock-market-news/kkr-blackstone-lead-race-to-become-tepcos-strategic-partner--reuters-5075542",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 07:49:53",
+     "published": "2026-12-09T07:49:53",
+     "epoch": 1796770193
+    },
+    {
+     "title": "Diageo stock rating upgraded by BNP Paribas Exane on cost savings, upside potential",
+     "link": "https://www.investing.com/news/analyst-ratings/diageo-stock-rating-upgraded-by-bnp-paribas-exane-on-cost-savings-upside-potential-93CH-5075538",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 07:47:58",
+     "published": "2026-12-09T07:47:58",
+     "epoch": 1796770078
+    },
+    {
+     "title": "Cactus director Gary Rosenthal buys $821,612 in common stock",
+     "link": "https://www.investing.com/news/insider-trading-news/cactus-director-gary-rosenthal-buys-821612-in-common-stock-93CH-5075537",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 07:46:17",
+     "published": "2026-12-09T07:46:17",
+     "epoch": 1796769977
+    },
+    {
+     "title": "Streamex director buys $35,700 in common stock",
+     "link": "https://www.investing.com/news/insider-trading-news/streamex-director-buys-35700-in-common-stock-93CH-5075536",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 07:46:13",
+     "published": "2026-12-09T07:46:13",
+     "epoch": 1796769973
+    },
+    {
+     "title": "American Homes 4 Rent CFO sells $83,562 in common stock",
+     "link": "https://www.investing.com/news/insider-trading-news/american-homes-4-rent-cfo-sells-83562-in-common-stock-93CH-5075534",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 07:45:50",
+     "published": "2026-12-09T07:45:50",
+     "epoch": 1796769950
+    },
+    {
+     "title": "Towerview buys $2,767 in Gyrodyne stock",
+     "link": "https://www.investing.com/news/insider-trading-news/towerview-buys-2767-in-gyrodyne-stock-93CH-5075533",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 07:45:48",
+     "published": "2026-12-09T07:45:48",
+     "epoch": 1796769948
+    }
+   ]
+  },
+  {
+   "source": "Motley Fool",
+   "items": [
+    {
+     "title": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
+     "link": "https://www.fool.com/investing/2026/12/09/greg-abel-is-holding-on-to-warren-buffett-s-coca-cola-stake-new-investors-should-be-patient/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 02:05:02 -0500",
+     "published": "2026-12-09T02:05:02-05:00",
+     "epoch": 1796799902
+    },
+    {
+     "title": "Could Buying Sterling Infrastructure Stock Before 2027 Set You Up for Life?",
+     "link": "https://www.fool.com/investing/2026/12/09/could-buying-stock-stock-before-2027-set-you-up-for-life/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 02:05:02 -0500",
+     "published": "2026-12-09T02:05:02-05:00",
+     "epoch": 1796799902
+    },
+    {
+     "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
+     "link": "https://www.fool.com/investing/2026/12/09/if-you-d-invested-10000-in-spacex-at-its-ipo-heres-how-much-youd-have-today/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 01:30:02 -0500",
+     "published": "2026-12-09T01:30:02-05:00",
+     "epoch": 1796797802
+    },
+    {
+     "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.",
+     "link": "https://www.fool.com/investing/2026/12/09/jensen-huang-is-back-at-nvidia-these-stocks-could-be-surprise-winners/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 01:30:02 -0500",
+     "published": "2026-12-09T01:30:02-05:00",
+     "epoch": 1796797802
+    },
+    {
+     "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?",
+     "link": "https://www.fool.com/investing/2026/12/09/chip-stocks-plunged-in-november-is-it-time-to-buy-semiconductor-stocks-for-2027/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 01:07:16 -0500",
+     "published": "2026-12-09T01:07:16-05:00",
+     "epoch": 1796796436
+    },
+    {
+     "title": "e.l.f. Beauty: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://www.fool.com/earnings/takeaways/2026/12/09/e-l-f-beauty-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 00:16:15 -0500",
+     "published": "2026-12-09T00:16:15-05:00",
+     "epoch": 1796793375
+    },
+    {
+     "title": "AI Token Use Skyrocketed This Year. Here's What It Means for Anthropic in 2027",
+     "link": "https://www.fool.com/investing/2026/12/09/ai-token-use-skyrocketed-this-year-here-s-what-it-means-for-anthropic-in-2027/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 00:07:45 -0500",
+     "published": "2026-12-09T00:07:45-05:00",
+     "epoch": 1796792865
+    }
+   ]
+  }
+ ],
+ "analyst": [
+  {
+   "ticker": "NVDA",
+   "current": 129.86,
+   "mean": 236.59035,
+   "high": 369.0,
+   "low": 130.0,
+   "upside": 82.18878022485751
+  },
+  {
+   "ticker": "GOOGL",
+   "current": 284.55,
+   "mean": 392.67126,
+   "high": 500.0,
+   "low": 300.0,
+   "upside": 37.9972799156563
+  },
+  {
+   "ticker": "MSFT",
+   "current": 476.88,
+   "mean": 636.5469,
+   "high": 870.0,
+   "low": 440.0,
+   "upside": 33.481567689984914
+  },
+  {
+   "ticker": "META",
+   "current": 660.62,
+   "mean": 842.9173,
+   "high": 1050.0,
+   "low": 685.0,
+   "upside": 27.594880566740326
+  },
+  {
+   "ticker": "AMZN",
+   "current": 259.43,
+   "mean": 326.64624,
+   "high": 405.0,
+   "low": 230.0,
+   "upside": 25.90920094052344
+  },
+  {
+   "ticker": "JPM",
+   "current": 311.53,
+   "mean": 372.91666,
+   "high": 425.0,
+   "low": 312.0,
+   "upside": 19.704895194684305
+  },
+  {
+   "ticker": "TSLA",
+   "current": 364.7,
+   "mean": 411.44025,
+   "high": 600.0,
+   "low": 128.11,
+   "upside": 12.81608171099534
+  },
+  {
+   "ticker": "WMT",
+   "current": 126.31,
+   "mean": 136.80489,
+   "high": 155.0,
+   "low": 81.0,
+   "upside": 8.30883540495606
+  },
+  {
+   "ticker": "KO",
+   "current": 97.05,
+   "mean": 100.32,
+   "high": 112.0,
+   "low": 88.0,
+   "upside": 3.369397217928899
+  },
+  {
+   "ticker": "AAPL",
+   "current": 354.05,
+   "mean": 348.62158,
+   "high": 425.0,
+   "low": 250.0,
+   "upside": -1.5332354187261734
+  }
+ ],
+ "kpi": []
+}
