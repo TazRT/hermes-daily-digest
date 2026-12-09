@@ -1,0 +1,413 @@
+{
+ "title": "世界の経済・マーケット・ニュース ダイジェスト",
+ "stamp": "2026-12-10 07:00",
+ "html_url": "https://hermes-daily-digest.ryosuke-tanimoto.workers.dev/2026-12-10/digest-20261210-0700",
+ "og_description": "FRBが0.25%利上げを全会一致で決定、10年債は4.955%へ低下。S&P500 +0.01%（12/9終値）。日経は12/9に-1.10%で6万円割れ。",
+ "sections": [
+  {
+   "heading": "経済・市場",
+   "bullets": [
+    "S&P500 7,258.07（+0.01%）、NASDAQ 24,063.38（+0.16%）、ダウ 50,735.17（-0.01%）、ラッセル2000 +0.68%。VIX 20.73（-5.04%）。",
+    "FRBが0.25%利上げを全会一致で決定、2027年も複数回の利上げ見通し。10年債は4.955%へ低下。日経 59,354.99（-1.10%）、ハンセン 22,443.29（-0.49%）。"
+   ]
+  },
+  {
+   "heading": "マーケット・株価（TradingView）",
+   "bullets": [
+    "赤タグ83銘柄中80銘柄を取得。上昇 41／下落 34／変わらず 1。",
+    "NU +8.49%、ALAB +6.06%、7974 +6.01%。CRM -4.70%、S -4.66%、ZS -4.28%。"
+   ]
+  },
+  {
+   "heading": "今週の決算・注目イベント",
+   "bullets": [
+    "決算・経済カレンダーはデータなし（ツール未提供／コール上限）。",
+    "12/9 発表: アドビ弱い見通し、ブロードコムはQ1予想超過。本日22:30に米CPI（11月分）の予定。"
+   ]
+  },
+  {
+   "heading": "マーケット・ニュース（出典別）",
+   "bullets": [
+    "Bloomberg・MarketWatch・Investing.com・Motley Fool の 60 本を掲載。"
+   ]
+  },
+  {
+   "heading": "スクリーニング（Finviz）",
+   "bullets": [
+    "finviz が空応答のためデータなし。"
+   ]
+  },
+  {
+   "heading": "アナリスト動向（Yahoo Finance）",
+   "bullets": [
+    "NVDA 現在 132.82 → 平均目標 236.59（+78.1%）。MSFT・GOOGL +39.0%。AAPL は -1.0%。"
+   ]
+  },
+  {
+   "heading": "日本株・アジア市場",
+   "bullets": [
+    "日経 59,354.99（-1.10%）で6万円割れ。7974 +6.01%、2801 +4.27%、2485 -1.02%。",
+    "アジアETF: VNM +2.02%、SMIN +0.08%。EPI -2.85%、EIDO -1.40%。"
+   ]
+  },
+  {
+   "heading": "コモディティ・為替",
+   "bullets": [
+    "ドル円 160.995（+0.18%）、WTI 82.32（+0.04%）、金 3,832.37（+1.94%）、BTC 49,983.66（+5.45%）。"
+   ]
+  },
+  {
+   "heading": "セクター動向",
+   "bullets": [
+    "素材 +1.27%、工業 +1.09%、テクノロジー +0.83%。ヘルスケア -0.70%、生活必需品 -0.64%、金融 -0.30%。"
+   ]
+  },
+  {
+   "heading": "世界のニュース",
+   "bullets": [
+    "下院が中国製車の禁止法案を可決、NVIDIAが10-Qを遅延提出、カナダ中銀が2会合連続利上げ、ECBも追加利上げへ。"
+   ]
+  },
+  {
+   "heading": "見通し・留意点",
+   "bullets": [
+    "焦点は本日22:30の米CPI。利上げに金利が逆行安するのは景気後退を織り込む動きで、10年債の5%攻防がハイテクの方向を決める。"
+   ]
+  },
+  {
+   "heading": "総括",
+   "bullets": [
+    "指数は横ばいでも中身はソフトウェア安・半導体高の選別相場。金とBTCが利上げ下でも買われている。"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "source": "Bloomberg",
+   "items": [
+    {
+     "title": "Nvidia Files Quarterly Report Before Final SEC Deadline",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 21:44:32 GMT",
+     "published": "2026-12-09T21:44:32+00:00",
+     "epoch": 1796852672
+    },
+    {
+     "title": "Bank of Canada Raises Rates For Second Straight Meeting",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-09/bank-of-canada-raises-rates-to-fight-inflation-video",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 21:34:57 GMT",
+     "published": "2026-12-09T21:34:57+00:00",
+     "epoch": 1796852097
+    },
+    {
+     "title": "Women, Money & Power, SpaceX-Tesla Merger Nixed",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-deals-12-9-2026-video",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 21:33:55 GMT",
+     "published": "2026-12-09T21:33:55+00:00",
+     "epoch": 1796852035
+    },
+    {
+     "title": "This Fed Is Serious About Inflation, JPMorgan's Michele Says",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-09/this-fed-is-serious-about-inflation-jpm-s-michele-says-video",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 21:30:53 GMT",
+     "published": "2026-12-09T21:30:53+00:00",
+     "epoch": 1796851853
+    },
+    {
+     "title": "Colombia President Espriella Says He Was Target of Drone Attack",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-09/colombia-president-espriella-says-he-was-target-of-drone-attack",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 21:16:26 GMT",
+     "published": "2026-12-09T21:16:26+00:00",
+     "epoch": 1796850986
+    },
+    {
+     "title": "Barrick’s (B) Mining Empire Faces Reckoning After Hostage Crisis",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-09/barrick-s-b-mining-empire-faces-reckoning-after-hostage-crisis",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 21:06:06 GMT",
+     "published": "2026-12-09T21:06:06+00:00",
+     "epoch": 1796850366
+    },
+    {
+     "title": "World-Beating Aussie Bonds to Extend Rally in 2027, Funds Say",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-09/world-beating-aussie-bonds-to-extend-rally-in-2027-funds-say",
+     "source": "Bloomberg",
+     "published_raw": "Wed, 09 Dec 2026 21:04:35 GMT",
+     "published": "2026-12-09T21:04:35+00:00",
+     "epoch": 1796850275
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "items": [
+    {
+     "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+     "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 21:55:00 GMT",
+     "published": "2026-12-09T21:55:00+00:00",
+     "epoch": 1796853300
+    },
+    {
+     "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+     "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 21:48:00 GMT",
+     "published": "2026-12-09T21:48:00+00:00",
+     "epoch": 1796852880
+    },
+    {
+     "title": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle",
+     "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 21:41:00 GMT",
+     "published": "2026-12-09T21:41:00+00:00",
+     "epoch": 1796852460
+    },
+    {
+     "title": "Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
+     "link": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 21:36:00 GMT",
+     "published": "2026-12-09T21:36:00+00:00",
+     "epoch": 1796852160
+    },
+    {
+     "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+     "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 21:23:00 GMT",
+     "published": "2026-12-09T21:23:00+00:00",
+     "epoch": 1796851380
+    },
+    {
+     "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+     "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 21:06:00 GMT",
+     "published": "2026-12-09T21:06:00+00:00",
+     "epoch": 1796850360
+    },
+    {
+     "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+     "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 21:03:00 GMT",
+     "published": "2026-12-09T21:03:00+00:00",
+     "epoch": 1796850180
+    }
+   ]
+  },
+  {
+   "source": "Investing.com",
+   "items": [
+    {
+     "title": "Nvidia files delayed 10-Q; CEO Jensen Huang’s base salary reduced to $1",
+     "link": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 21:55:26",
+     "published": "2026-12-09T21:55:26",
+     "epoch": 1796820926
+    },
+    {
+     "title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
+     "link": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 21:54:52",
+     "published": "2026-12-09T21:54:52",
+     "epoch": 1796820892
+    },
+    {
+     "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+     "link": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 21:54:39",
+     "published": "2026-12-09T21:54:39",
+     "epoch": 1796820879
+    },
+    {
+     "title": "AT&T announces executive departures and related compensation agreements",
+     "link": "https://www.investing.com/news/sec-filings/att-announces-executive-departures-and-related-compensation-agreements-93CH-5077590",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 21:49:53",
+     "published": "2026-12-09T21:49:53",
+     "epoch": 1796820593
+    },
+    {
+     "title": "Boeing says layoffs will not affect 737 MAX production",
+     "link": "https://www.investing.com/news/stock-market-news/boeing-prepares-to-issue-layoff-notices-amid-737-production-problems-5075561",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 21:49:07",
+     "published": "2026-12-09T21:49:07",
+     "epoch": 1796820547
+    },
+    {
+     "title": "U-Haul declares $0.05 quarterly dividend on Series N stock",
+     "link": "https://www.investing.com/news/company-news/uhaul-declares-005-quarterly-dividend-on-series-n-stock-93CH-5077581",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 21:48:23",
+     "published": "2026-12-09T21:48:23",
+     "epoch": 1796820503
+    },
+    {
+     "title": "Compass CEO Robert Reffkin sells $1.12 million in company stock",
+     "link": "https://www.investing.com/news/insider-trading-news/compass-ceo-robert-reffkin-sells-112-million-in-company-stock-93CH-5077578",
+     "source": "Investing.com",
+     "published_raw": "2026-12-09 21:45:53",
+     "published": "2026-12-09T21:45:53",
+     "epoch": 1796820353
+    }
+   ]
+  },
+  {
+   "source": "Motley Fool",
+   "items": [
+    {
+     "title": "Stock Market Today, Dec. 9: Micron Jumps as CHIPS Act Buyback Restriction Expires",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 16:49:41 -0500",
+     "published": "2026-12-09T16:49:41-05:00",
+     "epoch": 1796852981
+    },
+    {
+     "title": "Napco: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://www.fool.com/earnings/takeaways/2026/12/09/napco-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 16:42:01 -0500",
+     "published": "2026-12-09T16:42:01-05:00",
+     "epoch": 1796852521
+    },
+    {
+     "title": "2 Reasons the 2027 Social Security COLA May Fall Short",
+     "link": "https://www.fool.com/retirement/2026/12/09/2-reasons-the-2027-social-security-cola-may-fall-short/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 16:42:01 -0500",
+     "published": "2026-12-09T16:42:01-05:00",
+     "epoch": 1796852521
+    },
+    {
+     "title": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 16:41:02 -0500",
+     "published": "2026-12-09T16:41:02-05:00",
+     "epoch": 1796852462
+    },
+    {
+     "title": "Hormel Just Raised Its Dividend for the 61st Straight Year -- Then Crashed 17%. Now Yielding Over 6%, Is This Dividend King a Buy for 2027?",
+     "link": "https://www.fool.com/investing/2026/12/09/hormel-just-raised-its-dividend-for-the-61st-straight-year-then-crashed-17-now-yielding-over-6-is-this-dividend-king-a-buy-for-2027/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 16:30:02 -0500",
+     "published": "2026-12-09T16:30:02-05:00",
+     "epoch": 1796851802
+    },
+    {
+     "title": "2 Reasons to Avoid a Roth IRA in 2027",
+     "link": "https://www.fool.com/retirement/2026/12/09/2-reasons-to-avoid-a-roth-ira-in-2027/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 16:30:02 -0500",
+     "published": "2026-12-09T16:30:02-05:00",
+     "epoch": 1796851802
+    },
+    {
+     "title": "Applied Materials vs. SK Hynix: Which Tech Stock Is a Better Buy for 2027?",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-materials-vs-sk-hynix-which-tech-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Wed, 09 Dec 2026 16:30:02 -0500",
+     "published": "2026-12-09T16:30:02-05:00",
+     "epoch": 1796851802
+    }
+   ]
+  }
+ ],
+ "analyst": [
+  {
+   "ticker": "NVDA",
+   "current": 132.82,
+   "mean": 236.59035,
+   "high": 369.0,
+   "low": 130.0,
+   "upside": 78.12855744616776
+  },
+  {
+   "ticker": "MSFT",
+   "current": 457.89,
+   "mean": 636.5469,
+   "high": 870.0,
+   "low": 440.0,
+   "upside": 39.01742776649415
+  },
+  {
+   "ticker": "GOOGL",
+   "current": 282.54,
+   "mean": 392.67126,
+   "high": 500.0,
+   "low": 300.0,
+   "upside": 38.97899766404757
+  },
+  {
+   "ticker": "META",
+   "current": 651.17,
+   "mean": 842.9173,
+   "high": 1050.0,
+   "low": 685.0,
+   "upside": 29.44658076999862
+  },
+  {
+   "ticker": "AMZN",
+   "current": 257.55,
+   "mean": 326.64624,
+   "high": 405.0,
+   "low": 230.0,
+   "upside": 26.828281887012217
+  },
+  {
+   "ticker": "JPM",
+   "current": 312.69,
+   "mean": 372.91666,
+   "high": 425.0,
+   "low": 312.0,
+   "upside": 19.26082062106239
+  },
+  {
+   "ticker": "TSLA",
+   "current": 349.02,
+   "mean": 409.7393,
+   "high": 600.0,
+   "low": 128.11,
+   "upside": 17.39708326170421
+  },
+  {
+   "ticker": "WMT",
+   "current": 126.22,
+   "mean": 136.80489,
+   "high": 155.0,
+   "low": 81.0,
+   "upside": 8.386064015211536
+  },
+  {
+   "ticker": "KO",
+   "current": 96.08,
+   "mean": 100.64,
+   "high": 112.0,
+   "low": 88.0,
+   "upside": 4.746044962531226
+  },
+  {
+   "ticker": "AAPL",
+   "current": 352.27,
+   "mean": 348.62158,
+   "high": 425.0,
+   "low": 250.0,
+   "upside": -1.035688534362843
+  }
+ ],
+ "kpi": []
+}
