@@ -90,22 +90,32 @@ footer{color:var(--mut);font-size:10.5px;margin-top:24px;line-height:1.7;border-
  .sent .big{color:#f8fafc}.sent .lab{color:#cbd5e1}.sent .pin{background:#f8fafc}
 }
 </style>
-<section id="hermes-sentiment">
-<style id="hermes-compare-css">
-.cmp-wrap{overflow-x:auto;margin:8px 0 20px}
-.cmp{border-collapse:collapse;width:100%;font-size:13px}
-.cmp th{font-weight:600;font-size:11px;color:#64748b;text-align:right;padding:6px 8px;border-bottom:1px solid #e2e8f0;white-space:nowrap}
-.cmp th:first-child,.cmp td:first-child{text-align:left}
-.cmp td{padding:6px 8px;border-bottom:1px solid #eef2f7;white-space:nowrap;font-variant-numeric:tabular-nums}
-.cmp .v{font-weight:600}
-.cmp .asof{color:#94a3b8;font-size:10px;font-weight:400}
-.cmp .p{color:#16a34a}.cmp .n{color:#e5484d}
-.cmp .b{height:3px;border-radius:999px;background:#e5e7eb;margin-top:3px;width:44px;overflow:hidden}
-.cmp .b>i{display:block;height:100%;border-radius:999px}
-.cmp .b.p>i{background:#16a34a}.cmp .b.n>i{background:#e5484d}
-@media (prefers-color-scheme:dark){.cmp th{border-color:#2a3444}.cmp td{border-color:#1f2937}.cmp .b{background:#2a3444}}
+
+<style id="hermes-sentiment-css">
+.sent-wrap{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 18px}
+.sent{flex:1 1 260px;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;background:#fff}
+.sent h3{margin:0 0 4px;font-size:12px;letter-spacing:.04em;color:#64748b;font-weight:600}
+.sent .big{font-size:34px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.sent .lab{font-size:13px;color:#334155;margin-top:2px}
+.sent .meter{height:8px;border-radius:999px;background:linear-gradient(90deg,#e5484d 0%,#f59e0b 45%,#16a34a 100%);position:relative;margin:10px 0 6px}
+.sent .pin{position:absolute;top:-4px;width:4px;height:16px;border-radius:2px;background:#0f172a;transform:translateX(-2px)}
+.sent .sub{font-size:11px;color:#64748b}
+.sent .bb{display:flex;height:10px;border-radius:999px;overflow:hidden;margin:10px 0 6px}
+.sent .bb .b{background:#16a34a}.sent .bb .r{background:#e5484d}
+.sent .comp{display:block;margin:10px 0 12px}
+.sent .comp .bar{height:7px;border-radius:999px;background:#eef2f7;overflow:hidden}
+.sent .comp .bar>i{display:block;height:100%;border-radius:999px}
+.sent .comp .v{font-size:16px;font-weight:700;line-height:1.2;margin-top:3px;font-variant-numeric:tabular-nums;color:#1e293b}
+.sent .comp .n{font-size:11.5px;color:#64748b;margin-top:0}
+.sent .pc{font-size:12px;color:#475569;line-height:1.6;margin-top:6px}
+.sent .pc b{color:#0f172a}
+@media (prefers-color-scheme:dark){
+ .sent .comp .n,.sent .comp .v{color:#cbd5e1}.sent .comp .bar{background:#1f2937}
+ .sent{background:#111827;border-color:#1f2937}
+ .sent .big{color:#f8fafc}.sent .lab{color:#cbd5e1}.sent .pin{background:#f8fafc}
+}
 </style>
-<section id="hermes-compare"><h2>比較（前日・前週・前月・3ヶ月・前年）</h2><div class="cmp-wrap"><table class="cmp"><thead><tr><th>銘柄</th><th>現在値</th><th>前日</th><th>前週</th><th>前月</th><th>3ヶ月</th><th>前年</th></tr></thead><tbody><tr><td><strong>S&P500</strong><br><small class="asof">基準 12-08</small></td><td class="v">7257.08</td><td><span class="v p">+0.48%</span><div class="b p"><i style="width:5%"></i></div></td><td><span class="v n">-1.99%</span><div class="b n"><i style="width:20%"></i></div></td><td><span class="v n">-1.62%</span><div class="b n"><i style="width:16%"></i></div></td><td><span class="v n">-4.97%</span><div class="b n"><i style="width:50%"></i></div></td><td><span class="v p">+6.09%</span><div class="b p"><i style="width:61%"></i></div></td></tr><tr><td><strong>NASDAQ</strong><br><small class="asof">基準 12-08</small></td><td class="v">24026.11</td><td><span class="v p">+0.84%</span><div class="b p"><i style="width:8%"></i></div></td><td><span class="v n">-3.12%</span><div class="b n"><i style="width:31%"></i></div></td><td><span class="v n">-2.25%</span><div class="b n"><i style="width:22%"></i></div></td><td><span class="v n">-8.48%</span><div class="b n"><i style="width:85%"></i></div></td><td><span class="v p">+1.91%</span><div class="b p"><i style="width:19%"></i></div></td></tr><tr><td><strong>ダウ</strong><br><small class="asof">基準 12-08</small></td><td class="v">50738.8</td><td><span class="v p">+0.63%</span><div class="b p"><i style="width:6%"></i></div></td><td><span class="v n">-0.39%</span><div class="b n"><i style="width:4%"></i></div></td><td><span class="v n">-1.07%</span><div class="b n"><i style="width:11%"></i></div></td><td><span class="v n">-3.13%</span><div class="b n"><i style="width:31%"></i></div></td><td><span class="v p">+6.68%</span><div class="b p"><i style="width:67%"></i></div></td></tr><tr><td><strong>ラッセル2000</strong><br><small class="asof">基準 12-08</small></td><td class="v">2716.49</td><td><span class="v n">-0.32%</span><div class="b n"><i style="width:3%"></i></div></td><td><span class="v n">-1.79%</span><div class="b n"><i style="width:18%"></i></div></td><td><span class="v n">-1.37%</span><div class="b n"><i style="width:14%"></i></div></td><td><span class="v n">-7.01%</span><div class="b n"><i style="width:70%"></i></div></td><td><span class="v p">+7.53%</span><div class="b p"><i style="width:75%"></i></div></td></tr><tr><td><strong>VIX</strong><br><small class="asof">基準 12-08</small></td><td class="v">21.83</td><td><span class="v n">-6.15%</span><div class="b n"><i style="width:62%"></i></div></td><td><span class="v p">+13.34%</span><div class="b p"><i style="width:100%"></i></div></td><td><span class="v p">+9.59%</span><div class="b p"><i style="width:96%"></i></div></td><td><span class="v p">+22.37%</span><div class="b p"><i style="width:100%"></i></div></td><td><span class="v p">+38.43%</span><div class="b p"><i style="width:100%"></i></div></td></tr><tr><td><strong>日経225</strong></td><td class="v">59354.99</td><td><span class="v n">-1.10%</span><div class="b n"><i style="width:11%"></i></div></td><td><span class="v n">-2.11%</span><div class="b n"><i style="width:21%"></i></div></td><td><span class="v p">+0.99%</span><div class="b p"><i style="width:10%"></i></div></td><td><span class="v n">-7.57%</span><div class="b n"><i style="width:76%"></i></div></td><td><span class="v p">+17.17%</span><div class="b p"><i style="width:100%"></i></div></td></tr><tr><td><strong>ハンセン</strong></td><td class="v">22427.73</td><td><span class="v n">-0.55%</span><div class="b n"><i style="width:6%"></i></div></td><td><span class="v n">-1.04%</span><div class="b n"><i style="width:10%"></i></div></td><td><span class="v n">-8.67%</span><div class="b n"><i style="width:87%"></i></div></td><td><span class="v n">-11.27%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v n">-11.82%</span><div class="b n"><i style="width:100%"></i></div></td></tr><tr><td><strong>ドル円</strong></td><td class="v">161.19</td><td><span class="v p">+0.54%</span><div class="b p"><i style="width:5%"></i></div></td><td><span class="v p">+0.30%</span><div class="b p"><i style="width:3%"></i></div></td><td><span class="v p">+2.03%</span><div class="b p"><i style="width:20%"></i></div></td><td><span class="v p">+4.34%</span><div class="b p"><i style="width:43%"></i></div></td><td><span class="v p">+3.66%</span><div class="b p"><i style="width:37%"></i></div></td></tr><tr><td><strong>米10年</strong><br><small class="asof">基準 12-08</small></td><td class="v">5.0</td><td><span class="v p">0.00%</span><div class="b p"><i style="width:3%"></i></div></td><td><span class="v n">-0.99%</span><div class="b n"><i style="width:10%"></i></div></td><td><span class="v p">+2.98%</span><div class="b p"><i style="width:30%"></i></div></td><td><span class="v p">+3.45%</span><div class="b p"><i style="width:34%"></i></div></td><td><span class="v p">+19.94%</span><div class="b p"><i style="width:100%"></i></div></td></tr><tr><td><strong>金</strong></td><td class="v">3795.1</td><td><span class="v n">-0.05%</span><div class="b n"><i style="width:3%"></i></div></td><td><span class="v p">+3.14%</span><div class="b p"><i style="width:31%"></i></div></td><td><span class="v n">-7.76%</span><div class="b n"><i style="width:78%"></i></div></td><td><span class="v n">-13.89%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v n">-10.41%</span><div class="b n"><i style="width:100%"></i></div></td></tr><tr><td><strong>WTI</strong></td><td class="v">82.66</td><td><span class="v p">+0.45%</span><div class="b p"><i style="width:4%"></i></div></td><td><span class="v n">-4.98%</span><div class="b n"><i style="width:50%"></i></div></td><td><span class="v n">-4.82%</span><div class="b n"><i style="width:48%"></i></div></td><td><span class="v n">-19.34%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v p">+41.91%</span><div class="b p"><i style="width:100%"></i></div></td></tr><tr><td><strong>BTC</strong></td><td class="v">48236.41</td><td><span class="v p">+1.99%</span><div class="b p"><i style="width:20%"></i></div></td><td><span class="v p">+6.35%</span><div class="b p"><i style="width:64%"></i></div></td><td><span class="v n">-23.42%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v n">-42.08%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v n">-29.15%</span><div class="b n"><i style="width:100%"></i></div></td></tr></tbody></table></div><p style="font-size:11px;color:#64748b">基準: 2026-12-09 17:08 / 変化率（米10年は利回り指数の変化率）</p></section><h2>センチメント（恐怖・強気）</h2><div class="sent-wrap"><div class="sent"><h3>FEAR &amp; GREED（CNN）</h3><div class="big">30.6</div><div class="lab">恐怖</div><div class="meter"><span class="pin" style="left:30.6%"></span></div><div class="sub">前日 30.7／1週 43.2／1ヶ月 31.5／1年 40.9</div></div><div class="sent"><h3>ブルベア（強気／弱気）</h3><div class="big">+19.2</div><div class="lab">強気 59.6% ／ 弱気 40.4%</div><div class="bb"><span class="b" style="width:59.6%"></span><span class="r" style="width:40.4%"></span></div><div class="sub">出所: S&amp;P500 200日線ブレッドス</div></div><div class="sent"><h3>F&amp;G の内訳（0=恐怖 / 100=強欲）</h3><div class="comp"><span class="n">株価モメンタム</span><span class="bar"><i style="width:8%;background:#e5484d"></i></span><span class="v">8</span></div><div class="comp"><span class="n">株価の強さ</span><span class="bar"><i style="width:31%;background:#e5484d"></i></span><span class="v">31</span></div><div class="comp"><span class="n">ブレッドス</span><span class="bar"><i style="width:59%;background:#16a34a"></i></span><span class="v">59</span></div><div class="comp"><span class="n">プットコール</span><span class="bar"><i style="width:27%;background:#e5484d"></i></span><span class="v">27</span></div><div class="comp"><span class="n">VIX</span><span class="bar"><i style="width:50%;background:#f59e0b"></i></span><span class="v">50</span></div><div class="comp"><span class="n">ジャンク債</span><span class="bar"><i style="width:18%;background:#e5484d"></i></span><span class="v">18</span></div><div class="comp"><span class="n">安全資産</span><span class="bar"><i style="width:22%;background:#e5484d"></i></span><span class="v">22</span></div></div></div></section><h2 style="margin-top:6px">市場の読み解き</h2>
+<section id="hermes-sentiment"><h2>センチメント（恐怖・強気）</h2><div class="sent-wrap"><div class="sent"><h3>FEAR &amp; GREED（CNN）</h3><div class="big">28.8</div><div class="lab">恐怖</div><div class="meter"><span class="pin" style="left:28.8%"></span></div><div class="sub">前日 30.7／1週 43.2／1ヶ月 31.5／1年 40.9</div></div><div class="sent"><h3>ブルベア（強気／弱気）</h3><div class="big">+17.6</div><div class="lab">強気 58.8% ／ 弱気 41.2%</div><div class="bb"><span class="b" style="width:58.8%"></span><span class="r" style="width:41.2%"></span></div><div class="sub">出所: S&amp;P500 200日線ブレッドス</div></div><div class="sent"><h3>F&amp;G の内訳（0=恐怖 / 100=強欲）</h3><div class="comp"><div class="bar"><i style="width:8%;background:#e5484d"></i></div><div class="v">8</div><div class="n">株価モメンタム</div></div><div class="comp"><div class="bar"><i style="width:31%;background:#e5484d"></i></div><div class="v">31</div><div class="n">株価の強さ</div></div><div class="comp"><div class="bar"><i style="width:60%;background:#16a34a"></i></div><div class="v">60</div><div class="n">ブレッドス</div></div><div class="comp"><div class="bar"><i style="width:25%;background:#e5484d"></i></div><div class="v">25</div><div class="n">プットコール</div></div><div class="comp"><div class="bar"><i style="width:50%;background:#f59e0b"></i></div><div class="v">50</div><div class="n">VIX</div></div><div class="comp"><div class="bar"><i style="width:14%;background:#e5484d"></i></div><div class="v">14</div><div class="n">ジャンク債</div></div><div class="comp"><div class="bar"><i style="width:14%;background:#e5484d"></i></div><div class="v">14</div><div class="n">安全資産</div></div></div><div class="sent"><h3>プットコール・レシオ</h3><div class="big">25</div><div class="lab">0=弱気 ／ 100=強気　極度の恐怖・弱気寄り（ヘッジ需要が高い）</div><div class="comp"><div class="bar"><i style="width:25%;background:#e5484d"></i></div><div class="v">25</div><div class="n">プットコール（CNN F&amp;Gの正規化スコア）</div></div><div class="pc">プット（下落への保険）がコール（上昇への賭け）より多く買われているほど<b>弱気</b>。極端な弱気は contrarian では強気サインになる。生の比率は CBOE の日次データで確認。</div></div></div></section><h2>センチメント（恐怖・強気）</h2></section><h2 style="margin-top:6px">市場の読み解き</h2>
 <ul>
 <li>米国株は 12/8 に続伸。S&amp;P 500 7,257.08（+0.48%）、ダウ 50,738.80（+0.63%）、NASDAQ 24,026.10（+0.84%）で、前日に売られたソフトウェア・サイバーが買い戻された。</li>
 <li>ラッセル2000 は 2,716.49（-0.32%）と逆行安。VIX は 21.83（-6.15%）へ低下し、大型テック中心のリバウンドであることを示す。</li>
@@ -145,12 +155,16 @@ footer{color:var(--mut);font-size:10.5px;margin-top:24px;line-height:1.7;border-
 出典: 株価・金利・マクロ指標は TradingView MCP（スナップショット tv-2026-12-09-1700.json）、指数・VIX・目標株価は Yahoo Finance、セクターは Yahoo Finance のセクターETF、ニュースは Bloomberg / MarketWatch / Investing.com / Motley Fool の RSS、USD/JPY・WTI は yfinance。Finviz スクリーナーはタイムアウトのため未掲載、決算カレンダーは MCP ツール未提供。数値は同日の Markdown・Notion ページと同一スナップショット。quote欠損 3 銘柄は集計から除外。投資判断は自己責任で。
 </footer>
 </div>
+
+
+
 <style id="hermes-bars-css">
 .num{font-variant-numeric:tabular-nums;font-weight:700}
 .num.up{color:#16a34a}.num.down{color:#e5484d}
 .hbar{height:6px;border-radius:999px;background:#e5e7eb;overflow:hidden;margin:4px 0 10px;max-width:220px}
 .hbar>i{display:block;height:100%;border-radius:999px}
 .hbar.up>i{background:linear-gradient(90deg,#16a34a,#4ade80)}
+.hbl{font-size:10px;color:#94a3b8;margin:2px 0 8px;line-height:1.3}
 .hbar.down>i{background:linear-gradient(90deg,#e5484d,#f87171)}
 td .hbar,th .hbar{height:3px;width:56px;max-width:56px;margin:3px 0 0}
 @media (prefers-color-scheme:dark){.hbar{background:#2a3444}}
@@ -171,8 +185,17 @@ td .hbar,th .hbar{height:3px;width:56px;max-width:56px;margin:3px 0 0}
     var pct = Math.min(100, Math.max(3, Math.abs(v) / 5 * 100));
     var cls = v >= 0 ? 'up' : 'down';
     el.classList.add('num', cls);
+    var cap = '';
+    var tr = el.closest('tr');
+    if (tr) {
+      var head = tr.querySelector('th,td');
+      if (head && head !== el) {
+        var h = (head.textContent||'').trim();
+        if (h && h.length <= 24) cap = '<div class="hbl">'+h+'</div>';
+      }
+    }
     el.insertAdjacentHTML('afterend',
-      '<div class="hbar '+cls+'"><i style="width:'+pct.toFixed(0)+'%"></i></div>');
+      '<div class="hbar '+cls+'"><i style="width:'+pct.toFixed(0)+'%"></i></div>'+cap);
   });
 })();
 </script>
