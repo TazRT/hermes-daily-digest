@@ -1,0 +1,413 @@
+{
+ "title": "世界の経済・マーケット・ニュース ダイジェスト",
+ "stamp": "2026-12-10 17:00",
+ "html_url": "https://hermes-daily-digest.ryosuke-tanimoto.workers.dev/2026-12-10/digest-20261210-1700",
+ "og_description": "FRBが0.25%利上げを全会一致で決定、10年債は4.951%へ小幅低下。S&P500 +0.01%（12/9終値）。日経は12/10に+0.77%の59,814.04。金は3,766ドルへ-1.73%。",
+ "sections": [
+  {
+   "heading": "経済・市場",
+   "bullets": [
+    "S&P500 7,258.07（+0.01%）、NASDAQ 24,063.38（+0.16%）、ダウ 50,735.17（-0.01%）、ラッセル2000 +0.68%。VIX 20.73（-5.04%）。",
+    "FRBが0.25%利上げを全会一致で決定、2027年に2回の追加利上げ見通し。10年債は4.951%へ小幅低下。日経 59,814.04（+0.77%）、ハンセン 22,461.04（+0.08%）。"
+   ]
+  },
+  {
+   "heading": "マーケット・株価（TradingView）",
+   "bullets": [
+    "赤タグ83銘柄中80銘柄を取得。上昇 41／下落 31／変わらず 4。",
+    "NU +8.49%、ALAB +6.06%、4680 +4.60%。CRM -4.70%、S -4.66%、ZS -4.28%。"
+   ]
+  },
+  {
+   "heading": "今週の決算・注目イベント",
+   "bullets": [
+    "決算カレンダーはデータなし（ツール未提供）。経済カレンダーは16件取得（CPI・短観・中国指標・ECB）。",
+    "本日22:30の米CPI（コア前月比+0.2%／前年比+2.9%予想）。12/14短観、12/17 ECB。"
+   ]
+  },
+  {
+   "heading": "マーケット・ニュース（出典別）",
+   "bullets": [
+    "Bloomberg・MarketWatch・Investing.com・Motley Fool の 57 本を掲載。"
+   ]
+  },
+  {
+   "heading": "スクリーニング（Finviz）",
+   "bullets": [
+    "finviz が空応答のためデータなし。"
+   ]
+  },
+  {
+   "heading": "アナリスト動向（Yahoo Finance）",
+   "bullets": [
+    "NVDA 現在 132.82 → 平均目標 235.63（+77.4%）。MSFT・GOOGL +39.0%。AAPL は -0.8%。"
+   ]
+  },
+  {
+   "heading": "日本株・アジア市場",
+   "bullets": [
+    "日経 59,814.04（+0.77%）で6万円まで186円。4680 +4.60%、7867 +3.20%、7974 +1.53%。",
+    "アジアETF: VNM +2.02%、SMIN +0.08%。EPI -2.85%、EIDO -1.40%。"
+   ]
+  },
+  {
+   "heading": "コモディティ・為替",
+   "bullets": [
+    "ドル円 161.019（+0.18%）、WTI 82.10（+0.11%）、金 3,766.01（-1.73%）、BTC 48,390.62（-0.24%）。"
+   ]
+  },
+  {
+   "heading": "セクター動向",
+   "bullets": [
+    "素材 +1.27%、工業 +1.09%、テクノロジー +0.83%。ヘルスケア -0.70%、生活必需品 -0.64%、金融 -0.30%。"
+   ]
+  },
+  {
+   "heading": "世界のニュース",
+   "bullets": [
+    "下院が中国製車の禁止法案を可決、NVIDIAが10-Q提出で訴訟リスクを警告、三井住友信託がAT1 700億円を売却、ミュンヘン再保険が64億ユーロ目標。"
+   ]
+  },
+  {
+   "heading": "見通し・留意点",
+   "bullets": [
+    "焦点は本日22:30の米CPI。金利低下が「利上げ打ち止め」か「景気後退」かの答え合わせ。東京は6万円の攻防。"
+   ]
+  },
+  {
+   "heading": "総括",
+   "bullets": [
+    "指数は横ばいでもソフトウェア安・半導体高の選別相場。金とBTCは前日の上昇を一日で打ち消した。"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "source": "Bloomberg",
+   "items": [
+    {
+     "title": "UK Homebuilders’ Woes Deepen as Housing Market Struggles",
+     "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/uk-homebuilders-woes-deepen-as-housing-market-struggles",
+     "source": "Bloomberg",
+     "published_raw": "Thu, 10 Dec 2026 07:55:27 GMT",
+     "published": "2026-12-10T07:55:27+00:00",
+     "epoch": 1796889327
+    },
+    {
+     "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-10/indonesia-adds-white-paper-data-site-to-avert-msci-downgrade",
+     "source": "Bloomberg",
+     "published_raw": "Thu, 10 Dec 2026 07:48:03 GMT",
+     "published": "2026-12-10T07:48:03+00:00",
+     "epoch": 1796888883
+    },
+    {
+     "title": "Bank Stock Bulls See Sector’s Golden Stretch Adding Another Year",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-10/bank-bulls-see-golden-period-lasting-another-year-taking-stock",
+     "source": "Bloomberg",
+     "published_raw": "Thu, 10 Dec 2026 07:17:43 GMT",
+     "published": "2026-12-10T07:17:43+00:00",
+     "epoch": 1796887063
+    },
+    {
+     "title": "Sumitomo Mitsui Trust Sells ¥70 Billion of Riskiest Bank Bonds",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-10/sumitomo-mitsui-trust-sells-70-billion-of-riskiest-bank-bonds",
+     "source": "Bloomberg",
+     "published_raw": "Thu, 10 Dec 2026 06:58:35 GMT",
+     "published": "2026-12-10T06:58:35+00:00",
+     "epoch": 1796885915
+    },
+    {
+     "title": "FTSE 100 Live: UK Stocks Set to Outperform as Traders Digest Fed Hike",
+     "link": "https://www.bloomberg.com/news/live-blog/2026-12-10/ftse-100-live-updates-pound-gilts-bonds-fed-rates-warsh-trump-gold-prices-what-s-moving-uk-markets-right-now-markets-today-mxh78syq",
+     "source": "Bloomberg",
+     "published_raw": "Thu, 10 Dec 2026 06:51:59 GMT",
+     "published": "2026-12-10T06:51:59+00:00",
+     "epoch": 1796885519
+    },
+    {
+     "title": "Nvidia Warns of 'Material' Fines Over Taiwan Deliveries",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-10/the-china-show-12-10-2026-video",
+     "source": "Bloomberg",
+     "published_raw": "Thu, 10 Dec 2026 06:40:45 GMT",
+     "published": "2026-12-10T06:40:45+00:00",
+     "epoch": 1796884845
+    },
+    {
+     "title": "India’s Top Adviser Urges More R&D to Capture Supply Chain Gains",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-10/india-s-top-adviser-urges-more-r-d-to-capture-supply-chain-gains",
+     "source": "Bloomberg",
+     "published_raw": "Thu, 10 Dec 2026 06:35:35 GMT",
+     "published": "2026-12-10T06:35:35+00:00",
+     "epoch": 1796884535
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "items": [
+    {
+     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Thu, 10 Dec 2026 02:00:00 GMT",
+     "published": "2026-12-10T02:00:00+00:00",
+     "epoch": 1796868000
+    },
+    {
+     "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+     "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Thu, 10 Dec 2026 01:45:00 GMT",
+     "published": "2026-12-10T01:45:00+00:00",
+     "epoch": 1796867100
+    },
+    {
+     "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+     "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Thu, 10 Dec 2026 01:05:00 GMT",
+     "published": "2026-12-10T01:05:00+00:00",
+     "epoch": 1796864700
+    },
+    {
+     "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+     "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Thu, 10 Dec 2026 01:04:00 GMT",
+     "published": "2026-12-10T01:04:00+00:00",
+     "epoch": 1796864640
+    },
+    {
+     "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+     "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Thu, 10 Dec 2026 01:03:00 GMT",
+     "published": "2026-12-10T01:03:00+00:00",
+     "epoch": 1796864580
+    },
+    {
+     "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+     "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 23:24:00 GMT",
+     "published": "2026-12-09T23:24:00+00:00",
+     "epoch": 1796858640
+    },
+    {
+     "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published_raw": "Wed, 09 Dec 2026 22:52:00 GMT",
+     "published": "2026-12-09T22:52:00+00:00",
+     "epoch": 1796856720
+    }
+   ]
+  },
+  {
+   "source": "Investing.com",
+   "items": [
+    {
+     "title": "Asian equities see third month of foreign outflows as investors reassess AI bets",
+     "link": "https://www.investing.com/news/economy-news/asian-equities-see-third-month-of-foreign-outflows-as-investors-reassess-ai-bets-5078306",
+     "source": "Investing.com",
+     "published_raw": "2026-12-10 07:54:23",
+     "published": "2026-12-10T07:54:23",
+     "epoch": 1796856863
+    },
+    {
+     "title": "JPMorgan initiates Neogenomics stock with Overweight rating, $25 target",
+     "link": "https://www.investing.com/news/analyst-ratings/jpmorgan-initiates-neogenomics-stock-with-overweight-rating-25-target-93CH-5078317",
+     "source": "Investing.com",
+     "published_raw": "2026-12-10 07:50:58",
+     "published": "2026-12-10T07:50:58",
+     "epoch": 1796856658
+    },
+    {
+     "title": "Inventiva stock rating cut by TD Cowen on trial data reliability concerns",
+     "link": "https://www.investing.com/news/analyst-ratings/inventiva-stock-rating-cut-by-td-cowen-on-trial-data-reliability-concerns-93CH-5078316",
+     "source": "Investing.com",
+     "published_raw": "2026-12-10 07:50:48",
+     "published": "2026-12-10T07:50:48",
+     "epoch": 1796856648
+    },
+    {
+     "title": "Exclusive-Greenland seeks NATO mission as US yet to give timeline for new bases",
+     "link": "https://www.investing.com/news/stock-market-news/exclusivegreenland-seeks-nato-mission-as-us-yet-to-give-timeline-for-new-bases-5077077",
+     "source": "Investing.com",
+     "published_raw": "2026-12-10 07:48:55",
+     "published": "2026-12-10T07:48:55",
+     "epoch": 1796856535
+    },
+    {
+     "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
+     "link": "https://www.investing.com/news/stock-market-news/us-house-approves-chinese-car-ban-bill-but-fate-is-uncertain-in-senate-5077557",
+     "source": "Investing.com",
+     "published_raw": "2026-12-10 07:48:37",
+     "published": "2026-12-10T07:48:37",
+     "epoch": 1796856517
+    },
+    {
+     "title": "SpaceX says Arizona county approves supercomputer campus",
+     "link": "https://www.investing.com/news/stock-market-news/spacex-says-arizona-county-approves-supercomputer-campus-5078313",
+     "source": "Investing.com",
+     "published_raw": "2026-12-10 07:48:24",
+     "published": "2026-12-10T07:48:24",
+     "epoch": 1796856504
+    },
+    {
+     "title": "AudioEye director Jamil Tahir sells $152,509 in stock",
+     "link": "https://www.investing.com/news/insider-trading-news/audioeye-director-jamil-tahir-sells-152509-in-stock-93CH-5078312",
+     "source": "Investing.com",
+     "published_raw": "2026-12-10 07:45:54",
+     "published": "2026-12-10T07:45:54",
+     "epoch": 1796856354
+    }
+   ]
+  },
+  {
+   "source": "Motley Fool",
+   "items": [
+    {
+     "title": "GE Vernova Expects $250 Billion in Orders Waiting to Be Filled by the End of 2027. Here's What That Could Mean for the Stock.",
+     "link": "https://www.fool.com/investing/2026/12/10/ge-vernova-expects-250-billion-in-orders-waiting-to-be-filled-by-the-end-of-2027-heres-what-that-could-mean-for-the-stock/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Thu, 10 Dec 2026 02:30:01 -0500",
+     "published": "2026-12-10T02:30:01-05:00",
+     "epoch": 1796887801
+    },
+    {
+     "title": "2 Consumer Staples Stocks to Buy in December",
+     "link": "https://www.fool.com/investing/2026/12/10/2-consumer-staples-stocks-to-buy-in-december/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Thu, 10 Dec 2026 02:11:02 -0500",
+     "published": "2026-12-10T02:11:02-05:00",
+     "epoch": 1796886662
+    },
+    {
+     "title": "Chevron Is Spending Less on Shale and More on Venezuela and Guyana. Here's What That Says About Its Next Decade.",
+     "link": "https://www.fool.com/investing/2026/12/10/chevron-is-spending-less-on-shale-and-more-on-venezuela-and-guyana-heres-what-that-says-about-its-next-decade/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Thu, 10 Dec 2026 02:11:02 -0500",
+     "published": "2026-12-10T02:11:02-05:00",
+     "epoch": 1796886662
+    },
+    {
+     "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
+     "link": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Thu, 10 Dec 2026 01:31:02 -0500",
+     "published": "2026-12-10T01:31:02-05:00",
+     "epoch": 1796884262
+    },
+    {
+     "title": "Prediction: SpaceX Stock Will Be Worth This Much by the end of 2027",
+     "link": "https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-by-the-end-of-2027/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Thu, 10 Dec 2026 01:31:02 -0500",
+     "published": "2026-12-10T01:31:02-05:00",
+     "epoch": 1796884262
+    },
+    {
+     "title": "Gloo: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://www.fool.com/earnings/takeaways/2026/12/10/gloo-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Thu, 10 Dec 2026 00:44:06 -0500",
+     "published": "2026-12-10T00:44:06-05:00",
+     "epoch": 1796881446
+    },
+    {
+     "title": "Navan: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://www.fool.com/earnings/takeaways/2026/12/10/navan-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+     "source": "Motley Fool",
+     "published_raw": "Thu, 10 Dec 2026 00:32:50 -0500",
+     "published": "2026-12-10T00:32:50-05:00",
+     "epoch": 1796880770
+    }
+   ]
+  }
+ ],
+ "analyst": [
+  {
+   "ticker": "NVDA",
+   "current": 132.82,
+   "mean": 235.6312,
+   "high": 369.0,
+   "low": 130.0,
+   "upside": 77.40641469658185
+  },
+  {
+   "ticker": "MSFT",
+   "current": 457.89,
+   "mean": 636.5469,
+   "high": 870.0,
+   "low": 440.0,
+   "upside": 39.01742776649415
+  },
+  {
+   "ticker": "GOOGL",
+   "current": 282.54,
+   "mean": 392.67126,
+   "high": 500.0,
+   "low": 300.0,
+   "upside": 38.97899766404757
+  },
+  {
+   "ticker": "META",
+   "current": 651.17,
+   "mean": 842.9173,
+   "high": 1050.0,
+   "low": 685.0,
+   "upside": 29.44658076999862
+  },
+  {
+   "ticker": "AMZN",
+   "current": 257.55,
+   "mean": 326.64624,
+   "high": 405.0,
+   "low": 230.0,
+   "upside": 26.828281887012217
+  },
+  {
+   "ticker": "JPM",
+   "current": 312.69,
+   "mean": 372.91666,
+   "high": 425.0,
+   "low": 312.0,
+   "upside": 19.26082062106239
+  },
+  {
+   "ticker": "TSLA",
+   "current": 349.02,
+   "mean": 409.7393,
+   "high": 600.0,
+   "low": 128.11,
+   "upside": 17.39708326170421
+  },
+  {
+   "ticker": "WMT",
+   "current": 126.22,
+   "mean": 136.80489,
+   "high": 155.0,
+   "low": 81.0,
+   "upside": 8.386064015211536
+  },
+  {
+   "ticker": "KO",
+   "current": 96.08,
+   "mean": 100.64,
+   "high": 112.0,
+   "low": 88.0,
+   "upside": 4.746044962531226
+  },
+  {
+   "ticker": "AAPL",
+   "current": 352.27,
+   "mean": 349.41104,
+   "high": 425.0,
+   "low": 250.0,
+   "upside": -0.8115820251511533
+  }
+ ],
+ "kpi": []
+}
