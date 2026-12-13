@@ -1,0 +1,61 @@
+{
+  "title": "世界の経済・マーケット・ニュース ダイジェスト 2026-12-13 17:00",
+  "stamp": "2026-12-13 17:00 JST",
+  "asof": {
+    "us": "2026-12-11 NY終値",
+    "jp": "2026-12-11 東証終値",
+    "hk": "2026-12-11 香港終値",
+    "fedwatch": "2026-12-13T17:04+09:00"
+  },
+  "sections": [
+    {
+      "heading": "経済・市場"
+    },
+    {
+      "heading": "マーケット・株価（TradingView）"
+    },
+    {
+      "heading": "今週の決算・注目イベント"
+    },
+    {
+      "heading": "マーケット・ニュース（出典別）"
+    },
+    {
+      "heading": "スクリーニング（Finviz）"
+    },
+    {
+      "heading": "アナリスト動向（Yahoo Finance）"
+    },
+    {
+      "heading": "日本株・アジア市場"
+    },
+    {
+      "heading": "コモディティ・為替"
+    },
+    {
+      "heading": "セクター動向"
+    },
+    {
+      "heading": "世界のニュース"
+    },
+    {
+      "heading": "見通し・留意点"
+    },
+    {
+      "heading": "総括"
+    }
+  ],
+  "source_notes": {
+    "tradingview": "80 quotes / 83 symbols / missing [{'reason': 'Quote data not found', 'symbol': 'FRED:DFII10'}, {'reason': 'Quote data not found', 'symbol': 'INDEX:DXY'}, {'reason': 'Quote data not found', 'symbol': 'AMEX:VNM'}]",
+    "finviz": "parse error - データなし",
+    "earnings_calendar": "tool not found - データなし",
+    "economic_calendar": "13 macro events (TradingView, UTC→JST変換)",
+    "fedwatch": {
+      "implied_pct": 4.34,
+      "change_bp": 27.2,
+      "change_vs_last_run_bp": 27.2,
+      "next_fomc_probability": null,
+      "note": "TradingView quota - probability not fetched"
+    }
+  }
+}
