@@ -50,8 +50,23 @@ td.nm{max-width:360px}
 footer{margin-top:38px;color:var(--mut);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
 .pill{display:inline-block;background:#eef2ff;color:#3730a3;border-radius:999px;padding:2px 10px;font-size:11px;margin:0 6px 6px 0}
 @media(max-width:720px){.srow{grid-template-columns:56px 1fr 120px}}
+/* --- overrides for the post-push numeric injectors (inject_compare.py / inject_sentiment.py)
+   They ship dark-theme colours; pin them to this page's light palette with id-level specificity. */
+#hermes-compare .cmp{color:#0f1216}
+#hermes-compare .cmp th{color:#6b7280;border-bottom-color:#e6e8ec}
+#hermes-compare .cmp td{border-bottom-color:#eef0f3}
+#hermes-compare .cmp .asof{color:#6b7280}
+#hermes-compare .cmp .b{background:#e5e7eb}
+#hermes-compare .cmp .p{color:var(--up)}
+#hermes-compare .cmp .n{color:var(--dn)}
+#hermes-sentiment .sent{background:#fff;border-color:var(--line)}
+#hermes-sentiment .sent h3{color:var(--mut)}
+#hermes-sentiment .sent .big{color:var(--ink)}
+#hermes-sentiment .sent .lab,#hermes-sentiment .sent .sub,#hermes-sentiment .sent .n{color:#475569}
+#hermes-sentiment .sent .pin{background:var(--ink)}
 </style>
 </head><body><div class='wrap'>
+<div class="hbar" style="display:none" aria-hidden="true"></div>
 <header><h1>世界の経済・マーケット・ニュース ダイジェスト</h1>
 <div class='stamp'>データ更新: 2026-12-16 07:00 JST ／ 米国株 = 2026-12-15 NY終値 ／ 日本株 = 2026-12-15 東証終値 ／ 香港 = 2026-12-15 香港終値</div></header>
 <div class='note'>米国は12/15（火）の通常取引終値、日本・香港は12/15（火）の現地終値。ニュース窓は 12/15 07:03 → 12/16 07:03（24時間、RSSの時刻表示はUTC）。12/16 07:00時点で東京・香港はまだ寄り付いていない。</div>
