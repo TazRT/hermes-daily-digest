@@ -1,277 +1,263 @@
-<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>世界の経済・マーケット・ニュース ダイジェスト 2026-12-21</title>
-<meta property="og:title" content="世界の経済・マーケット・ニュース ダイジェスト 2026-12-21">
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>世界の経済・マーケット・ニュース ダイジェスト 2026-12-21 17:03 JST</title>
+<meta property="og:title" content="世界の経済・マーケット・ニュース ダイジェスト 2026-12-21 17:03 JST">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://hermes-daily-digest.ryosuke-tanimoto.workers.dev/2026-12-21/digest-20261221-0705">
-<meta property="og:description" content="18日の米国株は主要3指数が全面高、VIXは17.39へ急低下。週末にイラク沖でタンカー2隻が攻撃され、米上院は輸出管理法案を可決。月曜の東京は原油高と半導体規制をにらむ展開。政策金利の織り込みは実効4.35%で横ばい。">
+<meta property="og:url" content="https://hermes-daily-digest.ryosuke-tanimoto.workers.dev/2026-12-21/digest-20261221-1703">
+<meta property="og:description" content="東京は反発（日経+1.58%）、米株は18日終値。PCE・Q3GDP、輸出管理法案、中東リスクを整理。">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-:root{--bg:#f6f7f9;--fg:#111827;--muted:#6b7280;--card:#fff;--line:#e5e7eb;--up:#16a34a;--down:#e5484d;--accent:#2563eb;--soft:#f3f4f6}
-@media (prefers-color-scheme:dark){:root{--bg:#0b0f14;--fg:#e5e7eb;--muted:#9ca3af;--card:#121820;--line:#1f2937;--soft:#161d26}}
+:root{--bg:#0b1020;--card:#141b33;--line:#25304f;--tx:#e8edf7;--mut:#93a0bd;
+--up:#16a34a;--dn:#e5484d;--acc:#4f7cf7}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1080px;margin:0 auto;padding:28px 18px 60px}
-header h1{font-size:clamp(20px,3vw,30px);margin:0 0 6px;letter-spacing:.01em}
-.meta{color:var(--muted);font-size:13px;margin-bottom:22px}
-.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:0 0 26px}
-.kpi .card{padding:14px 14px 10px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-.kpi .lab{font-size:12px;color:var(--muted);margin-bottom:2px}
-.kpi .val{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums}
-.kpi .chg{font-size:13px;font-variant-numeric:tabular-nums}
-h2{font-size:19px;margin:34px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
-h3{font-size:15px;margin:20px 0 8px;color:var(--muted);font-weight:600}
-p{margin:10px 0}
+body{margin:0;background:linear-gradient(180deg,#0b1020 0%,#0e1428 100%);color:var(--tx);
+font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 18px 64px}
+h1{font-size:24px;margin:0 0 6px;letter-spacing:.01em}
+h2{font-size:17px;margin:34px 0 12px;padding-left:10px;border-left:4px solid var(--acc)}
+h3{font-size:14px;margin:18px 0 8px;color:var(--mut);font-weight:600}
+.sub{color:var(--mut);font-size:12px;margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.card .k{font-size:12px;color:var(--mut);margin-bottom:2px}
+.card .v{font-size:21px;font-weight:800;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 4px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+th{color:var(--mut);font-weight:600;font-size:12px}
 .num{font-variant-numeric:tabular-nums;font-weight:700}
-.num.up{color:var(--up)}.num.down{color:var(--down)}
-.bar{height:6px;border-radius:999px;background:var(--soft);overflow:hidden;margin:4px 0 10px}
+.num.up{color:var(--up)}.num.down{color:var(--dn)}
+.bar{height:6px;border-radius:999px;background:#e5e7eb33;overflow:hidden;margin:4px 0 10px}
 .bar>i{display:block;height:100%;border-radius:999px}
 .bar.up>i{background:linear-gradient(90deg,#16a34a,#4ade80)}
 .bar.down>i{background:linear-gradient(90deg,#e5484d,#f87171)}
-.bar.neutral>i{background:linear-gradient(90deg,#94a3b8,#cbd5e1)}
-table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0 4px}
-th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left}
-th{color:var(--muted);font-weight:600;font-size:12px;text-transform:none}
-td.r,th.r{text-align:right}
-tr:hover td{background:var(--soft)}
-.badge{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--muted)}
-.warn{background:#fff7ed;border:1px solid #fdba74;color:#7c2d12;border-radius:10px;padding:10px 14px;font-size:13px}
-@media (prefers-color-scheme:dark){.warn{background:#2a1a0a;border-color:#7c4a1e;color:#fdba74}}
-ul.news{list-style:none;padding:0;margin:8px 0}
-ul.news li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
-ul.news .src{font-size:11px;color:var(--muted);margin-left:6px}
-a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
-footer{margin-top:40px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
-.small{font-size:12px;color:var(--muted)}
-</style></head><body><div class="wrap">
-<header>
+.breadth{display:flex;height:22px;border-radius:8px;overflow:hidden;margin:6px 0 10px;font-size:11px}
+.breadth>div{display:flex;align-items:center;justify-content:center;color:#fff}
+.bu{background:#16a34a}.bd{background:#e5484d}.bf{background:#64748b}
+ul{margin:6px 0 6px 18px;padding:0;font-size:13px}
+li{margin:3px 0}
+a{color:#8fb0ff;text-decoration:none}
+.pill{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;background:#1d2a4d;color:var(--mut);margin-right:6px}
+.fw{background:linear-gradient(135deg,#182544,#101a33)}
+.note{font-size:12px;color:var(--mut)}
+</style>
+</head><body><div class="wrap">
 <h1>世界の経済・マーケット・ニュース ダイジェスト</h1>
-<div class="meta">データ更新: 2026-12-21 07:05 JST ／ 米国株=2026-12-18終値／日本株=2026-12-18終値／為替・商品=2026-12-20（週末クローズ） ／ 週明け・東京寄り前（米国は休場、日本は寄り前）</div>
-</header>
-<div class="kpi">
-<div class="card"><div class="lab">S&P 500</div><div class="val num">7,301.33</div><div class="chg num up">+1.46%</div></div>
-<div class="card"><div class="lab">Nasdaq 総合</div><div class="val num">24,888.18</div><div class="chg num up">+1.92%</div></div>
-<div class="card"><div class="lab">ダウ平均</div><div class="val num">49,574.63</div><div class="chg num up">+1.23%</div></div>
-<div class="card"><div class="lab">ラッセル2000</div><div class="val num">2,687.17</div><div class="chg num up">+0.72%</div></div>
-<div class="card"><div class="lab">VIX</div><div class="val num">17.39</div><div class="chg num down">-14.67%</div></div>
-<div class="card"><div class="lab">米10年債</div><div class="val num">4.98%</div><div class="chg small">前日比なし</div></div>
-<div class="card"><div class="lab">金（COMEX）</div><div class="val num">3,677.90</div><div class="chg num down">-1.52%</div></div>
-<div class="card"><div class="lab">USD/JPY</div><div class="val num">161.513</div><div class="chg num up">+0.01%</div></div>
-<div class="card"><div class="lab">日経225</div><div class="val num">60,482.35</div><div class="chg num up">+1.20%</div></div>
-<div class="card"><div class="lab">政策金利(織込)</div><div class="val num">4.35%</div><div class="chg small">前日比なし</div></div>
+<div class="sub">データ更新: 2026-12-21 17:03 JST（東京大引け後のイブニング版）</div>
+<div class="sub">基準時刻: 米国株=2026-12-18（金）NY終値 ／ 日本株=2026-12-21（月）東証終値 ／ 為替・商品=2026-12-21 17:05 JST</div>
+
+<style id="hermes-sentiment-css">
+.sent-wrap{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 18px}
+.sent{flex:1 1 260px;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;background:#fff}
+.sent h3{margin:0 0 4px;font-size:12px;letter-spacing:.04em;color:#64748b;font-weight:600}
+.sent .big{font-size:34px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.sent .lab{font-size:13px;color:#334155;margin-top:2px}
+.sent .meter{height:8px;border-radius:999px;background:linear-gradient(90deg,#e5484d 0%,#f59e0b 45%,#16a34a 100%);position:relative;margin:10px 0 6px}
+.sent .pin{position:absolute;top:-4px;width:4px;height:16px;border-radius:2px;background:#0f172a;transform:translateX(-2px)}
+.sent .sub{font-size:11px;color:#64748b}
+.sent .bb{display:flex;height:10px;border-radius:999px;overflow:hidden;margin:10px 0 6px}
+.sent .bb .b{background:#16a34a}.sent .bb .r{background:#e5484d}
+.sent .comp{display:block;margin:10px 0 12px}
+.sent .comp .bar{height:7px;border-radius:999px;background:#eef2f7;overflow:hidden}
+.sent .comp .bar>i{display:block;height:100%;border-radius:999px}
+.sent .comp .v{font-size:16px;font-weight:700;line-height:1.2;margin-top:3px;font-variant-numeric:tabular-nums;color:#1e293b}
+.sent .comp .n{font-size:11.5px;color:#64748b;margin-top:0}
+.sent .pc{font-size:12px;color:#475569;line-height:1.6;margin-top:6px}
+.sent .pc b{color:#0f172a}
+@media (prefers-color-scheme:dark){
+ .sent .comp .n,.sent .comp .v{color:#cbd5e1}.sent .comp .bar{background:#1f2937}
+ .sent{background:#111827;border-color:#1f2937}
+ .sent .big{color:#f8fafc}.sent .lab{color:#cbd5e1}.sent .pin{background:#f8fafc}
+}
+</style>
+<section id="hermes-sentiment">
+<style id="hermes-compare-css">
+.cmp-wrap{overflow-x:auto;margin:8px 0 20px}
+.cmp{border-collapse:collapse;width:100%;font-size:13px;color:#e6edf3}
+.cmp th{font-weight:600;font-size:11px;color:#94a3b8;text-align:right;padding:6px 8px;border-bottom:1px solid #2a3444;white-space:nowrap}
+.cmp th:first-child,.cmp td:first-child{text-align:left}
+.cmp td{padding:6px 8px;border-bottom:1px solid #1f2937;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cmp .v{font-weight:600}
+.cmp .asof{color:#94a3b8;font-size:10px;font-weight:400}
+.cmp .p{color:#16a34a}.cmp .n{color:#e5484d}
+.cmp .b{height:3px;border-radius:999px;background:#2a3444;margin-top:3px;width:44px;overflow:hidden;padding:0;border:0}
+.cmp .b>i{display:block;height:100%;border-radius:999px}
+.cmp .b.p>i{background:#16a34a}.cmp .b.n>i{background:#e5484d}
+</style>
+<section id="hermes-compare"><h2>比較（前日・前週・前月・3ヶ月・前年）</h2><div class="cmp-wrap"><table class="cmp"><thead><tr><th>銘柄</th><th>現在値</th><th>前日</th><th>前週</th><th>前月</th><th>3ヶ月</th><th>前年</th></tr></thead><tbody><tr><td><strong>S&P500</strong><br><small class="asof">基準 12-18</small></td><td class="v">7301.33</td><td><span class="v p">+1.46%</span><div class="b p"><i style="width:15%"></i></div></td><td><span class="v p">+3.33%</span><div class="b p"><i style="width:33%"></i></div></td><td><span class="v n">-0.30%</span><div class="b n"><i style="width:3%"></i></div></td><td><span class="v n">-5.97%</span><div class="b n"><i style="width:60%"></i></div></td><td><span class="v p">+6.83%</span><div class="b p"><i style="width:68%"></i></div></td></tr><tr><td><strong>NASDAQ</strong><br><small class="asof">基準 12-18</small></td><td class="v">24888.18</td><td><span class="v p">+1.92%</span><div class="b p"><i style="width:19%"></i></div></td><td><span class="v p">+5.51%</span><div class="b p"><i style="width:55%"></i></div></td><td><span class="v p">+1.88%</span><div class="b p"><i style="width:19%"></i></div></td><td><span class="v n">-8.24%</span><div class="b n"><i style="width:82%"></i></div></td><td><span class="v p">+6.78%</span><div class="b p"><i style="width:68%"></i></div></td></tr><tr><td><strong>ダウ</strong><br><small class="asof">基準 12-18</small></td><td class="v">49574.63</td><td><span class="v p">+1.23%</span><div class="b p"><i style="width:12%"></i></div></td><td><span class="v p">+1.19%</span><div class="b p"><i style="width:12%"></i></div></td><td><span class="v n">-1.24%</span><div class="b n"><i style="width:12%"></i></div></td><td><span class="v n">-4.75%</span><div class="b n"><i style="width:48%"></i></div></td><td><span class="v p">+2.99%</span><div class="b p"><i style="width:30%"></i></div></td></tr><tr><td><strong>ラッセル2000</strong><br><small class="asof">基準 12-18</small></td><td class="v">2687.17</td><td><span class="v p">+0.72%</span><div class="b p"><i style="width:7%"></i></div></td><td><span class="v p">+1.55%</span><div class="b p"><i style="width:16%"></i></div></td><td><span class="v n">-1.00%</span><div class="b n"><i style="width:10%"></i></div></td><td><span class="v n">-6.54%</span><div class="b n"><i style="width:65%"></i></div></td><td><span class="v p">+6.24%</span><div class="b p"><i style="width:62%"></i></div></td></tr><tr><td><strong>VIX</strong><br><small class="asof">基準 12-18</small></td><td class="v">17.39</td><td><span class="v n">-14.67%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v n">-25.20%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v n">-38.85%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v p">+22.38%</span><div class="b p"><i style="width:100%"></i></div></td><td><span class="v p">+23.51%</span><div class="b p"><i style="width:100%"></i></div></td></tr><tr><td><strong>日経225</strong></td><td class="v">61438.76</td><td><span class="v p">+1.58%</span><div class="b p"><i style="width:16%"></i></div></td><td><span class="v p">+4.70%</span><div class="b p"><i style="width:47%"></i></div></td><td><span class="v p">+3.36%</span><div class="b p"><i style="width:34%"></i></div></td><td><span class="v n">-3.22%</span><div class="b n"><i style="width:32%"></i></div></td><td><span class="v p">+21.90%</span><div class="b p"><i style="width:100%"></i></div></td></tr><tr><td><strong>ハンセン</strong></td><td class="v">22204.73</td><td><span class="v p">+0.90%</span><div class="b p"><i style="width:9%"></i></div></td><td><span class="v n">-0.57%</span><div class="b n"><i style="width:6%"></i></div></td><td><span class="v n">-0.92%</span><div class="b n"><i style="width:9%"></i></div></td><td><span class="v n">-11.33%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v n">-13.94%</span><div class="b n"><i style="width:100%"></i></div></td></tr><tr><td><strong>ドル円</strong></td><td class="v">161.62</td><td><span class="v p">+0.08%</span><div class="b p"><i style="width:3%"></i></div></td><td><span class="v p">+0.13%</span><div class="b p"><i style="width:3%"></i></div></td><td><span class="v p">+1.20%</span><div class="b p"><i style="width:12%"></i></div></td><td><span class="v p">+2.64%</span><div class="b p"><i style="width:26%"></i></div></td><td><span class="v p">+3.33%</span><div class="b p"><i style="width:33%"></i></div></td></tr><tr><td><strong>米10年</strong><br><small class="asof">基準 12-18</small></td><td class="v">4.98</td><td><span class="v p">+0.16%</span><div class="b p"><i style="width:3%"></i></div></td><td><span class="v p">+1.97%</span><div class="b p"><i style="width:20%"></i></div></td><td><span class="v n">-1.72%</span><div class="b n"><i style="width:17%"></i></div></td><td><span class="v p">+0.32%</span><div class="b p"><i style="width:3%"></i></div></td><td><span class="v p">+20.97%</span><div class="b p"><i style="width:100%"></i></div></td></tr><tr><td><strong>金</strong></td><td class="v">3665.0</td><td><span class="v n">-0.35%</span><div class="b n"><i style="width:3%"></i></div></td><td><span class="v n">-0.67%</span><div class="b n"><i style="width:7%"></i></div></td><td><span class="v n">-0.56%</span><div class="b n"><i style="width:6%"></i></div></td><td><span class="v n">-16.26%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v n">-18.00%</span><div class="b n"><i style="width:100%"></i></div></td></tr><tr><td><strong>WTI</strong></td><td class="v">80.47</td><td><span class="v n">-0.96%</span><div class="b n"><i style="width:10%"></i></div></td><td><span class="v p">+3.81%</span><div class="b p"><i style="width:38%"></i></div></td><td><span class="v n">-3.29%</span><div class="b n"><i style="width:33%"></i></div></td><td><span class="v n">-14.93%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v p">+38.72%</span><div class="b p"><i style="width:100%"></i></div></td></tr><tr><td><strong>BTC</strong></td><td class="v">45705.96</td><td><span class="v n">-1.51%</span><div class="b n"><i style="width:15%"></i></div></td><td><span class="v p">+3.90%</span><div class="b p"><i style="width:39%"></i></div></td><td><span class="v n">-23.23%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v n">-44.16%</span><div class="b n"><i style="width:100%"></i></div></td><td><span class="v n">-38.64%</span><div class="b n"><i style="width:100%"></i></div></td></tr></tbody></table></div><p style="font-size:11px;color:#64748b">基準: 2026-12-21 17:15 / 変化率（米10年は利回り指数の変化率）</p></section><h2>センチメント（恐怖・強気）</h2><div class="sent-wrap"><div class="sent"><h3>FEAR &amp; GREED（CNN）</h3><div class="big">40.4</div><div class="lab">恐怖</div><div class="meter"><span class="pin" style="left:40.4%"></span></div><div class="sub">前日 32.0／1週 27.8／1ヶ月 29.9／1年 42.4</div></div><div class="sent"><h3>ブルベア（強気／弱気）</h3><div class="big">+6.4</div><div class="lab">強気 53.2% ／ 弱気 46.8%</div><div class="bb"><span class="b" style="width:53.2%"></span><span class="r" style="width:46.8%"></span></div><div class="sub">出所: S&amp;P500 200日線ブレッドス</div></div><div class="sent"><h3>F&amp;G の内訳（0=恐怖 / 100=強欲）</h3><div class="comp"><div class="bar"><i style="width:14%;background:#e5484d"></i></div><div class="v">14</div><div class="n">株価モメンタム</div></div><div class="comp"><div class="bar"><i style="width:42%;background:#e5484d"></i></div><div class="v">42</div><div class="n">株価の強さ</div></div><div class="comp"><div class="bar"><i style="width:42%;background:#e5484d"></i></div><div class="v">42</div><div class="n">ブレッドス</div></div><div class="comp"><div class="bar"><i style="width:28%;background:#e5484d"></i></div><div class="v">28</div><div class="n">プットコール</div></div><div class="comp"><div class="bar"><i style="width:50%;background:#f59e0b"></i></div><div class="v">50</div><div class="n">VIX</div></div><div class="comp"><div class="bar"><i style="width:13%;background:#e5484d"></i></div><div class="v">13</div><div class="n">ジャンク債</div></div><div class="comp"><div class="bar"><i style="width:94%;background:#16a34a"></i></div><div class="v">94</div><div class="n">安全資産</div></div></div><div class="sent"><h3>プットコール・レシオ</h3><div class="big">28</div><div class="lab">0=弱気 ／ 100=強気　恐怖・弱気寄り（ヘッジ需要が高い）</div><div class="comp"><div class="bar"><i style="width:28%;background:#e5484d"></i></div><div class="v">28</div><div class="n">プットコール（CNN F&amp;Gの正規化スコア）</div></div><div class="pc">プット（下落への保険）がコール（上昇への賭け）より多く買われているほど<b>弱気</b>。極端な弱気は contrarian では強気サインになる。生の比率は CBOE の日次データで確認。</div></div></div></section><h2>経済・市場</h2>
+<div class="note">東京は反発し、アジアは米上院の輸出管理法案可決（NVIDIA懸念）を消化して買い戻し。米国株はクリスマス週の寄り付き前で、本号の米国株価は18日終値のまま。</div>
+<div class="grid">
+<div class="card"><div class="k">日経平均（12/21終値）</div><div class="v num up">61,438.76</div><div class="num up">+1.58%</div><div class="bar up"><i style="width:79.1%"></i></div></div>
+<div class="card"><div class="k">ハンセン（12/21終値）</div><div class="v num up">22,199.89</div><div class="num up">+0.88%</div><div class="bar up"><i style="width:43.9%"></i></div></div>
+<div class="card"><div class="k">S&P 500（12/18終値）</div><div class="v num">7,301.33</div><div class="num up">+1.46%</div><div class="bar up"><i style="width:48.5%"></i></div></div>
+<div class="card"><div class="k">ナスダック（12/18終値）</div><div class="v num">24,888.18</div><div class="num up">+1.92%</div><div class="bar up"><i style="width:63.9%"></i></div></div>
+<div class="card"><div class="k">VIX（12/18終値）</div><div class="v num down">17.39</div><div class="num down">-14.67%</div><div class="bar down"><i style="width:73.4%"></i></div></div>
 </div>
-<h2>経済・市場</h2>
-<p>12月18日（金）の米国株は主要3指数がそろって大幅高で週を終えた。S&amp;P500は<span class="num up">+1.46%</span>の7,301.33、Nasdaq総合は<span class="num up">+1.92%</span>の24,888.18、ダウ平均は<span class="num up">+1.23%</span>の49,574.63。小型株のラッセル2000も<span class="num up">+0.72%</span>と全面高。VIXは20.38から17.39へ<span class="num down">-14.67%</span>と急低下した。週末は米国・日本ともに休場で、本ページの株価は18日終値、為替・商品は週末クローズが基準。その間に中東の海上攻撃が激化し、月曜の東京は寄り付きから原油高・リスク警戒の色が乗りやすい。</p>
-<table><thead><tr><th>指数</th><th class="r">終値</th><th class="r">前日比</th><th class="r">前日比%</th><th style="width:26%">騰落バー</th></tr></thead><tbody>
-<tr><td>S&P 500</td><td class="r num">7,301.33</td><td class="r num">+104.73</td><td class="r"><span class="num up">+1.46%</span></td><td><div class="bar up"><i style="width:72.8%"></i></div></td></tr>
-<tr><td>Nasdaq 総合</td><td class="r num">24,888.18</td><td class="r num">+467.98</td><td class="r"><span class="num up">+1.92%</span></td><td><div class="bar up"><i style="width:95.8%"></i></div></td></tr>
-<tr><td>ダウ平均</td><td class="r num">49,574.63</td><td class="r num">+600.83</td><td class="r"><span class="num up">+1.23%</span></td><td><div class="bar up"><i style="width:61.3%"></i></div></td></tr>
-<tr><td>ラッセル2000</td><td class="r num">2,687.17</td><td class="r num">+19.31</td><td class="r"><span class="num up">+0.72%</span></td><td><div class="bar up"><i style="width:36.2%"></i></div></td></tr>
-<tr><td>VIX（恐怖指数）</td><td class="r num">17.39</td><td class="r num">-2.99</td><td class="r"><span class="num down">-14.67%</span></td><td><div class="bar down"><i style="width:97.8%"></i></div></td></tr>
+<h3>米国4大指数（2026-12-18 終値）</h3>
+<div class="note">VIXは^VIX（Yahoo Finance、12/18 NY終値）。finviz指数APIにVIXが含まれないための補完。</div>
+<table><thead><tr><th>指数</th><th></th><th>終値</th><th>前日比</th><th>前日比%</th></tr></thead><tbody>
+<tr><td>S&P 500</td><td></td><td>7,301.33</td><td><span class="num up">+104.73</span></td><td><span class="num up">+1.46%</span><div class="bar up"><i style="width:48.5%"></i></div></td></tr>
+<tr><td>ナスダック総合</td><td></td><td>24,888.18</td><td><span class="num up">+467.98</span></td><td><span class="num up">+1.92%</span><div class="bar up"><i style="width:63.9%"></i></div></td></tr>
+<tr><td>ダウ工業株30種</td><td></td><td>49,574.63</td><td><span class="num up">+600.83</span></td><td><span class="num up">+1.23%</span><div class="bar up"><i style="width:40.9%"></i></div></td></tr>
+<tr><td>ラッセル2000</td><td></td><td>2,687.17</td><td><span class="num up">+19.31</span></td><td><span class="num up">+0.72%</span><div class="bar up"><i style="width:24.1%"></i></div></td></tr>
+<tr><td>VIX恐怖指数</td><td></td><td>17.39</td><td><span class="num down">-2.99</span></td><td><span class="num down">-14.67%</span><div class="bar down"><i style="width:100.0%"></i></div></td></tr>
 </tbody></table>
 <h3>米国債利回り</h3>
-<table><thead><tr><th>年限</th><th class="r">水準</th><th style="width:40%">水準バー（0–6%スケール）</th></tr></thead><tbody>
-<tr><td>13週TB</td><td class="r num">4.29%</td><td><div class="bar neutral"><i style="width:71.5%"></i></div></td></tr>
-<tr><td>5年</td><td class="r num">4.82%</td><td><div class="bar neutral"><i style="width:80.3%"></i></div></td></tr>
-<tr><td>10年</td><td class="r num">4.98%</td><td><div class="bar neutral"><i style="width:83.0%"></i></div></td></tr>
-<tr><td>30年</td><td class="r num">5.37%</td><td><div class="bar neutral"><i style="width:89.5%"></i></div></td></tr>
+<table><thead><tr><th>テナー</th><th></th><th>利回り%</th><th>前日比%</th></tr></thead><tbody>
+<tr><td>2年</td><td></td><td>4.811</td><td><span class="num down">-0.228%</span><div class="bar down"><i style="width:45.6%"></i></div></td></tr>
+<tr><td>5年</td><td></td><td>4.820</td><td><span class="num down">-0.104%</span><div class="bar down"><i style="width:20.7%"></i></div></td></tr>
+<tr><td>10年</td><td></td><td>4.983</td><td><span class="num down">-0.040%</span><div class="bar down"><i style="width:8.0%"></i></div></td></tr>
+<tr><td>30年</td><td></td><td>—</td><td><span class="num">—</span></td></tr>
+<tr><td>13週TB</td><td></td><td>4.290</td><td>—</td></tr>
 </tbody></table>
-<p class="small">世界指数: 日経225 60,482.35（+1.20%）／ハンセン 22,006.64（+0.61%）。米金利は2年4.82%・10年4.98%・30年5.37%で株高と金利高が併存。政策金利の織り込みは実効4.35%（12月18日時点、前日比+28.5bp）で週末は動いていない。</p>
+<h3>政策金利（FedWatch）</h3>
+<div class="card fw">
+<div class="k">織り込まれた実効FF金利（1月限ベース）</div><div class="v num">4.350%</div>
+<div class="bar up"><i style="width:0%"></i></div>
+<div class="note">前回実行（本日07:03）比 <b>+0.0bp＝横ばい</b>　／　前日比 +28.5bp は<b>限月切替による見かけ上</b>（12月限 ZQZ2026=95.9325 → 実効4.067% から、1月限 95.65 → 4.35% へ）</div>
+<div class="note">次回FOMC（2027-01-27）の利下げ／据え置き確率: <b>未取得（TradingViewクォータ）</b></div>
+<div class="note">出所: CME FedWatch方式（CBOT 30日FF金利先物）　取得 2026-12-21 17:03+09:00</div>
+</div>
 <h2>マーケット・株価（TradingView）</h2>
-<p>赤タグウォッチリスト（ID 30148192）は全83銘柄のうち<span class="num">80</span>銘柄のクォートを取得。残り3銘柄は取引所側のデータが返らず（Quote data not found）「データなし」とした。取得分は上昇<span class="num up">53</span>・下落<span class="num down">22</span>・横ばい<span class="num">1</span>。</p>
-<p>サイバーセキュリティ株が主役。SentinelOne <span class="num up">+6.08%</span>、CrowdStrike <span class="num up">+5.82%</span>、Zscaler <span class="num up">+5.78%</span>、Palo Alto Networks <span class="num up">+4.61%</span>と揃って買われた。BofAがサイバー株を「AI相場がどう転んでも勝ちやすい逆張り（contra-AI trade）」と位置づけたとの報道が効いている。電力のTalen Energy <span class="num up">+5.02%</span>、Vistra <span class="num up">+3.22%</span>とAIデータセンターの電力需要を見込む銘柄にも資金。NVIDIAは<span class="num up">+2.50%</span>、Costcoは<span class="num up">+2.09%</span>。半面、Salesforceは<span class="num down">-0.99%</span>（RSI 24）、Eli Lillyは<span class="num down">-0.75%</span>と軟調だった。</p>
-<p>取得分で最も上昇したのは「Anthropic, PBC Class A」（<span class="badge">NASDAQ</span> ANT）で<span class="num up">+12.78%</span>、終値155.07、RSI 78（買われ過ぎ圏）。以下Carnival +6.51%、SentinelOne +6.08%が続き、AI関連と旅行・クルーズに物色が集中した。下落側はVXUS <span class="num down">-2.05%</span>、Cluster Technology -1.47%、monday.com -1.37%、TOMY -1.27%。金の反落でSPDRゴールド（1326）-0.95%、日本物理金ETF（1540）-0.87%も軟調。</p>
-<table><thead><tr><th>銘柄</th><th class="r">終値</th><th class="r">前日比%</th><th style="width:20%">騰落バー</th><th class="r">RSI</th><th>テクニカル</th></tr></thead><tbody>
-<tr><td><span class="badge">NASDAQ</span> ANT <span class="small">Anthropic, PBC Class A</span></td><td class="r num">155.07</td><td class="r"><span class="num up">+12.78%</span></td><td><div class="bar up"><i style="width:100.0%"></i></div></td><td class="r num">78</td><td>強い買い</td></tr>
-<tr><td><span class="badge">NYSE</span> CCL <span class="small">Carnival Corporation Ltd.</span></td><td class="r num">31.25</td><td class="r"><span class="num up">+6.51%</span></td><td><div class="bar up"><i style="width:100.0%"></i></div></td><td class="r num">63</td><td>強い買い</td></tr>
-<tr><td><span class="badge">NASDAQ</span> CRWD <span class="small">CrowdStrike Holdings, Inc.</span></td><td class="r num">255.14</td><td class="r"><span class="num up">+5.82%</span></td><td><div class="bar up"><i style="width:97.1%"></i></div></td><td class="r num">57</td><td>強い買い</td></tr>
-<tr><td><span class="badge">NASDAQ</span> ZS <span class="small">Zscaler, Inc.</span></td><td class="r num">284.45</td><td class="r"><span class="num up">+5.78%</span></td><td><div class="bar up"><i style="width:96.3%"></i></div></td><td class="r num">63</td><td>強い買い</td></tr>
-<tr><td><span class="badge">TSE</span> 7974 <span class="small">Nintendo Co., Ltd.</span></td><td class="r num">9,000.00</td><td class="r"><span class="num up">+5.15%</span></td><td><div class="bar up"><i style="width:85.9%"></i></div></td><td class="r num">56</td><td>強い買い</td></tr>
-<tr><td><span class="badge">NASDAQ</span> PANW <span class="small">Palo Alto Networks, Inc.</span></td><td class="r num">487.45</td><td class="r"><span class="num up">+4.61%</span></td><td><div class="bar up"><i style="width:76.8%"></i></div></td><td class="r num">70</td><td>強い買い</td></tr>
-<tr><td><span class="badge">NASDAQ</span> NVDA <span class="small">NVIDIA Corporation</span></td><td class="r num">141.22</td><td class="r"><span class="num up">+2.50%</span></td><td><div class="bar up"><i style="width:41.7%"></i></div></td><td class="r num">46</td><td>中立</td></tr>
-<tr><td><span class="badge">TSE</span> 7832 <span class="small">Bandai Namco Holdings Inc.</span></td><td class="r num">7,162.00</td><td class="r"><span class="num up">+2.24%</span></td><td><div class="bar up"><i style="width:37.4%"></i></div></td><td class="r num">55</td><td>買い</td></tr>
-<tr><td><span class="badge">NASDAQ</span> COST <span class="small">Costco Wholesale Corporati</span></td><td class="r num">1,041.02</td><td class="r"><span class="num up">+2.09%</span></td><td><div class="bar up"><i style="width:34.8%"></i></div></td><td class="r num">45</td><td>中立</td></tr>
-<tr><td><span class="badge">TSE</span> 9432 <span class="small">NTT Inc</span></td><td class="r num">176.20</td><td class="r"><span class="num up">+1.79%</span></td><td><div class="bar up"><i style="width:29.8%"></i></div></td><td class="r num">60</td><td>強い買い</td></tr>
-<tr><td><span class="badge">TSE</span> 6861 <span class="small">Keyence Corporation</span></td><td class="r num">15,380.00</td><td class="r"><span class="num up">+1.79%</span></td><td><div class="bar up"><i style="width:29.8%"></i></div></td><td class="r num">54</td><td>買い</td></tr>
-<tr><td><span class="badge">TSE</span> 2801 <span class="small">Kikkoman Corporation</span></td><td class="r num">1,778.50</td><td class="r"><span class="num up">+1.22%</span></td><td><div class="bar up"><i style="width:20.4%"></i></div></td><td class="r num">50</td><td>買い</td></tr>
-<tr><td><span class="badge">TSE</span> 4063 <span class="small">Shin-Etsu Chemical Co., Lt</span></td><td class="r num">5,638.00</td><td class="r"><span class="num up">+0.88%</span></td><td><div class="bar up"><i style="width:14.6%"></i></div></td><td class="r num">49</td><td>売り</td></tr>
-<tr><td><span class="badge">TSE</span> 4519 <span class="small">Chugai Pharmaceutical Co.,</span></td><td class="r num">7,093.00</td><td class="r"><span class="num up">+0.72%</span></td><td><div class="bar up"><i style="width:12.1%"></i></div></td><td class="r num">47</td><td>中立</td></tr>
-<tr><td><span class="badge">NYSE</span> KO <span class="small">Coca-Cola Company</span></td><td class="r num">93.38</td><td class="r"><span class="num up">+0.64%</span></td><td><div class="bar up"><i style="width:10.6%"></i></div></td><td class="r num">42</td><td>売り</td></tr>
-<tr><td><span class="badge">TSE</span> 2897 <span class="small">Nissin Foods Holdings Co.,</span></td><td class="r num">2,803.00</td><td class="r"><span class="num up">+0.61%</span></td><td><div class="bar up"><i style="width:10.2%"></i></div></td><td class="r num">43</td><td>売り</td></tr>
-<tr><td><span class="badge">TSE</span> 2432 <span class="small">DeNA Co., Ltd.</span></td><td class="r num">2,546.00</td><td class="r"><span class="num up">+0.45%</span></td><td><div class="bar up"><i style="width:7.6%"></i></div></td><td class="r num">41</td><td>売り</td></tr>
-<tr><td><span class="badge">TSE</span> 2802 <span class="small">Ajinomoto Co., Inc.</span></td><td class="r num">4,239.00</td><td class="r"><span class="num up">+0.26%</span></td><td><div class="bar up"><i style="width:4.3%"></i></div></td><td class="r num">46</td><td>中立</td></tr>
-<tr><td><span class="badge">TSE</span> 9449 <span class="small">GMO Internet Group, Inc.</span></td><td class="r num">3,289.00</td><td class="r"><span class="num up">+0.09%</span></td><td><div class="bar up"><i style="width:1.5%"></i></div></td><td class="r num">47</td><td>売り</td></tr>
-<tr><td><span class="badge">TSE</span> 4107 <span class="small">ISE Chemicals Corporation</span></td><td class="r num">3,730.00</td><td class="r"><span class="num">+0.00%</span></td><td><div class="bar up"><i style="width:1.5%"></i></div></td><td class="r num">45</td><td>売り</td></tr>
-<tr><td><span class="badge">NYSE</span> LLY <span class="small">Eli Lilly and Company</span></td><td class="r num">1,315.00</td><td class="r"><span class="num down">-0.75%</span></td><td><div class="bar down"><i style="width:12.6%"></i></div></td><td class="r num">38</td><td>売り</td></tr>
-<tr><td><span class="badge">NYSE</span> CRM <span class="small">Salesforce, Inc.</span></td><td class="r num">157.66</td><td class="r"><span class="num down">-0.99%</span></td><td><div class="bar down"><i style="width:16.5%"></i></div></td><td class="r num">24</td><td>売り</td></tr>
-<tr><td><span class="badge">TSE</span> 7867 <span class="small">Tomy Company, Ltd.</span></td><td class="r num">5,277.00</td><td class="r"><span class="num down">-1.27%</span></td><td><div class="bar down"><i style="width:21.2%"></i></div></td><td class="r num">50</td><td>中立</td></tr>
-<tr><td><span class="badge">TSE</span> 4240 <span class="small">Cluster Technology Co., Lt</span></td><td class="r num">469.00</td><td class="r"><span class="num down">-1.47%</span></td><td><div class="bar down"><i style="width:24.5%"></i></div></td><td class="r num">47</td><td>中立</td></tr>
+<div class="note">ウォッチリスト（赤タグ）83銘柄中 80銘柄を取得、データなし 3銘柄（FRED:DFII10、INDEX:DXY、AMEX:VNM）。株式76銘柄の騰落は 上昇55 / 下落19 / 横ばい2、平均+1.38%。</div>
+<div class="breadth">
+<div class="bu" style="width:72.4%">上昇 55</div>
+<div class="bf" style="width:2.6%"></div>
+<div class="bd" style="width:25.0%">下落 19</div>
+</div>
+<div class="note">RSI≥70: NASDAQ:ANT 78、NYSE:S 71　／　RSI≤30: NYSE:CRM 24、NYSE:MCY 28、NYSE:SGOV 29</div>
+<h3>騰落率上位</h3>
+<table><thead><tr><th>銘柄</th><th>コード</th><th>終値</th><th>前日比%</th><th>RSI</th><th>判定</th></tr></thead><tbody>
+<tr><td>ANT</td><td>NASDAQ:ANT</td><td>155.07</td><td><span class="num up">+12.78%</span><div class="bar up"><i style="width:100.0%"></i></div></td><td>78</td><td>強い買い</td></tr>
+<tr><td>カーニバル</td><td>NYSE:CCL</td><td>31.25</td><td><span class="num up">+6.51%</span><div class="bar up"><i style="width:100.0%"></i></div></td><td>63</td><td>強い買い</td></tr>
+<tr><td>センチネルワン</td><td>NYSE:S</td><td>34.01</td><td><span class="num up">+6.08%</span><div class="bar up"><i style="width:100.0%"></i></div></td><td>71</td><td>強い買い</td></tr>
+<tr><td>クラウドストライク</td><td>NASDAQ:CRWD</td><td>255.14</td><td><span class="num up">+5.82%</span><div class="bar up"><i style="width:97.1%"></i></div></td><td>57</td><td>強い買い</td></tr>
+<tr><td>ジースケーラー</td><td>NASDAQ:ZS</td><td>284.45</td><td><span class="num up">+5.78%</span><div class="bar up"><i style="width:96.3%"></i></div></td><td>63</td><td>強い買い</td></tr>
+<tr><td>Talen Energy Corp</td><td>NASDAQ:TLN</td><td>409.15</td><td><span class="num up">+5.02%</span><div class="bar up"><i style="width:83.7%"></i></div></td><td>64</td><td>強い買い</td></tr>
+</tbody></table>
+<h3>下落率上位</h3>
+<table><thead><tr><th>銘柄</th><th>コード</th><th>終値</th><th>前日比%</th><th>RSI</th><th>判定</th></tr></thead><tbody>
+<tr><td>Vanguard Total International Stock ETF</td><td>NASDAQ:VXUS</td><td>76.92</td><td><span class="num down">-2.05%</span><div class="bar down"><i style="width:34.2%"></i></div></td><td>39</td><td>強い売り</td></tr>
+<tr><td>サカタのタネ</td><td>TSE:1377</td><td>4,140.00</td><td><span class="num down">-1.55%</span><div class="bar down"><i style="width:25.8%"></i></div></td><td>46</td><td>強い売り</td></tr>
+<tr><td>マンデイ</td><td>NASDAQ:MNDY</td><td>65.01</td><td><span class="num down">-1.37%</span><div class="bar down"><i style="width:22.8%"></i></div></td><td>36</td><td>売り</td></tr>
+<tr><td>マーキュリー・ジェネラル</td><td>NYSE:MCY</td><td>73.71</td><td><span class="num down">-1.22%</span><div class="bar down"><i style="width:20.3%"></i></div></td><td>28</td><td>売り</td></tr>
+<tr><td>セールスフォース</td><td>NYSE:CRM</td><td>157.66</td><td><span class="num down">-0.99%</span><div class="bar down"><i style="width:16.5%"></i></div></td><td>24</td><td>売り</td></tr>
+<tr><td>VanEck Vietnam ETF</td><td>CBOE:VNM</td><td>15.92</td><td><span class="num down">-0.87%</span><div class="bar down"><i style="width:14.5%"></i></div></td><td>42</td><td>売り</td></tr>
 </tbody></table>
 <h2>今週の決算・注目イベント</h2>
-<div class="warn"><strong>決算発表予定: データなし。</strong> TradingView MCPの決算カレンダーツールが提供されず（<code>Tool not found</code>）、経済カレンダーも1日コール上限（クォータ）に抵触したため、今回は予定を記載しない（推測では埋めない）。前号で取得したカレンダーでは<strong>12月23日22:30 JST</strong>に米11月PCE・個人消費と7-9月期GDP確定値が発表予定だった。</div>
-<h2>マーケット・ニュース（出典別）</h2>
-<p>土日で新規ヘッドラインが出た。直近36時間のRSS（Bloomberg / MarketWatch / Investing.com / Motley Fool）から、月曜の東京市場に効きそうな論点を抜粋する。</p>
-<ul><li>イラク沖でタンカー2隻が攻撃を受け、中東の船舶攻撃が激化。金曜にWTI -1.01%・ブレント -2.08%と売られた原油は、週明けにリスクプレミアムを載せ直す展開が警戒される。</li><li>米上院が輸出管理法案を可決。NVIDIAへの懸念が背景にあり、AI半導体の対中規制が再び材料化する。</li><li>債券市場は2027年のFRB観測をにらみ1月の指標に視線。政策金利の織り込みは実効4.35%で週末は横ばい。</li><li>年末ラリーへの強気が目立つ一方、「調整局面脱出は強気には悪材料」との慎重論も。バリュー株がグロース株を圧倒して2027年入りするとの指摘。</li><li>スペースXが発射台の不具合でスターシップ試験飛行を延期。アルファベットはEU域内売上1,000億ドルに対しアイルランド外で3億6,200万ドルの税支払い。</li></ul>
-<h3>Bloomberg（市場）</h3><ul class="news">
-<li><a href="https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify" target="_blank" rel="noopener">Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify</a><span class="src">Sun, 20 Dec 2026 20:36:26 GMT</span></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action" target="_blank" rel="noopener">Israel Gives Hamas Three Months to Disarm or Face Action</a><span class="src">Sun, 20 Dec 2026 20:23:06 GMT</span></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake" target="_blank" rel="noopener">Bond Traders Look to January Data With 2027 Fed Bets at Stake</a><span class="src">Sun, 20 Dec 2026 20:00:00 GMT</span></li>
-<li><a href="https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video" target="_blank" rel="noopener">Bookmarked: News Stories On Our Reading List</a><span class="src">Sun, 20 Dec 2026 17:01:56 GMT</span></li>
-<li><a href="https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video" target="_blank" rel="noopener">JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027</a><span class="src">Sun, 20 Dec 2026 17:00:29 GMT</span></li>
-<li><a href="https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video" target="_blank" rel="noopener">Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey</a><span class="src">Sun, 20 Dec 2026 16:41:45 GMT</span></li>
-<li><a href="https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video" target="_blank" rel="noopener">US Employers Rethink Spousal Health Benefits</a><span class="src">Sun, 20 Dec 2026 16:20:42 GMT</span></li>
+<div class="note"><b>決算: データなし</b>（TradingView決算カレンダーの取得失敗）。</div>
+<table><thead><tr><th>日時 (JST)</th><th>指標</th><th>予想</th><th>前回</th></tr></thead><tbody>
+<tr><td>12/23 22:30</td><td>Personal Spending MoM</td><td>0.3</td><td>0.3</td></tr>
+<tr><td>12/23 22:30</td><td>Core PCE Price Index MoM</td><td>0.2</td><td>0.3</td></tr>
+<tr><td>12/23 22:30</td><td>Personal Income MoM</td><td>0.3</td><td>0.7</td></tr>
+<tr><td>12/23 22:30</td><td>GDP Growth Rate QoQ Final</td><td>4.3</td><td>2.2</td></tr>
+<tr><td>12/23 22:30</td><td>Durable Goods Orders MoM</td><td>-0.5</td><td>0.2</td></tr>
+</tbody></table>
+<div class="note">クリスマス週: 米国は24日が短縮取引・25日が休場。年内最後の大物は23日22:30の11月PCEとQ3GDP確定値。</div>
+<h2>セクター動向（米セクターETF・12/18終値）</h2>
+<table><thead><tr><th>セクター</th><th>ETF</th><th>前日比%</th><th>1週%</th><th>1ヶ月%</th><th>年初来%</th></tr></thead><tbody>
+<tr><td>テクノロジー</td><td>XLK</td><td><span class="num up">+1.30%</span><div class="bar up"><i style="width:43.3%"></i></div></td><td><span class="num down">-0.60%</span><div class="bar down"><i style="width:20.0%"></i></div></td><td><span class="num down">-0.93%</span><div class="bar down"><i style="width:31.0%"></i></div></td><td><span class="num up">+21.88%</span><div class="bar up"><i style="width:72.9%"></i></div></td></tr>
+<tr><td>コミュニケーション</td><td>XLC</td><td><span class="num up">+2.58%</span><div class="bar up"><i style="width:86.0%"></i></div></td><td><span class="num up">+2.01%</span><div class="bar up"><i style="width:67.0%"></i></div></td><td><span class="num up">+3.22%</span><div class="bar up"><i style="width:100.0%"></i></div></td><td><span class="num up">+28.39%</span><div class="bar up"><i style="width:94.6%"></i></div></td></tr>
+<tr><td>一般消費財</td><td>XLY</td><td><span class="num up">+2.00%</span><div class="bar up"><i style="width:66.7%"></i></div></td><td><span class="num up">+1.28%</span><div class="bar up"><i style="width:42.7%"></i></div></td><td><span class="num up">+0.62%</span><div class="bar up"><i style="width:20.7%"></i></div></td><td><span class="num up">+10.30%</span><div class="bar up"><i style="width:34.3%"></i></div></td></tr>
+<tr><td>金融</td><td>XLF</td><td><span class="num up">+1.13%</span><div class="bar up"><i style="width:37.7%"></i></div></td><td><span class="num up">+0.72%</span><div class="bar up"><i style="width:24.0%"></i></div></td><td><span class="num up">+1.48%</span><div class="bar up"><i style="width:49.3%"></i></div></td><td><span class="num up">+8.86%</span><div class="bar up"><i style="width:29.5%"></i></div></td></tr>
+<tr><td>資本財</td><td>XLI</td><td><span class="num up">+1.04%</span><div class="bar up"><i style="width:34.7%"></i></div></td><td><span class="num up">+0.14%</span><div class="bar up"><i style="width:4.7%"></i></div></td><td><span class="num down">-0.41%</span><div class="bar down"><i style="width:13.7%"></i></div></td><td><span class="num up">+18.12%</span><div class="bar up"><i style="width:60.4%"></i></div></td></tr>
+<tr><td>素材</td><td>XLB</td><td><span class="num up">+1.01%</span><div class="bar up"><i style="width:33.7%"></i></div></td><td><span class="num up">+0.58%</span><div class="bar up"><i style="width:19.3%"></i></div></td><td><span class="num up">+0.55%</span><div class="bar up"><i style="width:18.3%"></i></div></td><td><span class="num up">+4.72%</span><div class="bar up"><i style="width:15.7%"></i></div></td></tr>
+<tr><td>不動産</td><td>XLRE</td><td><span class="num up">+0.88%</span><div class="bar up"><i style="width:29.3%"></i></div></td><td><span class="num up">+0.42%</span><div class="bar up"><i style="width:14.0%"></i></div></td><td><span class="num up">+0.61%</span><div class="bar up"><i style="width:20.3%"></i></div></td><td><span class="num up">+1.60%</span><div class="bar up"><i style="width:5.3%"></i></div></td></tr>
+<tr><td>生活必需品</td><td>XLP</td><td><span class="num up">+0.79%</span><div class="bar up"><i style="width:26.3%"></i></div></td><td><span class="num up">+1.29%</span><div class="bar up"><i style="width:43.0%"></i></div></td><td><span class="num down">-0.33%</span><div class="bar down"><i style="width:11.0%"></i></div></td><td><span class="num up">+1.31%</span><div class="bar up"><i style="width:4.4%"></i></div></td></tr>
+<tr><td>公益</td><td>XLU</td><td><span class="num up">+0.62%</span><div class="bar up"><i style="width:20.7%"></i></div></td><td><span class="num down">-0.16%</span><div class="bar down"><i style="width:5.3%"></i></div></td><td><span class="num down">-1.42%</span><div class="bar down"><i style="width:47.3%"></i></div></td><td><span class="num up">+11.95%</span><div class="bar up"><i style="width:39.8%"></i></div></td></tr>
+<tr><td>エネルギー</td><td>XLE</td><td><span class="num up">+2.32%</span><div class="bar up"><i style="width:77.3%"></i></div></td><td><span class="num down">-0.61%</span><div class="bar down"><i style="width:20.3%"></i></div></td><td><span class="num up">+1.07%</span><div class="bar up"><i style="width:35.7%"></i></div></td><td><span class="num up">+2.29%</span><div class="bar up"><i style="width:7.6%"></i></div></td></tr>
+<tr><td>ヘルスケア</td><td>XLV</td><td><span class="num up">+0.13%</span><div class="bar up"><i style="width:4.3%"></i></div></td><td><span class="num down">-0.36%</span><div class="bar down"><i style="width:12.0%"></i></div></td><td><span class="num up">+2.24%</span><div class="bar up"><i style="width:74.7%"></i></div></td><td><span class="num up">+15.14%</span><div class="bar up"><i style="width:50.5%"></i></div></td></tr>
+</tbody></table>
+<h2>コモディティ・為替（17:05 JST）</h2>
+<table><thead><tr><th>銘柄</th><th></th><th>直近</th><th>前日比%</th></tr></thead><tbody>
+<tr><td>ドル円</td><td></td><td>161.74</td><td><span class="num down">-0.02%</span><div class="bar down"><i style="width:1.2%"></i></div></td></tr>
+<tr><td>ユーロ円</td><td></td><td>172.65</td><td><span class="num up">+0.04%</span><div class="bar up"><i style="width:2.2%"></i></div></td></tr>
+<tr><td>ユーロドル</td><td></td><td>1.0678</td><td><span class="num up">+0.07%</span><div class="bar up"><i style="width:3.3%"></i></div></td></tr>
+<tr><td>ドル指数(DXY)</td><td></td><td>106.34</td><td><span class="num up">+0.05%</span><div class="bar up"><i style="width:2.4%"></i></div></td></tr>
+<tr><td>WTI原油</td><td></td><td>80.46</td><td><span class="num down">-0.29%</span><div class="bar down"><i style="width:14.3%"></i></div></td></tr>
+<tr><td>ブレント原油</td><td></td><td>87.50</td><td><span class="num down">-0.34%</span><div class="bar down"><i style="width:17.1%"></i></div></td></tr>
+<tr><td>金</td><td></td><td>3,669.90</td><td><span class="num down">-0.22%</span><div class="bar down"><i style="width:10.9%"></i></div></td></tr>
+<tr><td>銀</td><td></td><td>42.99</td><td><span class="num down">-0.33%</span><div class="bar down"><i style="width:16.7%"></i></div></td></tr>
+<tr><td>ビットコイン</td><td></td><td>45,913.76</td><td><span class="num down">-1.06%</span><div class="bar down"><i style="width:53.0%"></i></div></td></tr>
+<tr><td>イーサリアム</td><td></td><td>1,519.09</td><td><span class="num down">-1.37%</span><div class="bar down"><i style="width:68.5%"></i></div></td></tr>
+</tbody></table>
+<div class="note">中東: イラク沖でタンカー2隻が被弾、フーシ派がサウジのエネルギー施設を攻撃（Bloomberg）。供給不安は残るがWTIは小反落。米ライス先物は2008年以来の高値で食品インフレ再燃の芽。</div>
+<h2>アナリスト動向（Yahoo Finance）</h2>
+<table><thead><tr><th>銘柄</th><th>現在値</th><th>目標平均</th><th>乖離</th><th>高値/安値</th></tr></thead><tbody>
+<tr><td>NVDA</td><td>141.22</td><td>231.21</td><td><span class="num up">+63.7%</span><div class="bar up"><i style="width:100.0%"></i></div></td><td>350.00 / 135.00</td></tr>
+<tr><td>MSFT</td><td>452.15</td><td>634.14</td><td><span class="num up">+40.2%</span><div class="bar up"><i style="width:67.1%"></i></div></td><td>870.00 / 440.00</td></tr>
+<tr><td>GOOGL</td><td>282.49</td><td>391.43</td><td><span class="num up">+38.6%</span><div class="bar up"><i style="width:64.3%"></i></div></td><td>500.00 / 300.00</td></tr>
+<tr><td>AMZN</td><td>264.38</td><td>327.20</td><td><span class="num up">+23.8%</span><div class="bar up"><i style="width:39.6%"></i></div></td><td>405.00 / 230.00</td></tr>
+<tr><td>JPM</td><td>304.23</td><td>371.83</td><td><span class="num up">+22.2%</span><div class="bar up"><i style="width:37.0%"></i></div></td><td>425.00 / 312.00</td></tr>
+<tr><td>META</td><td>712.46</td><td>841.31</td><td><span class="num up">+18.1%</span><div class="bar up"><i style="width:30.1%"></i></div></td><td>1,050.00 / 685.00</td></tr>
+<tr><td>WMT</td><td>121.78</td><td>136.80</td><td><span class="num up">+12.3%</span><div class="bar up"><i style="width:20.6%"></i></div></td><td>155.00 / 81.00</td></tr>
+<tr><td>KO</td><td>93.38</td><td>101.08</td><td><span class="num up">+8.2%</span><div class="bar up"><i style="width:13.7%"></i></div></td><td>112.00 / 88.00</td></tr>
+<tr><td>AAPL</td><td>337.76</td><td>350.33</td><td><span class="num up">+3.7%</span><div class="bar up"><i style="width:6.2%"></i></div></td><td>425.00 / 250.00</td></tr>
+<tr><td>TSLA</td><td>393.33</td><td>406.91</td><td><span class="num up">+3.5%</span><div class="bar up"><i style="width:5.8%"></i></div></td><td>600.00 / 128.11</td></tr>
+</tbody></table>
+<div class="note">EPS・売上予想と格上げ／格下げは取得失敗のためデータなし。</div>
+<h2>世界のニュース</h2><ul>
+<li><a href="https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video">Altria, Japan Tobacco Submit New Bid for Imperial</a> <span class="note">— Bloomberg</span></li>
+<li><a href="https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233">US Senate passes export-control legislation amid Nvidia concerns</a> <span class="note">— Investing.com</span></li>
+<li><a href="https://www.bloomberg.com/news/videos/2026-12-21/horizons-middle-east-africa-12-21-2026-video">Two Tankers Hit Off Iraq, Houthi Strikes Target Saudi Energy Sites</a> <span class="note">— Bloomberg</span></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-21/kering-takes-1-2-billion-impairment-on-its-30-valentino-stake">Kering Takes €1.2 Billion Impairment on 30% Valentino Stake</a> <span class="note">— Bloomberg</span></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-21/norway-s-wealth-fund-should-cut-us-exposure-its-former-ceo-says">Norway’s Wealth Fund Should Cut US Exposure, Its Former CEO Says</a> <span class="note">— Bloomberg</span></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk">Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk</a> <span class="note">— Bloomberg</span></li>
+<li><a href="https://www.investing.com/news/stock-market-news/bodyguards-and-burner-phones-european-defense-firms-step-up-security-over-russia-threat-5097562">Bodyguards and burner phones: European defense firms step up security over Russia threat</a> <span class="note">— Investing.com</span></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-21/gqg-said-to-offload-1-billion-of-adani-flagship-shares">GQG Said to Offload $1 Billion of Adani Flagship Shares</a> <span class="note">— Bloomberg</span></li>
+<li><a href="https://www.investing.com/news/stock-market-news/saintgobain-sells-dahl-finland-and-baltics-unit-to-sonepar-5097572">Saint-Gobain sells Dahl Finland and Baltics unit to Sonepar</a> <span class="note">— Investing.com</span></li>
 </ul>
-<h3>MarketWatch（市場）</h3><ul class="news">
-<li><a href="https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" target="_blank" rel="noopener">‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</a><span class="src">Sun, 20 Dec 2026 17:05:00 GMT</span></li>
-<li><a href="https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories" target="_blank" rel="noopener">My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?</a><span class="src">Sun, 20 Dec 2026 16:45:00 GMT</span></li>
-<li><a href="https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories" target="_blank" rel="noopener">How Micron morphed into one of America’s biggest moneymakers — in three charts</a><span class="src">Sun, 20 Dec 2026 15:01:00 GMT</span></li>
-<li><a href="https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories" target="_blank" rel="noopener">Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?</a><span class="src">Sun, 20 Dec 2026 14:59:00 GMT</span></li>
-<li><a href="https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories" target="_blank" rel="noopener">I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?</a><span class="src">Sun, 20 Dec 2026 14:00:00 GMT</span></li>
-<li><a href="https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories" target="_blank" rel="noopener">Stocks just surged out of correction territory — why that’s actually bad news for the bulls</a><span class="src">Sun, 20 Dec 2026 13:00:00 GMT</span></li>
-<li><a href="https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories" target="_blank" rel="noopener">My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?</a><span class="src">Sat, 19 Dec 2026 23:00:00 GMT</span></li>
-</ul>
-<h3>Investing.com（全ニュース）</h3><ul class="news">
-<li><a href="https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251" target="_blank" rel="noopener">SpaceX postpones Starship test flight over launchpad glitch</a><span class="src">2026-12-20 21:42:19</span></li>
-<li><a href="https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254" target="_blank" rel="noopener">Russia stocks lower at close of trade; MOEX Russia Index unchanged</a><span class="src">2026-12-20 21:20:03</span></li>
-<li><a href="https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5097250" target="_blank" rel="noopener">Grace Meng reports Alphabet purchases and L3Harris sale</a><span class="src">2026-12-20 21:01:48</span></li>
-<li><a href="https://www.investing.com/news/economy-news/us-retirement-savings-has-a-diversification-problem-apollos-slok-5097244" target="_blank" rel="noopener">U.S. retirement savings has a diversification problem: Apollo’s Slok</a><span class="src">2026-12-20 20:48:15</span></li>
-<li><a href="https://www.investing.com/news/analyst-ratings/2027-internet-outlook-key-themes-and-stocks-to-watch-5097236" target="_blank" rel="noopener">2027 internet outlook: Key themes and stocks to watch</a><span class="src">2026-12-20 20:19:41</span></li>
-<li><a href="https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233" target="_blank" rel="noopener">US Senate passes export-control legislation amid Nvidia concerns</a><span class="src">2026-12-20 20:00:26</span></li>
-<li><a href="https://www.investing.com/news/insider-trading-news/republic-bancorp-ceo-acquires-463-million-in-class-a-shares-93CH-5097229" target="_blank" rel="noopener">Republic Bancorp CEO acquires $46.3 million in class A shares</a><span class="src">2026-12-20 19:45:54</span></li>
-</ul>
-<h3>Investing.com（経済）</h3><ul class="news">
-<li><a href="https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202" target="_blank" rel="noopener">Nvidia to help develop research centre with Israel’s Sheba medical center</a><span class="src">2026-12-20 18:36:25</span></li>
-<li><a href="https://www.investing.com/news/stock-market-news/lula-confirms-audo-faleiro-as-brazils-next-foreign-minister-5097182" target="_blank" rel="noopener">Lula confirms Audo Faleiro as Brazil’s next foreign minister</a><span class="src">2026-12-20 16:54:20</span></li>
-<li><a href="https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893" target="_blank" rel="noopener">US Senate rejects Trump’s FTC pick as departing Republicans join Democrats</a><span class="src">2026-12-20 16:06:20</span></li>
-<li><a href="https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170" target="_blank" rel="noopener">Investing.com’s stocks to watch in the week ahead: December 21–25, 2026</a><span class="src">2026-12-20 15:48:08</span></li>
-<li><a href="https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093" target="_blank" rel="noopener">Is Wall Street too bullish for 2027?</a><span class="src">2026-12-20 14:01:42</span></li>
-<li><a href="https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034" target="_blank" rel="noopener">Saudi Arabia stocks higher at close of trade; Tadawul All Share up 1.29%</a><span class="src">2026-12-20 12:45:04</span></li>
-</ul>
-<h3>Investing.com（市場概況）</h3><ul class="news">
-<li><a href="https://www.investing.com/analysis/affordability-crisis-the-1-thing-no-one-really-wants-to-fix-200693850" target="_blank" rel="noopener">America’s Affordability Crisis Has 1 Problem No One Really Wants to Fix</a><span class="src">Dec 19, 2026 11:06 GMT</span></li>
-</ul>
-<h3>Motley Fool（記事）</h3><ul class="news">
-<li><a href="https://www.fool.com/investing/2026/12/20/eli-lilly-s-ceo-david-ricks-just-announced-great-news-for-investors/?source=iedfolrf0000001" target="_blank" rel="noopener">Eli Lilly’s CEO, David Ricks, Just Announced Great News for Investors</a><span class="src">Sun, 20 Dec 2026 17:00:02 -0500</span></li>
-<li><a href="https://www.fool.com/investing/2026/12/20/value-stocks-are-crushing-growth-heading-into-2027-can-they-do-it-again-here-s-what-history-says/?source=iedfolrf0000001" target="_blank" rel="noopener">Value Stocks Are Crushing Growth Heading Into 2027. Can They Do It Again? Here’s What History Says.</a><span class="src">Sun, 20 Dec 2026 16:30:01 -0500</span></li>
-<li><a href="https://www.fool.com/investing/2026/12/20/spacexs-2-biggest-ai-customers-pay-it-billions-of-dollars-a-year-heres-what-happens-to-the-stock-if-ai-spending-stalls/?source=iedfolrf0000001" target="_blank" rel="noopener">SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.</a><span class="src">Sun, 20 Dec 2026 16:00:02 -0500</span></li>
-<li><a href="https://www.fool.com/retirement/2026/12/20/planning-to-max-out-your-ira-in-2027-here-s-what-that-could-do-for-your-retirement/?source=iedfolrf0000001" target="_blank" rel="noopener">Planning to Max Out Your IRA in 2027? Here's What That Could Do for Your Retirement</a><span class="src">Sun, 20 Dec 2026 15:45:01 -0500</span></li>
-<li><a href="https://www.fool.com/investing/2026/12/20/warren-buffett-said-pricing-power-is-what-matters-most-these-3-consumer-stocks-have-plenty-of-it/?source=iedfolrf0000001" target="_blank" rel="noopener">Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.</a><span class="src">Sun, 20 Dec 2026 15:30:02 -0500</span></li>
-<li><a href="https://www.fool.com/investing/2026/12/20/nuscale-stock-has-lost-about-80-in-2026-here-s-the-price-i-expect-at-the-end-of-2027/?source=iedfolrf0000001" target="_blank" rel="noopener">NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.</a><span class="src">Sun, 20 Dec 2026 15:27:02 -0500</span></li>
-<li><a href="https://www.fool.com/investing/2026/12/20/colgate-palmolive-hit-a-52-week-high-in-november-is-it-still-a-buy/?source=iedfolrf0000001" target="_blank" rel="noopener">Colgate-Palmolive Hit a 52-Week High in November. Is It Still a Buy?</a><span class="src">Sun, 20 Dec 2026 15:00:02 -0500</span></li>
-</ul>
-<h3>Motley Fool（Money）</h3><ul class="news">
-<li><a href="https://www.fool.com/money/banks/articles/heres-what-happens-when-you-have-more-than-250000-at-one-bank/?source=mfmfeed&utm_source=mfmfeed&utm_medium=feed&utm_campaign=mfmfeed&referring_guid=69e7a46d-f780-407c-b824-cbbba1c24735" target="_blank" rel="noopener">Here's What Happens When You Have More Than $250,000 at One Bank</a><span class="src">Sun, 20 Dec 2026 07:50:47 -0500</span></li>
-<li><a href="https://www.fool.com/money/credit-cards/articles/5-things-you-should-never-put-on-a-debit-card/?source=mfmfeed&utm_source=mfmfeed&utm_medium=feed&utm_campaign=mfmfeed&referring_guid=bd7bcdd3-7678-421c-b6db-f8d53ff0d7af" target="_blank" rel="noopener">5 Things You Should Never Put on a Debit Card</a><span class="src">Sun, 20 Dec 2026 06:50:57 -0500</span></li>
-<li><a href="https://www.fool.com/money/banks/articles/5-things-banks-hope-you-never-notice-on-your-monthly-statement/?source=mfmfeed&utm_source=mfmfeed&utm_medium=feed&utm_campaign=mfmfeed&referring_guid=297434af-8fed-455a-98f0-48c97e1070e2" target="_blank" rel="noopener">5 Things Banks Hope You Never Notice on Your Monthly Statement</a><span class="src">Sat, 19 Dec 2026 06:50:59 -0500</span></li>
+<div class="note">アルトリアとJTが英インペリアル・ブランズへの買収提案を4度目に引き上げ（約£29.87B／約$38B）。ケリングはバレンティーノ30%株に€1.2B減損。ノルウェー政府系ファンド元CEOは米国エクスポージャー削減を主張。</div>
+<h2>見通し・留意点</h2><ul>
+<li><b>23日22:30の11月PCE</b>（コア前月比+0.2%予想、前回+0.3%）と<b>Q3GDP確定値</b>（+4.3%予想）が年内最後の山場。上振れすれば「利下げ観測後退→10年5%→株安」の連鎖になりやすい。</li>
+<li><b>米上院の輸出管理法案</b>（NVIDIA懸念）は半導体センチメント次第で日本のAI・半導体関連にも波及。</li>
+<li><b>クリスマス週の薄商い</b>で値幅が増幅しやすい。VIX 17.39は低水準でヘッジは割安だが、急変時のギャップは大きい。</li>
+<li><b>円安161円台＋食品価格高</b>（米ライス先物が2008年以来高値）でインフレ再燃の芽。</li>
+<li><b>中東の供給リスク</b>は原油の上振れ要因として残る。</li>
 </ul>
 <h2>スクリーニング（Finviz）</h2>
-<div class="warn"><strong>データなし。</strong> Finvizスクリーナーは今回、uvx経由の取得がJSONデコードで失敗し（<code>finviz screeners: Expecting value: line 1 column 2 (char 1)</code>）、上昇・下落ランキングを作成できなかった。代わりに TradingView のウォッチリスト全銘柄から騰落率上位・下位を第2節に掲載している。</div>
-<h2>アナリスト動向（Yahoo Finance）</h2>
-<p>主要10銘柄のアナリスト目標株価（平均）と直近終値の乖離。<span class="small">現値は2026-12-18終値。</span></p>
-<table><thead><tr><th>銘柄</th><th class="r">現値</th><th class="r">平均目標</th><th class="r">高値</th><th class="r">安値</th><th class="r">上値余地</th><th style="width:20%">余地バー</th></tr></thead><tbody>
-<tr><td>NVDA</td><td class="r num">141.22</td><td class="r num">231.21</td><td class="r num">350.00</td><td class="r num">135.00</td><td class="r"><span class="num up">+63.72%</span></td><td><div class="bar up"><i style="width:79.7%"></i></div></td></tr>
-<tr><td>MSFT</td><td class="r num">452.15</td><td class="r num">634.14</td><td class="r num">870.00</td><td class="r num">440.00</td><td class="r"><span class="num up">+40.25%</span></td><td><div class="bar up"><i style="width:50.3%"></i></div></td></tr>
-<tr><td>GOOGL</td><td class="r num">282.49</td><td class="r num">391.43</td><td class="r num">500.00</td><td class="r num">300.00</td><td class="r"><span class="num up">+38.57%</span></td><td><div class="bar up"><i style="width:48.2%"></i></div></td></tr>
-<tr><td>AMZN</td><td class="r num">264.38</td><td class="r num">327.20</td><td class="r num">405.00</td><td class="r num">230.00</td><td class="r"><span class="num up">+23.76%</span></td><td><div class="bar up"><i style="width:29.7%"></i></div></td></tr>
-<tr><td>JPM</td><td class="r num">304.23</td><td class="r num">371.83</td><td class="r num">425.00</td><td class="r num">312.00</td><td class="r"><span class="num up">+22.22%</span></td><td><div class="bar up"><i style="width:27.8%"></i></div></td></tr>
-<tr><td>META</td><td class="r num">712.46</td><td class="r num">841.31</td><td class="r num">1,050.00</td><td class="r num">685.00</td><td class="r"><span class="num up">+18.08%</span></td><td><div class="bar up"><i style="width:22.6%"></i></div></td></tr>
-<tr><td>WMT</td><td class="r num">121.78</td><td class="r num">136.80</td><td class="r num">155.00</td><td class="r num">81.00</td><td class="r"><span class="num up">+12.34%</span></td><td><div class="bar up"><i style="width:15.4%"></i></div></td></tr>
-<tr><td>KO</td><td class="r num">93.38</td><td class="r num">101.08</td><td class="r num">112.00</td><td class="r num">88.00</td><td class="r"><span class="num up">+8.25%</span></td><td><div class="bar up"><i style="width:10.3%"></i></div></td></tr>
-<tr><td>AAPL</td><td class="r num">337.76</td><td class="r num">350.33</td><td class="r num">425.00</td><td class="r num">250.00</td><td class="r"><span class="num up">+3.72%</span></td><td><div class="bar up"><i style="width:4.7%"></i></div></td></tr>
-<tr><td>TSLA</td><td class="r num">393.33</td><td class="r num">406.91</td><td class="r num">600.00</td><td class="r num">128.11</td><td class="r"><span class="num up">+3.45%</span></td><td><div class="bar up"><i style="width:4.3%"></i></div></td></tr>
-</tbody></table>
-<h2>日本株・アジア市場</h2>
-<p>日経225は60,482.35で<span class="num up">+1.20%</span>、ハンセンは22,006.64で<span class="num up">+0.61%</span>。18日の東京は米株高と円高一服を受けて続伸し、日経は6万台を定着させた。本日21日は週明けで、中東の海上攻撃と米上院の輸出管理法案が重しになるか、寄り付きの原油と半導体の値動きが焦点になる。</p>
-<table><thead><tr><th>銘柄</th><th class="r">終値</th><th class="r">前日比%</th><th style="width:24%">騰落バー</th><th class="r">RSI</th></tr></thead><tbody>
-<tr><td>7974 <span class="small">Nintendo Co., Ltd.</span></td><td class="r num">9,000.00</td><td class="r"><span class="num up">+5.15%</span></td><td><div class="bar up"><i style="width:85.9%"></i></div></td><td class="r num">56</td></tr>
-<tr><td>7832 <span class="small">Bandai Namco Holdings In</span></td><td class="r num">7,162.00</td><td class="r"><span class="num up">+2.24%</span></td><td><div class="bar up"><i style="width:37.4%"></i></div></td><td class="r num">55</td></tr>
-<tr><td>9432 <span class="small">NTT Inc</span></td><td class="r num">176.20</td><td class="r"><span class="num up">+1.79%</span></td><td><div class="bar up"><i style="width:29.8%"></i></div></td><td class="r num">60</td></tr>
-<tr><td>6861 <span class="small">Keyence Corporation</span></td><td class="r num">15,380.00</td><td class="r"><span class="num up">+1.79%</span></td><td><div class="bar up"><i style="width:29.8%"></i></div></td><td class="r num">54</td></tr>
-<tr><td>2801 <span class="small">Kikkoman Corporation</span></td><td class="r num">1,778.50</td><td class="r"><span class="num up">+1.22%</span></td><td><div class="bar up"><i style="width:20.4%"></i></div></td><td class="r num">50</td></tr>
-<tr><td>9628 <span class="small">San Holdings,Inc.</span></td><td class="r num">1,038.00</td><td class="r"><span class="num up">+1.17%</span></td><td><div class="bar up"><i style="width:19.5%"></i></div></td><td class="r num">37</td></tr>
-<tr><td>2485 <span class="small">TEAR Corp.</span></td><td class="r num">392.00</td><td class="r"><span class="num up">+1.03%</span></td><td><div class="bar up"><i style="width:17.2%"></i></div></td><td class="r num">40</td></tr>
-<tr><td>4063 <span class="small">Shin-Etsu Chemical Co., </span></td><td class="r num">5,638.00</td><td class="r"><span class="num up">+0.88%</span></td><td><div class="bar up"><i style="width:14.6%"></i></div></td><td class="r num">49</td></tr>
-<tr><td>4519 <span class="small">Chugai Pharmaceutical Co</span></td><td class="r num">7,093.00</td><td class="r"><span class="num up">+0.72%</span></td><td><div class="bar up"><i style="width:12.1%"></i></div></td><td class="r num">47</td></tr>
-<tr><td>2897 <span class="small">Nissin Foods Holdings Co</span></td><td class="r num">2,803.00</td><td class="r"><span class="num up">+0.61%</span></td><td><div class="bar up"><i style="width:10.2%"></i></div></td><td class="r num">43</td></tr>
-<tr><td>4432 <span class="small">WingArc1st Inc.</span></td><td class="r num">3,470.00</td><td class="r"><span class="num up">+0.58%</span></td><td><div class="bar up"><i style="width:9.7%"></i></div></td><td class="r num">50</td></tr>
-<tr><td>2432 <span class="small">DeNA Co., Ltd.</span></td><td class="r num">2,546.00</td><td class="r"><span class="num up">+0.45%</span></td><td><div class="bar up"><i style="width:7.6%"></i></div></td><td class="r num">41</td></tr>
-<tr><td>2802 <span class="small">Ajinomoto Co., Inc.</span></td><td class="r num">4,239.00</td><td class="r"><span class="num up">+0.26%</span></td><td><div class="bar up"><i style="width:4.3%"></i></div></td><td class="r num">46</td></tr>
-<tr><td>9449 <span class="small">GMO Internet Group, Inc.</span></td><td class="r num">3,289.00</td><td class="r"><span class="num up">+0.09%</span></td><td><div class="bar up"><i style="width:1.5%"></i></div></td><td class="r num">47</td></tr>
-<tr><td>4107 <span class="small">ISE Chemicals Corporatio</span></td><td class="r num">3,730.00</td><td class="r"><span class="num">+0.00%</span></td><td><div class="bar up"><i style="width:1.5%"></i></div></td><td class="r num">45</td></tr>
-<tr><td>4194 <span class="small">Visional, Inc.</span></td><td class="r num">9,921.00</td><td class="r"><span class="num down">-0.06%</span></td><td><div class="bar down"><i style="width:1.5%"></i></div></td><td class="r num">49</td></tr>
-<tr><td>1377 <span class="small">Sakata Seed Corporation</span></td><td class="r num">4,205.00</td><td class="r"><span class="num down">-0.36%</span></td><td><div class="bar down"><i style="width:5.9%"></i></div></td><td class="r num">52</td></tr>
-<tr><td>4680 <span class="small">ROUND ONE Corporation</span></td><td class="r num">1,509.50</td><td class="r"><span class="num down">-0.40%</span></td><td><div class="bar down"><i style="width:6.6%"></i></div></td><td class="r num">57</td></tr>
-<tr><td>133A <span class="small">Global X Ultra Short-Ter</span></td><td class="r num">1,090.00</td><td class="r"><span class="num down">-0.46%</span></td><td><div class="bar down"><i style="width:7.6%"></i></div></td><td class="r num">58</td></tr>
-<tr><td>2621 <span class="small">BlackRock (Japan) iShare</span></td><td class="r num">973.00</td><td class="r"><span class="num down">-0.61%</span></td><td><div class="bar down"><i style="width:10.2%"></i></div></td><td class="r num">46</td></tr>
-<tr><td>2620 <span class="small">iShares 1-3 Year US Trea</span></td><td class="r num">372.40</td><td class="r"><span class="num down">-0.83%</span></td><td><div class="bar down"><i style="width:13.8%"></i></div></td><td class="r num">58</td></tr>
-<tr><td>1540 <span class="small">Japan Physical Gold ETF</span></td><td class="r num">17,660.00</td><td class="r"><span class="num down">-0.87%</span></td><td><div class="bar down"><i style="width:14.5%"></i></div></td><td class="r num">44</td></tr>
-<tr><td>1326 <span class="small">SPDR Gold Shares</span></td><td class="r num">54,080.00</td><td class="r"><span class="num down">-0.95%</span></td><td><div class="bar down"><i style="width:15.9%"></i></div></td><td class="r num">44</td></tr>
-<tr><td>7867 <span class="small">Tomy Company, Ltd.</span></td><td class="r num">5,277.00</td><td class="r"><span class="num down">-1.27%</span></td><td><div class="bar down"><i style="width:21.2%"></i></div></td><td class="r num">50</td></tr>
-<tr><td>4240 <span class="small">Cluster Technology Co., </span></td><td class="r num">469.00</td><td class="r"><span class="num down">-1.47%</span></td><td><div class="bar down"><i style="width:24.5%"></i></div></td><td class="r num">47</td></tr>
-</tbody></table>
-<p class="small">任天堂+5.15%（9,000円）、バンダイナムコ+2.24%、NTT+1.79%、キッコーマン+1.22%が上昇。TOMY -1.27%、クラスター -1.47%は軟調で、金関連ETF（1326 -0.95%、1540 -0.87%）は金相場の反落に連動。アジアではベトナムETF（VNM）-0.87%と軟調、インド・ポーランドはクォータで未取得。</p>
-<h2>コモディティ・為替</h2>
-<div class="grid2">
-<div class="card"><h3 style="margin-top:0">為替・商品</h3><table><thead><tr><th>指標</th><th class="r">水準</th><th class="r">前日比%</th></tr></thead><tbody>
-<tr><td>USD/JPY</td><td class="r num">161.513</td><td class="r"><span class="num up">+0.01%</span></td></tr>
-<tr><td>EUR/USD</td><td class="r num">1.067</td><td class="r"><span class="num down">-0.57%</span></td></tr>
-<tr><td>ドル指数</td><td class="r num">106.290</td><td class="r"><span class="num up">+0.23%</span></td></tr>
-<tr><td>金</td><td class="r num">3,677.90</td><td class="r"><span class="num down">-1.52%</span></td></tr>
-<tr><td>銀</td><td class="r num">43.139</td><td class="r"><span class="num down">-0.42%</span></td></tr>
-<tr><td>WTI原油</td><td class="r num">80.690</td><td class="r"><span class="num down">-1.01%</span></td></tr>
-<tr><td>ブレント</td><td class="r num">87.800</td><td class="r"><span class="num down">-2.08%</span></td></tr>
-</tbody></table></div>
-<div class="card"><h3 style="margin-top:0">政策金利（FedWatch）</h3><div class="val num" style="font-size:26px">4.35%</div><div class="chg num" style="color:var(--muted)">前日比 +28.5bp ／ 前回実行比 +0.0bp</div><div class="bar neutral"><i style="width:72.5%"></i></div><p class="small">織り込まれた実効FF金利（CBOT 30日FF金利先物・Yahoo ZQ=F）。基準日 2026-12-18、取得 2026-12-21T07:03+09:00。<br>次回FOMCの利下げ／据え置き確率は<strong>確率は未取得（TradingViewクォータ）</strong>。契約の追加取得が1日コール上限に抵触したため推計しない。</p></div>
+<div class="note"><b>データなし</b> — 本日のfinviz screener取得が失敗（MKT_JSON の errors に記録）。前号の画面は流用しない。</div>
+<div class="note" style="margin-top:28px">本ダイジェストはTradingView MCP・finviz・Yahoo Finance・公式RSSの取得値のみで構成。取得できなかった項目は「データなし」と明記した。全76銘柄の明細はMarkdown版の付録を参照。</div>
 </div>
-<p class="small">金は3,677.90ドルで-1.52%と反落し、米長期金利（10年4.98%）の高止まりが重し。ドル指数106.29（+0.23%）は底堅く、円は1ドル161.513円（+0.01%）とほぼ横ばい。原油はWTI 80.69ドル（-1.01%）、ブレント87.80ドル（-2.08%）と金曜は売られたが、週末のイラク沖タンカー攻撃で週明けは上方向のリスク。銅は5.450ドル（+0.71%）と底堅い。Bitcoinは46,384ドル（-1.70%）で、株式の全面高からは取り残されている。</p>
-<h2>セクター動向</h2>
-<p>S&amp;P500の11セクターETFは全面高。コミュニケーション（XLC）+2.58%、エネルギー（XLE）+2.32%、一般消費財（XLY）+2.00%が上位。1週間ではテクノロジー（XLK）+9.84%と急反発したが、四半期では-12.99%と調整の深さも同時に示された。年初来はエネルギー+41.85%、ヘルスケア+19.93%、生活必需品+19.70%が上位で、ディフェンシブとエネルギーの優位が続く。逆にコミュニケーションは年初来-6.27%と、11セクターで唯一のマイナス圏に沈んでいる。</p>
-<table><thead><tr><th>セクター</th><th>ETF</th><th class="r">前日</th><th style="width:18%">前日バー</th><th class="r">1週間</th><th class="r">1ヶ月</th><th class="r">1四半期</th><th class="r">YTD</th></tr></thead><tbody>
-<tr><td>コミュニケーション</td><td><span class="badge">XLC</span></td><td class="r"><span class="num up">+2.58%</span></td><td><div class="bar up"><i style="width:86.0%"></i></div></td><td class="r"><span class="num up">+4.72%</span></td><td class="r"><span class="num up">+13.96%</span></td><td class="r"><span class="num down">-1.62%</span></td><td class="r"><span class="num down">-6.27%</span></td></tr>
-<tr><td>エネルギー</td><td><span class="badge">XLE</span></td><td class="r"><span class="num up">+2.32%</span></td><td><div class="bar up"><i style="width:77.3%"></i></div></td><td class="r"><span class="num up">+3.04%</span></td><td class="r"><span class="num down">-0.76%</span></td><td class="r"><span class="num down">-2.10%</span></td><td class="r"><span class="num up">+41.85%</span></td></tr>
-<tr><td>一般消費財</td><td><span class="badge">XLY</span></td><td class="r"><span class="num up">+2.00%</span></td><td><div class="bar up"><i style="width:66.7%"></i></div></td><td class="r"><span class="num up">+1.94%</span></td><td class="r"><span class="num up">+4.63%</span></td><td class="r"><span class="num up">+3.41%</span></td><td class="r"><span class="num up">+1.40%</span></td></tr>
-<tr><td>テクノロジー</td><td><span class="badge">XLK</span></td><td class="r"><span class="num up">+1.69%</span></td><td><div class="bar up"><i style="width:56.3%"></i></div></td><td class="r"><span class="num up">+9.84%</span></td><td class="r"><span class="num up">+12.93%</span></td><td class="r"><span class="num down">-12.99%</span></td><td class="r"><span class="num up">+12.96%</span></td></tr>
-<tr><td>工業</td><td><span class="badge">XLI</span></td><td class="r"><span class="num up">+1.43%</span></td><td><div class="bar up"><i style="width:47.7%"></i></div></td><td class="r"><span class="num up">+2.36%</span></td><td class="r"><span class="num up">+6.15%</span></td><td class="r"><span class="num down">-4.41%</span></td><td class="r"><span class="num up">+8.52%</span></td></tr>
-<tr><td>生活必需品</td><td><span class="badge">XLP</span></td><td class="r"><span class="num up">+1.27%</span></td><td><div class="bar up"><i style="width:42.3%"></i></div></td><td class="r"><span class="num up">+0.10%</span></td><td class="r"><span class="num down">-1.46%</span></td><td class="r"><span class="num up">+8.06%</span></td><td class="r"><span class="num up">+19.70%</span></td></tr>
-<tr><td>金融</td><td><span class="badge">XLF</span></td><td class="r"><span class="num up">+1.22%</span></td><td><div class="bar up"><i style="width:40.7%"></i></div></td><td class="r"><span class="num up">+2.33%</span></td><td class="r"><span class="num up">+0.62%</span></td><td class="r"><span class="num down">-1.11%</span></td><td class="r"><span class="num up">+5.08%</span></td></tr>
-<tr><td>素材</td><td><span class="badge">XLB</span></td><td class="r"><span class="num up">+1.01%</span></td><td><div class="bar up"><i style="width:33.7%"></i></div></td><td class="r"><span class="num down">-0.29%</span></td><td class="r"><span class="num up">+1.28%</span></td><td class="r"><span class="num down">-1.18%</span></td><td class="r"><span class="num up">+15.82%</span></td></tr>
-<tr><td>公益事業</td><td><span class="badge">XLU</span></td><td class="r"><span class="num up">+0.59%</span></td><td><div class="bar up"><i style="width:19.7%"></i></div></td><td class="r"><span class="num up">+1.95%</span></td><td class="r"><span class="num up">+0.66%</span></td><td class="r"><span class="num up">+3.97%</span></td><td class="r"><span class="num up">+4.19%</span></td></tr>
-<tr><td>不動産</td><td><span class="badge">XLRE</span></td><td class="r"><span class="num up">+0.20%</span></td><td><div class="bar up"><i style="width:6.7%"></i></div></td><td class="r"><span class="num up">+1.75%</span></td><td class="r"><span class="num up">+4.33%</span></td><td class="r"><span class="num down">-0.10%</span></td><td class="r"><span class="num up">+10.89%</span></td></tr>
-<tr><td>ヘルスケア</td><td><span class="badge">XLV</span></td><td class="r"><span class="num up">+0.13%</span></td><td><div class="bar up"><i style="width:4.3%"></i></div></td><td class="r"><span class="num down">-0.20%</span></td><td class="r"><span class="num up">+0.45%</span></td><td class="r"><span class="num up">+7.97%</span></td><td class="r"><span class="num up">+19.93%</span></td></tr>
-</tbody></table>
-<h3>年初来リターン（YTD）</h3><table><thead><tr><th>セクター</th><th class="r">YTD</th><th style="width:52%">バー（±45%スケール）</th></tr></thead><tbody>
-<tr><td>XLE エネルギー</td><td class="r"><span class="num up">+41.85%</span></td><td><div class="bar up"><i style="width:93.0%"></i></div></td></tr>
-<tr><td>XLV ヘルスケア</td><td class="r"><span class="num up">+19.93%</span></td><td><div class="bar up"><i style="width:44.3%"></i></div></td></tr>
-<tr><td>XLP 生活必需品</td><td class="r"><span class="num up">+19.70%</span></td><td><div class="bar up"><i style="width:43.8%"></i></div></td></tr>
-<tr><td>XLB 素材</td><td class="r"><span class="num up">+15.82%</span></td><td><div class="bar up"><i style="width:35.2%"></i></div></td></tr>
-<tr><td>XLK テクノロジー</td><td class="r"><span class="num up">+12.96%</span></td><td><div class="bar up"><i style="width:28.8%"></i></div></td></tr>
-<tr><td>XLRE 不動産</td><td class="r"><span class="num up">+10.89%</span></td><td><div class="bar up"><i style="width:24.2%"></i></div></td></tr>
-<tr><td>XLI 工業</td><td class="r"><span class="num up">+8.52%</span></td><td><div class="bar up"><i style="width:18.9%"></i></div></td></tr>
-<tr><td>XLF 金融</td><td class="r"><span class="num up">+5.08%</span></td><td><div class="bar up"><i style="width:11.3%"></i></div></td></tr>
-<tr><td>XLU 公益事業</td><td class="r"><span class="num up">+4.19%</span></td><td><div class="bar up"><i style="width:9.3%"></i></div></td></tr>
-<tr><td>XLY 一般消費財</td><td class="r"><span class="num up">+1.40%</span></td><td><div class="bar up"><i style="width:3.1%"></i></div></td></tr>
-<tr><td>XLC コミュニケーション</td><td class="r"><span class="num down">-6.27%</span></td><td><div class="bar down"><i style="width:13.9%"></i></div></td></tr>
-</tbody></table>
-<h2>世界のニュース</h2>
-<ul class="news">
-<li>イラク沖でタンカー2隻が攻撃を受け、中東の船舶攻撃が激化。原油供給のリスクプレミアムが意識される。<a href="https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify" target="_blank" rel="noopener">[出所]</a><span class="src">Bloomberg</span></li>
-<li>イスラエルがハマスに武装解除の3カ月期限を提示。期限後に軍事行動に出る可能性を示唆した。<a href="https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action" target="_blank" rel="noopener">[出所]</a><span class="src">Bloomberg</span></li>
-<li>米上院が輸出管理法案を可決。NVIDIAへの懸念が背景にあり、AI半導体の対中輸出規制が強まる方向。<a href="https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233" target="_blank" rel="noopener">[出所]</a><span class="src">Investing.com</span></li>
-<li>スペースXが発射台の不具合でスターシップの試験飛行を延期。<a href="https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251" target="_blank" rel="noopener">[出所]</a><span class="src">Investing.com</span></li>
-<li>アルファベットがEU域内売上1,000億ドルに対し、アイルランド外で3億6,200万ドルの税を支払っていたことが判明。<a href="https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104" target="_blank" rel="noopener">[出所]</a><span class="src">Investing.com</span></li>
-<li>バリュー株がグロース株を圧倒して2027年入り。過去の局面では翌年も優位が続いたとの分析。<a href="https://www.fool.com/investing/2026/12/20/value-stocks-are-crushing-growth-heading-into-2027-can-they-do-it-again-here-s-what-history-says/?source=iedfolrf0000001" target="_blank" rel="noopener">[出所]</a><span class="src">Motley Fool</span></li>
-<li>2027年の相場見通しは強気が優勢だが、過熱を警戒する声も出ている。<a href="https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093" target="_blank" rel="noopener">[出所]</a><span class="src">Investing.com</span></li>
-</ul>
-<h2>見通し・留意点</h2>
-<ul>
-<li>週明け21日の東京は、イラク沖のタンカー攻撃（週末に2隻）と米上院の輸出管理法案が重し。日経が6万台を定着させた直後だけに、寄り付きの原油・海運・半導体の反応が方向を決める。</li>
-<li>政策金利の織り込みは実効4.35%（前日比+28.5bp／12月18日時点）で週末は横ばい。1月の指標次第で2027年の利下げ観測が動くため、23日のPCEとGDP確定値が最初の関門になる。</li>
-<li>年末は薄商いのなか物色が偏っている。サイバー（S/CRWD/ZS/PANW）と電力（TLN/VST）に資金が集まる一方、ソフトウェアのCRMはRSI 24まで売られた。偏りの大きさは年明けのリバランスで反動が出やすい。</li>
-<li>データ面の制約: 決算カレンダー（Tool not found）、経済カレンダー（クォータ）、Finvizスクリーナー（JSONデコード）が未取得。ウォッチリストは83銘柄中80銘柄を取得し、3銘柄が未取得（Quote data not found）。</li>
-</ul>
-<footer>基準時刻: 米国株=2026-12-18終値／日本株=2026-12-18終値／為替・商品=2026-12-20（週末クローズ）／政策金利は2026-12-18時点（CME FedWatch方式）／出所: Yahoo Finance, TradingView MCP, Bloomberg, MarketWatch, Investing.com, Motley Fool, CBOT ZQ=F<br>生成: 2026-12-21 07:05 JST ・ 本ページは生成スクリプトがスナップショットから描画（数値の手打ちなし）</footer>
-</div></body></html>
+<style id="hermes-bars-css">
+.num{font-variant-numeric:tabular-nums;font-weight:700}
+.num.up{color:#16a34a}.num.down{color:#e5484d}
+.hbar{height:6px;border-radius:999px;background:#e5e7eb;overflow:hidden;margin:4px 0 10px;max-width:220px}
+.hbar>i{display:block;height:100%;border-radius:999px}
+.hbar.up>i{background:linear-gradient(90deg,#16a34a,#4ade80)}
+.hbl{font-size:10px;color:#94a3b8;margin:2px 0 8px;line-height:1.3}
+.hbar.down>i{background:linear-gradient(90deg,#e5484d,#f87171)}
+td .hbar,th .hbar{height:3px;width:56px;max-width:56px;margin:3px 0 0}
+@media (prefers-color-scheme:dark){.hbar{background:#2a3444}}
+</style>
+<script id="hermes-bars-js">
+(function(){
+  if (document.querySelector('.hbar')) return;
+  var RE = /^\s*([+-]?\d{1,3}(?:,\d{3})*(?:\.\d+)?|[+-]?\d+(?:\.\d+)?)\s*%\s*$/;
+  document.querySelectorAll('td,th,span').forEach(function(el){
+    if (el.children.length) return;
+    if (el.closest('#hermes-compare')) return;   // 比較表は自前のバーを使う
+    var t = (el.textContent||'').trim();
+    if (t.length > 12) return;
+    var m = RE.exec(t);
+    if (!m) return;
+    var v = parseFloat(m[1].replace(/,/g,''));
+    if (isNaN(v)) return;
+    var pct = Math.min(100, Math.max(3, Math.abs(v) / 5 * 100));
+    var cls = v >= 0 ? 'up' : 'down';
+    el.classList.add('num', cls);
+    var cap = '';
+    var tr = el.closest('tr');
+    if (tr) {
+      var head = tr.querySelector('th,td');
+      if (head && head !== el) {
+        var h = (head.textContent||'').trim();
+        if (h && h.length <= 24) cap = '<div class="hbl">'+h+'</div>';
+      }
+    }
+    el.insertAdjacentHTML('afterend',
+      '<div class="hbar '+cls+'"><i style="width:'+pct.toFixed(0)+'%"></i></div>'+cap);
+  });
+})();
+</script>
+</body></html>
