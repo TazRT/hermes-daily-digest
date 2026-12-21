@@ -1,0 +1,81 @@
+{
+  "title": "世界の経済・マーケット・ニュース ダイジェスト",
+  "stamp": "2026-12-21 17:03 JST",
+  "as_of": {
+    "us_equities": "2026-12-18 NY close",
+    "jp_equities": "2026-12-21 Tokyo close",
+    "fx_commodities": "2026-12-21 17:05 JST",
+    "fedwatch": "2026-12-21T17:03+09:00"
+  },
+  "sections": [
+    {
+      "heading": "経済・市場",
+      "items": 5
+    },
+    {
+      "heading": "マーケット・株価（TradingView）",
+      "items": 76
+    },
+    {
+      "heading": "今週の決算・注目イベント",
+      "items": 5
+    },
+    {
+      "heading": "マーケット・ニュース（出典別）",
+      "items": 53
+    },
+    {
+      "heading": "スクリーニング（Finviz）",
+      "items": 0
+    },
+    {
+      "heading": "アナリスト動向（Yahoo Finance）",
+      "items": 10
+    },
+    {
+      "heading": "日本株・アジア市場",
+      "items": 25
+    },
+    {
+      "heading": "コモディティ・為替",
+      "items": 10
+    },
+    {
+      "heading": "セクター動向",
+      "items": 11
+    },
+    {
+      "heading": "世界のニュース",
+      "items": 9
+    },
+    {
+      "heading": "見通し・留意点",
+      "items": 5
+    }
+  ],
+  "counts": {
+    "watchlist_symbols": 83,
+    "quoted": 80,
+    "equities": 76,
+    "up": 55,
+    "down": 19,
+    "flat": 2,
+    "feeds_items": 53
+  },
+  "gaps": [
+    "finviz screener",
+    "TradingView earnings calendar",
+    "FRED:DFII10",
+    "INDEX:DXY",
+    "AMEX:VNM"
+  ],
+  "fedwatch": {
+    "implied_effective_pct": 4.35,
+    "change_vs_last_run_bp": 0.0,
+    "change_bp_rolling_artifact": 28.5,
+    "next_fomc_probability": null,
+    "next_fomc_probability_note": "未取得（TradingViewクォータ）",
+    "source": "CME FedWatch方式（CBOT 30日FF金利先物）",
+    "asof": "2026-12-21T17:03+09:00"
+  }
+}
